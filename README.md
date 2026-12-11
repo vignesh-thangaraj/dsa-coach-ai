@@ -84,10 +84,9 @@ cp .env.example .env.local
 # Prisma's CLI reads .env while Next.js reads .env.local — set DATABASE_URL,
 # APP_ACCESS_KEY, and your LLM_* variables in both files.
 
-bunx prisma migrate deploy
+bunx prisma migrate deploy     # applies schema + seeds the 113 LeetCode curriculum problems
 bun seed                      # seeds the 102 vendored problems
 bun prisma/seed-authored.ts   # seeds the 49 authored problems
-bun run import:curriculum     # imports the extended LeetCode pattern curriculum
 bun dev
 ```
 
@@ -117,7 +116,6 @@ This app executes submitted code directly on the host (or inside the app contain
 | `bun run build` | Build the production Next.js bundle |
 | `bun run start` | Start the production server |
 | `bun seed` | Seed vendored patterns & problems into SQLite |
-| `bun run import:curriculum` | Import the extended LeetCode pattern curriculum |
 | `bun test:unit` | Run unit tests (`lib/`) |
 | `bun run build:cases --force` | Force-rebuild the generated hidden test-case corpus |
 

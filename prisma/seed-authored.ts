@@ -105,6 +105,17 @@ async function main() {
     seeded++;
     console.log(`  ✓ ${slug} (${patternId}, ${data.difficulty})`);
   }
+
+  // Keep each pattern's targetCount in sync with the full problem count
+  // (vendored + authored + migrated curriculum problems).
+  const patterns = await prisma.pattern.findMany({ select: { id: true, targetCount: true } });
+  for (const pat of patterns) {
+    const count = await prisma.problem.count({ where: { patternId: pat.id } });
+    if (count > pat.targetCount) {
+      await prisma.pattern.update({ where: { id: pat.id }, data: { targetCount: count } });
+    }
+  }
+
   console.log(`Seeded ${seeded} authored problems.`);
 }
 

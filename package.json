@@ -10,8 +10,6 @@
     "start": "next start",
     "lint": "next lint",
     "seed": "bun prisma/seed.ts",
-    "import:curriculum": "bun prisma/import-curriculum.ts",
-    "generate:curriculum-tests": "bun prisma/generate-curriculum-tests.ts",
     "test:unit": "bun test lib",
     "prestart": "bun prisma/build-cases.ts",
     "build:cases": "bun prisma/build-cases.ts --force"

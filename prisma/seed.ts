@@ -62,10 +62,12 @@ async function main() {
   // --- Patterns ---
   for (const [num, def] of Object.entries(PATTERNS)) {
     const order = Number(num);
+    const existingCount = await prisma.problem.count({ where: { patternId: def.id } });
+    const targetCount = Math.max(def.targetCount, existingCount);
     await prisma.pattern.upsert({
       where: { id: def.id },
-      create: { id: def.id, name: def.name, order, targetCount: def.targetCount },
-      update: { name: def.name, order, targetCount: def.targetCount },
+      create: { id: def.id, name: def.name, order, targetCount },
+      update: { name: def.name, order, targetCount },
     });
   }
   console.log(`Seeded ${Object.keys(PATTERNS).length} patterns.`);

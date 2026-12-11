@@ -18,4 +18,4 @@ RUN bunx prisma generate && bun run build
 
 ENV NODE_ENV=production
 EXPOSE 3000
-CMD ["sh", "-c", "bunx prisma migrate deploy && bun prisma/seed.ts && bun prisma/seed-authored.ts && bun prisma/import-curriculum.ts && bun run start"]
+CMD ["sh", "-c", "bunx prisma migrate deploy && bun prisma/seed.ts && bun prisma/seed-authored.ts && bun run start"]
