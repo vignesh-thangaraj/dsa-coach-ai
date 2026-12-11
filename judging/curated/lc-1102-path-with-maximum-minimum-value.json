@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "name": "maximize the path bottleneck",
+      "args": [
+        [
+          [
+            5,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            7,
+            4,
+            6
+          ]
+        ]
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1102-path-with-maximum-minimum-value",
+  "kind": "function",
+  "entry": "maximumMinimumPath",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

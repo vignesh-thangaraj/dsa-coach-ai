@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "name": "first character is unique",
+      "args": [
+        "leetcode"
+      ],
+      "expected": 0,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-387-first-unique-character-in-a-string",
+  "kind": "function",
+  "entry": "firstUniqChar",
+  "argTypes": [
+    "string"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

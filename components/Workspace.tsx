@@ -8,6 +8,7 @@ import {
   type IDockviewPanelProps,
 } from "dockview";
 import ProblemPanel from "@/components/ProblemPanel";
+import LogoutButton from "@/components/LogoutButton";
 import EditorPanel from "@/components/EditorPanel";
 import TutorPanel from "@/components/TutorPanel";
 import { useStore, setView, loadProgress, toggleTheme, LANGUAGES, type Language } from "@/lib/store";
@@ -82,6 +83,7 @@ export default function Workspace() {
         </div>
         <div className="appbar-actions">
           <span className="ws-helper">drag panel headers to rearrange · drag dividers to resize</span>
+          <LogoutButton />
           <button className="icon-btn" onClick={() => toggleTheme()} title={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}>
             ◐
           </button>

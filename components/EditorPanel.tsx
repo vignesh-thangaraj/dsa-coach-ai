@@ -94,12 +94,13 @@ function CaseRow({ t }: { t: JudgeTest }) {
     t.input !== undefined || t.expected !== undefined || t.got !== undefined ||
     t.want !== undefined || !!t.message;
   const cls = t.status === "pass" ? "pass" : t.status === "info" ? "info" : "fail";
+  const title = <>{t.name}{t.tags?.map((tag) => <span className="case-tag" key={tag}>{tag}</span>)}</>;
 
   if (!hasDetail) {
     return (
       <div className={`case-row ${cls}`}>
         <div className="case-summary" style={{ cursor: "default" }}>
-          <span className="test-mark">{MARK[t.status] ?? "✗"}</span> {t.name}
+          <span className="test-mark">{MARK[t.status] ?? "✗"}</span> {title}
         </div>
       </div>
     );
@@ -112,7 +113,7 @@ function CaseRow({ t }: { t: JudgeTest }) {
       onToggle={(e) => setOpen((e.currentTarget as HTMLDetailsElement).open)}
     >
       <summary className="case-summary">
-        <span className="test-mark">{MARK[t.status] ?? "✗"}</span> {t.name}
+        <span className="test-mark">{MARK[t.status] ?? "✗"}</span> {title}
       </summary>
       <div className="test-detail">
         {t.message && <div>{t.message}</div>}
@@ -343,8 +344,8 @@ export default function EditorPanel() {
         : "No test suite for this problem";
 
   const runTitle = langJudgeable
-    ? `Run the ${problem?.sampleCount ?? ""} sample tests${customEnabled ? " + custom input" : ""} — nothing is logged (⌘/Ctrl+Enter)`
-    : "Run scratch code (⌘/Ctrl+Enter)";
+    ? `Run the ${problem?.sampleCount ?? ""} sample tests${customEnabled ? " + custom input" : ""} — saves your code (⌘/Ctrl+Enter)`
+    : "Run scratch code — saves your code (⌘/Ctrl+Enter)";
 
   return (
     <div className="panel">
@@ -389,17 +390,22 @@ export default function EditorPanel() {
             onChange={(e) => {
               if (e.target.value) viewSubmission(e.target.value);
             }}
-            title="Load a past submission's code"
+            title="Load a past run or submission's code"
           >
             <option value="">History ({history.length})</option>
-            {history.map((h) => (
-              <option key={h.id} value={h.id}>
-                {new Date(h.createdAt).toLocaleString(undefined, {
-                  month: "short", day: "numeric", hour: "2-digit", minute: "2-digit",
-                })}{" "}
-                · {h.verdict === "accepted" ? "✓" : "✗"} {h.passed}/{h.total} · {h.language.slice(0, 2)}
-              </option>
-            ))}
+            {history.map((h) => {
+              const kind = h.action === "run" ? "Run" : "Submit";
+              const ok = h.verdict === "accepted" || h.verdict === "ok";
+              const score = h.total != null && h.passed != null ? ` ${h.passed}/${h.total}` : "";
+              return (
+                <option key={h.id} value={h.id}>
+                  {new Date(h.createdAt).toLocaleString(undefined, {
+                    month: "short", day: "numeric", hour: "2-digit", minute: "2-digit",
+                  })}{" "}
+                  · {kind} {ok ? "✓" : "✗"}{score} · {h.language.slice(0, 2)}
+                </option>
+              );
+            })}
           </select>
         )}
         {problem && !langJudgeable && (
@@ -478,9 +484,9 @@ export default function EditorPanel() {
           <RunResultView />
         ) : (
           <p className="muted">
-            <strong>Run</strong> checks the sample tests{customEnabled ? " (plus your custom input)" : ""} without
-            recording anything. <strong>Submit</strong> judges against the full suite —
-            including hidden tests — and logs the attempt.
+            <strong>Run</strong> checks the sample tests{customEnabled ? " (plus your custom input)" : ""} and
+            saves your code without logging an attempt. <strong>Submit</strong> judges against the full suite —
+            including hidden tests — saves your code, and logs the attempt.
           </p>
         )}
       </div>

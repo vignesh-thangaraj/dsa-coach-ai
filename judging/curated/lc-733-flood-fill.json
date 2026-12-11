@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "name": "flood-fill four-direction component",
+      "args": [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        1,
+        1,
+        2
+      ],
+      "expected": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-733-flood-fill",
+  "kind": "function",
+  "entry": "floodFill",
+  "argTypes": [
+    "int[][]",
+    "int",
+    "int",
+    "int"
+  ],
+  "returnType": "int[][]",
+  "comparator": "exact"
+}

@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "name": "capacity exceeded",
+      "args": [
+        [
+          [
+            2,
+            1,
+            5
+          ],
+          [
+            3,
+            3,
+            7
+          ]
+        ],
+        4
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1094-car-pooling",
+  "kind": "function",
+  "entry": "carPooling",
+  "argTypes": [
+    "int[][]",
+    "int"
+  ],
+  "returnType": "bool",
+  "comparator": "exact"
+}

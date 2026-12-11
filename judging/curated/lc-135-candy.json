@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "name": "ratings descend then rise",
+      "args": [
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "expected": 5,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-135-candy",
+  "kind": "function",
+  "entry": "candy",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

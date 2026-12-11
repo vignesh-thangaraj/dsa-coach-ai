@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "earliest feasible bouquet day",
+      "args": [
+        [
+          1,
+          10,
+          3,
+          10,
+          2
+        ],
+        3,
+        1
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1482-minimum-number-of-days-to-make-m-bouquets",
+  "kind": "function",
+  "entry": "minDays",
+  "argTypes": [
+    "int[]",
+    "int",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

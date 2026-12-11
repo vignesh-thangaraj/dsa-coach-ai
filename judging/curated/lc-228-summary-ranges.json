@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "name": "gaps between ranges",
+      "args": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ]
+      ],
+      "expected": [
+        "0->2",
+        "4->5",
+        "7"
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-228-summary-ranges",
+  "kind": "function",
+  "entry": "summaryRanges",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "string[]",
+  "comparator": "exact"
+}

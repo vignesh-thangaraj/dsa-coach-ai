@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "minimum capacity over four days",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          1,
+          1
+        ],
+        4
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1011-capacity-to-ship-packages-within-d-days",
+  "kind": "function",
+  "entry": "shipWithinDays",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

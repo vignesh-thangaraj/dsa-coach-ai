@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "name": "overlapping bookings",
+      "args": [
+        [
+          [
+            1,
+            2,
+            10
+          ],
+          [
+            2,
+            3,
+            20
+          ],
+          [
+            2,
+            5,
+            25
+          ]
+        ],
+        5
+      ],
+      "expected": [
+        10,
+        55,
+        45,
+        25,
+        25
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1109-corporate-flight-bookings",
+  "kind": "function",
+  "entry": "corpFlightBookings",
+  "argTypes": [
+    "int[][]",
+    "int"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

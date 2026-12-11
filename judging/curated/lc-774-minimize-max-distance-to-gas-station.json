@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "name": "one station between endpoints",
+      "args": [
+        [
+          0,
+          10
+        ],
+        1
+      ],
+      "expected": 5,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-774-minimize-max-distance-to-gas-station",
+  "kind": "function",
+  "entry": "minmaxGasDist",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "float",
+  "comparator": "exact"
+}

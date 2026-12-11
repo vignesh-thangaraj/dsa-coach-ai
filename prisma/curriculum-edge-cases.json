@@ -1,0 +1,2818 @@
+{
+  "cases": {
+    "209": [
+      {
+        "name": "minimum window at tail",
+        "args": [
+          [
+            2,
+            3,
+            1,
+            2,
+            4,
+            3
+          ],
+          7
+        ],
+        "expected": 2
+      }
+    ],
+    "424": [
+      {
+        "name": "one replacement",
+        "args": [
+          "AABABBA",
+          1
+        ],
+        "expected": 4
+      }
+    ],
+    "904": [
+      {
+        "name": "third fruit type ends window",
+        "args": [
+          [
+            1,
+            2,
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "15": [
+      {
+        "name": "duplicates and negatives",
+        "args": [
+          [
+            -1,
+            0,
+            1,
+            2,
+            -1,
+            -4
+          ]
+        ],
+        "expected": [
+          [
+            -1,
+            -1,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "16": [
+      {
+        "name": "closest sum with negatives",
+        "args": [
+          [
+            -1,
+            2,
+            1,
+            -4
+          ],
+          1
+        ],
+        "expected": 2
+      }
+    ],
+    "18": [
+      {
+        "name": "unique quadruplets",
+        "args": [
+          [
+            1,
+            0,
+            -1,
+            0,
+            -2,
+            2
+          ],
+          0
+        ],
+        "expected": [
+          [
+            -2,
+            -1,
+            1,
+            2
+          ],
+          [
+            -2,
+            0,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "167": [
+      {
+        "name": "pair at the beginning",
+        "args": [
+          [
+            2,
+            7,
+            11,
+            15
+          ],
+          9
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      }
+    ],
+    "283": [
+      {
+        "name": "zeros move to the end",
+        "args": [
+          [
+            0,
+            1,
+            0,
+            3,
+            12
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          12,
+          0,
+          0
+        ]
+      }
+    ],
+    "142": [
+      {
+        "name": "cycle begins in the middle",
+        "args": [
+          {
+            "values": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "pos": 1
+          }
+        ],
+        "expected": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "160": [
+      {
+        "name": "disjoint lists",
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "expected": []
+      }
+    ],
+    "234": [
+      {
+        "name": "even length palindrome",
+        "args": [
+          [
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "name": "two different nodes",
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": false
+      }
+    ],
+    "876": [
+      {
+        "name": "odd list returns second middle",
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "expected": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "24": [
+      {
+        "name": "odd list leaves final node",
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          2,
+          1,
+          3
+        ]
+      }
+    ],
+    "92": [
+      {
+        "name": "reverse middle segment",
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          2,
+          4
+        ],
+        "expected": [
+          1,
+          4,
+          3,
+          2,
+          5
+        ]
+      }
+    ],
+    "303": [
+      {
+        "name": "single and full range sums",
+        "steps": [
+          {
+            "method": "constructor",
+            "args": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "expected": null
+          },
+          {
+            "method": "sumRange",
+            "args": [
+              1,
+              1
+            ],
+            "expected": 2
+          },
+          {
+            "method": "sumRange",
+            "args": [
+              0,
+              2
+            ],
+            "expected": 6
+          }
+        ]
+      }
+    ],
+    "523": [
+      {
+        "name": "length-two subarray",
+        "args": [
+          [
+            23,
+            2,
+            4,
+            6,
+            7
+          ],
+          6
+        ],
+        "expected": true
+      }
+    ],
+    "560": [
+      {
+        "name": "zero target counts every subarray",
+        "args": [
+          [
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        "expected": 6
+      }
+    ],
+    "724": [
+      {
+        "name": "pivot at first position",
+        "args": [
+          [
+            2,
+            1,
+            -1
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "930": [
+      {
+        "name": "all-zero binary array",
+        "args": [
+          [
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        "expected": 6
+      }
+    ],
+    "974": [
+      {
+        "name": "zero remainder and exact multiple",
+        "args": [
+          [
+            5,
+            0
+          ],
+          5
+        ],
+        "expected": 3
+      }
+    ],
+    "370": [
+      {
+        "name": "overlapping range updates",
+        "args": [
+          5,
+          [
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              2,
+              4,
+              3
+            ],
+            [
+              0,
+              2,
+              -2
+            ]
+          ]
+        ],
+        "expected": [
+          -2,
+          0,
+          3,
+          5,
+          3
+        ]
+      }
+    ],
+    "1094": [
+      {
+        "name": "capacity exceeded",
+        "args": [
+          [
+            [
+              2,
+              1,
+              5
+            ],
+            [
+              3,
+              3,
+              7
+            ]
+          ],
+          4
+        ],
+        "expected": false
+      }
+    ],
+    "1109": [
+      {
+        "name": "overlapping bookings",
+        "args": [
+          [
+            [
+              1,
+              2,
+              10
+            ],
+            [
+              2,
+              3,
+              20
+            ],
+            [
+              2,
+              5,
+              25
+            ]
+          ],
+          5
+        ],
+        "expected": [
+          10,
+          55,
+          45,
+          25,
+          25
+        ]
+      }
+    ],
+    "1893": [
+      {
+        "name": "adjacent ranges cover interval",
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          1,
+          6
+        ],
+        "expected": true
+      }
+    ],
+    "1943": [
+      {
+        "name": "disjoint segments",
+        "args": [
+          [
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              4,
+              7,
+              7
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            4,
+            7,
+            7
+          ]
+        ]
+      }
+    ],
+    "2381": [
+      {
+        "name": "overlapping shifts wrap around alphabet",
+        "args": [
+          "abc",
+          [
+            [
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": "zbd"
+      }
+    ],
+    "1": [
+      {
+        "name": "smallest pair",
+        "args": [
+          [
+            2,
+            7,
+            11,
+            15
+          ],
+          9
+        ],
+        "expected": [
+          0,
+          1
+        ]
+      }
+    ],
+    "49": [
+      {
+        "name": "empty strings group together",
+        "args": [
+          [
+            "",
+            ""
+          ]
+        ],
+        "expected": [
+          [
+            "",
+            ""
+          ]
+        ]
+      }
+    ],
+    "228": [
+      {
+        "name": "gaps between ranges",
+        "args": [
+          [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7
+          ]
+        ],
+        "expected": [
+          "0->2",
+          "4->5",
+          "7"
+        ]
+      }
+    ],
+    "387": [
+      {
+        "name": "first character is unique",
+        "args": [
+          "leetcode"
+        ],
+        "expected": 0
+      }
+    ],
+    "594": [
+      {
+        "name": "harmonious subsequence uses adjacent values",
+        "args": [
+          [
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "85": [
+      {
+        "name": "single filled cell",
+        "args": [
+          [
+            [
+              "1"
+            ]
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "496": [
+      {
+        "name": "next greater element absent at boundaries",
+        "args": [
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            4,
+            2
+          ]
+        ],
+        "expected": [
+          -1,
+          3,
+          -1
+        ]
+      }
+    ],
+    "503": [
+      {
+        "name": "wraparound next greater element",
+        "args": [
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "expected": [
+          2,
+          -1,
+          2
+        ]
+      }
+    ],
+    "901": [
+      {
+        "name": "monotone span reset",
+        "steps": [
+          {
+            "method": "constructor",
+            "args": [],
+            "expected": null
+          },
+          {
+            "method": "next",
+            "args": [
+              100
+            ],
+            "expected": 1
+          },
+          {
+            "method": "next",
+            "args": [
+              80
+            ],
+            "expected": 1
+          },
+          {
+            "method": "next",
+            "args": [
+              120
+            ],
+            "expected": 3
+          },
+          {
+            "method": "next",
+            "args": [
+              70
+            ],
+            "expected": 1
+          }
+        ]
+      }
+    ],
+    "862": [
+      {
+        "name": "shortest qualifying subarray",
+        "args": [
+          [
+            84,
+            -37,
+            32,
+            40,
+            95
+          ],
+          167
+        ],
+        "expected": 3
+      }
+    ],
+    "1425": [
+      {
+        "name": "choose positive subsequence",
+        "args": [
+          [
+            10,
+            2,
+            -10,
+            5,
+            20
+          ],
+          2
+        ],
+        "expected": 37
+      }
+    ],
+    "1438": [
+      {
+        "name": "valid window ends at final element",
+        "args": [
+          [
+            1,
+            5,
+            6,
+            7
+          ],
+          4
+        ],
+        "expected": 3
+      }
+    ],
+    "1499": [
+      {
+        "name": "nearest eligible pair",
+        "args": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          1
+        ],
+        "expected": 4
+      }
+    ],
+    "1696": [
+      {
+        "name": "jump across negative values",
+        "args": [
+          [
+            1,
+            -1,
+            -2,
+            4,
+            -7,
+            3
+          ],
+          2
+        ],
+        "expected": 7
+      }
+    ],
+    "460": [
+      {
+        "name": "zero capacity never stores",
+        "steps": [
+          {
+            "method": "constructor",
+            "args": [
+              0
+            ],
+            "expected": null
+          },
+          {
+            "method": "put",
+            "args": [
+              1,
+              1
+            ],
+            "expected": null
+          },
+          {
+            "method": "get",
+            "args": [
+              1
+            ],
+            "expected": -1
+          }
+        ]
+      }
+    ],
+    "34": [
+      {
+        "name": "single matching value",
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": [
+          0,
+          0
+        ]
+      }
+    ],
+    "35": [
+      {
+        "name": "insert between values",
+        "args": [
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          2
+        ],
+        "expected": 1
+      }
+    ],
+    "162": [
+      {
+        "name": "single element peak",
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "410": [
+      {
+        "name": "split into two groups",
+        "args": [
+          [
+            7,
+            2,
+            5,
+            10,
+            8
+          ],
+          2
+        ],
+        "expected": 18
+      }
+    ],
+    "774": [
+      {
+        "name": "one station between endpoints",
+        "args": [
+          [
+            0,
+            10
+          ],
+          1
+        ],
+        "expected": 5.0
+      }
+    ],
+    "1011": [
+      {
+        "name": "minimum capacity over four days",
+        "args": [
+          [
+            1,
+            2,
+            3,
+            1,
+            1
+          ],
+          4
+        ],
+        "expected": 3
+      }
+    ],
+    "1283": [
+      {
+        "name": "threshold reached at divisor five",
+        "args": [
+          [
+            1,
+            2,
+            5,
+            9
+          ],
+          6
+        ],
+        "expected": 5
+      }
+    ],
+    "1482": [
+      {
+        "name": "earliest feasible bouquet day",
+        "args": [
+          [
+            1,
+            10,
+            3,
+            10,
+            2
+          ],
+          3,
+          1
+        ],
+        "expected": 3
+      }
+    ],
+    "867": [
+      {
+        "name": "rectangular matrix",
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      }
+    ],
+    "75": [
+      {
+        "name": "all three colors",
+        "args": [
+          [
+            2,
+            0,
+            2,
+            1,
+            1,
+            0
+          ]
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      }
+    ],
+    "252": [
+      {
+        "name": "overlapping meeting",
+        "args": [
+          [
+            [
+              0,
+              30
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              15,
+              20
+            ]
+          ]
+        ],
+        "expected": false
+      }
+    ],
+    "253": [
+      {
+        "name": "reuse a room after meetings end",
+        "args": [
+          [
+            [
+              0,
+              30
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              15,
+              20
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "452": [
+      {
+        "name": "closed endpoints share arrow",
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "112": [
+      {
+        "name": "path reaches target leaf",
+        "args": [
+          [
+            5,
+            4,
+            8,
+            11,
+            null,
+            13,
+            4,
+            7,
+            2,
+            null,
+            null,
+            null,
+            1
+          ],
+          22
+        ],
+        "expected": true
+      }
+    ],
+    "113": [
+      {
+        "name": "one matching root-to-leaf path",
+        "args": [
+          [
+            5,
+            4,
+            8,
+            11,
+            null,
+            13,
+            4,
+            7,
+            2,
+            null,
+            null,
+            null,
+            1
+          ],
+          22
+        ],
+        "expected": [
+          [
+            5,
+            4,
+            11,
+            2
+          ]
+        ]
+      }
+    ],
+    "129": [
+      {
+        "name": "two root-to-leaf numbers",
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 25
+      }
+    ],
+    "103": [
+      {
+        "name": "zigzag direction alternates",
+        "args": [
+          [
+            3,
+            9,
+            20,
+            null,
+            null,
+            15,
+            7
+          ]
+        ],
+        "expected": [
+          [
+            3
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            15,
+            7
+          ]
+        ]
+      }
+    ],
+    "116": [
+      {
+        "name": "connect every node across three levels",
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    ],
+    "515": [
+      {
+        "name": "maximum per row",
+        "args": [
+          [
+            1,
+            3,
+            2,
+            5,
+            3,
+            null,
+            9
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          9
+        ]
+      }
+    ],
+    "637": [
+      {
+        "name": "average each level",
+        "args": [
+          [
+            3,
+            9,
+            20,
+            null,
+            null,
+            15,
+            7
+          ]
+        ],
+        "expected": [
+          3,
+          14.5,
+          11
+        ]
+      }
+    ],
+    "987": [
+      {
+        "name": "sort values sharing a column and row",
+        "args": [
+          [
+            3,
+            9,
+            20,
+            null,
+            null,
+            15,
+            7
+          ]
+        ],
+        "expected": [
+          [
+            9
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            20
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    ],
+    "99": [
+      {
+        "name": "recover swapped BST nodes",
+        "args": [
+          [
+            3,
+            1,
+            4,
+            null,
+            null,
+            2
+          ]
+        ],
+        "expected": [
+          2,
+          1,
+          4,
+          null,
+          null,
+          3
+        ]
+      }
+    ],
+    "450": [
+      {
+        "name": "delete node with two children",
+        "args": [
+          [
+            5,
+            3,
+            6,
+            2,
+            4,
+            null,
+            7
+          ],
+          3
+        ],
+        "expected": [
+          5,
+          4,
+          6,
+          2,
+          null,
+          null,
+          7
+        ]
+      }
+    ],
+    "700": [
+      {
+        "name": "missing search key",
+        "args": [
+          [
+            4,
+            2,
+            7,
+            1,
+            3
+          ],
+          5
+        ],
+        "expected": []
+      }
+    ],
+    "373": [
+      {
+        "name": "first row supplies all smallest pairs",
+        "args": [
+          [
+            1,
+            7,
+            11
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          3
+        ],
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            6
+          ]
+        ]
+      }
+    ],
+    "378": [
+      {
+        "name": "kth value crosses rows",
+        "args": [
+          [
+            [
+              1,
+              5,
+              9
+            ],
+            [
+              10,
+              11,
+              13
+            ],
+            [
+              12,
+              13,
+              15
+            ]
+          ],
+          8
+        ],
+        "expected": 13
+      }
+    ],
+    "480": [
+      {
+        "name": "odd window medians",
+        "args": [
+          [
+            1,
+            3,
+            -1,
+            -3,
+            5,
+            3,
+            6,
+            7
+          ],
+          3
+        ],
+        "expected": [
+          1,
+          -1,
+          -1,
+          3,
+          5,
+          6
+        ]
+      }
+    ],
+    "506": [
+      {
+        "name": "rank every competitor",
+        "args": [
+          [
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "expected": [
+          "Gold Medal",
+          "Silver Medal",
+          "Bronze Medal",
+          "4",
+          "5"
+        ]
+      }
+    ],
+    "658": [
+      {
+        "name": "equal distance favors smaller values",
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          4,
+          3
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "692": [
+      {
+        "name": "frequency then lexicographic tie-break",
+        "args": [
+          [
+            "i",
+            "love",
+            "leetcode",
+            "i",
+            "love",
+            "coding"
+          ],
+          2
+        ],
+        "expected": [
+          "i",
+          "love"
+        ]
+      }
+    ],
+    "703": [
+      {
+        "name": "kth largest updates",
+        "steps": [
+          {
+            "method": "constructor",
+            "args": [
+              3,
+              [
+                4,
+                5,
+                8,
+                2
+              ]
+            ],
+            "expected": null
+          },
+          {
+            "method": "add",
+            "args": [
+              3
+            ],
+            "expected": 4
+          },
+          {
+            "method": "add",
+            "args": [
+              5
+            ],
+            "expected": 5
+          },
+          {
+            "method": "add",
+            "args": [
+              10
+            ],
+            "expected": 5
+          },
+          {
+            "method": "add",
+            "args": [
+              9
+            ],
+            "expected": 8
+          },
+          {
+            "method": "add",
+            "args": [
+              4
+            ],
+            "expected": 8
+          }
+        ]
+      }
+    ],
+    "767": [
+      {
+        "name": "rearrange without adjacent duplicates",
+        "args": [
+          "aab"
+        ],
+        "expected": "aba"
+      }
+    ],
+    "1337": [
+      {
+        "name": "choose weakest row by index",
+        "args": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          1
+        ],
+        "expected": [
+          2
+        ]
+      }
+    ],
+    "1962": [
+      {
+        "name": "reduce one pile",
+        "args": [
+          [
+            5
+          ],
+          1
+        ],
+        "expected": 3
+      }
+    ],
+    "2530": [
+      {
+        "name": "two operations on one value",
+        "args": [
+          [
+            10
+          ],
+          2
+        ],
+        "expected": 14
+      }
+    ],
+    "211": [
+      {
+        "name": "wildcard consumes one character",
+        "steps": [
+          {
+            "method": "constructor",
+            "args": [],
+            "expected": null
+          },
+          {
+            "method": "addWord",
+            "args": [
+              "bad"
+            ],
+            "expected": null
+          },
+          {
+            "method": "search",
+            "args": [
+              ".ad"
+            ],
+            "expected": true
+          },
+          {
+            "method": "search",
+            "args": [
+              "b.."
+            ],
+            "expected": true
+          },
+          {
+            "method": "search",
+            "args": [
+              ".."
+            ],
+            "expected": false
+          }
+        ]
+      }
+    ],
+    "648": [
+      {
+        "name": "replace with shortest root",
+        "args": [
+          [
+            "cat",
+            "bat",
+            "rat"
+          ],
+          "the cattle was rattled by the battery"
+        ],
+        "expected": "the cat was rat by the bat"
+      }
+    ],
+    "677": [
+      {
+        "name": "prefix includes nested keys",
+        "steps": [
+          {
+            "method": "constructor",
+            "args": [],
+            "expected": null
+          },
+          {
+            "method": "insert",
+            "args": [
+              "apple",
+              3
+            ],
+            "expected": null
+          },
+          {
+            "method": "sum",
+            "args": [
+              "app"
+            ],
+            "expected": 3
+          },
+          {
+            "method": "insert",
+            "args": [
+              "app",
+              2
+            ],
+            "expected": null
+          },
+          {
+            "method": "sum",
+            "args": [
+              "ap"
+            ],
+            "expected": 5
+          }
+        ]
+      }
+    ],
+    "1268": [
+      {
+        "name": "limit sorted suggestions to three",
+        "args": [
+          [
+            "mobile",
+            "mouse",
+            "moneypot",
+            "monitor",
+            "mouse"
+          ],
+          "mouse"
+        ],
+        "expected": [
+          [
+            "mobile",
+            "moneypot",
+            "monitor"
+          ],
+          [
+            "mobile",
+            "moneypot",
+            "monitor"
+          ],
+          [
+            "mouse"
+          ],
+          [
+            "mouse"
+          ],
+          [
+            "mouse"
+          ]
+        ]
+      }
+    ],
+    "47": [
+      {
+        "name": "skip duplicate permutations",
+        "args": [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "77": [
+      {
+        "name": "choose two from four",
+        "args": [
+          4,
+          2
+        ],
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    ],
+    "52": [
+      {
+        "name": "four-queens has two arrangements",
+        "args": [
+          4
+        ],
+        "expected": 2
+      }
+    ],
+    "135": [
+      {
+        "name": "ratings descend then rise",
+        "args": [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "expected": 5
+      }
+    ],
+    "406": [
+      {
+        "name": "edge case",
+        "args": [
+          [
+            [
+              7,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              1
+            ]
+          ]
+        ],
+        "expected": "insert by height and in-front count"
+      }
+    ],
+    "630": [
+      {
+        "name": "greedily retain three courses",
+        "args": [
+          [
+            [
+              100,
+              200
+            ],
+            [
+              200,
+              1300
+            ],
+            [
+              1000,
+              1250
+            ],
+            [
+              2000,
+              3200
+            ]
+          ],
+          3
+        ],
+        "expected": 3
+      }
+    ],
+    "1005": [
+      {
+        "name": "flip the smallest positive value",
+        "args": [
+          [
+            4,
+            2,
+            3
+          ],
+          1
+        ],
+        "expected": 5
+      }
+    ],
+    "1029": [
+      {
+        "name": "split people between two cities",
+        "args": [
+          [
+            [
+              10,
+              20
+            ],
+            [
+              30,
+              200
+            ],
+            [
+              400,
+              50
+            ],
+            [
+              30,
+              20
+            ]
+          ]
+        ],
+        "expected": 110
+      }
+    ],
+    "1642": [
+      {
+        "name": "save ladder for largest climb",
+        "args": [
+          [
+            4,
+            2,
+            7,
+            6,
+            9,
+            14,
+            12
+          ],
+          5,
+          1
+        ],
+        "expected": 4
+      }
+    ],
+    "733": [
+      {
+        "name": "flood-fill four-direction component",
+        "args": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          1,
+          1,
+          2
+        ],
+        "expected": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "994": [
+      {
+        "name": "rotting spreads in four minutes",
+        "args": [
+          [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "1091": [
+      {
+        "name": "shortest diagonal path",
+        "args": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "1254": [
+      {
+        "name": "all land is one closed island",
+        "args": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "802": [
+      {
+        "name": "exclude nodes in cycles",
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              5
+            ],
+            [
+              0
+            ],
+            [
+              5
+            ],
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "1203": [
+      {
+        "name": "single ungrouped item",
+        "args": [
+          1,
+          1,
+          [
+            -1
+          ],
+          [
+            []
+          ]
+        ],
+        "expected": [
+          0
+        ]
+      }
+    ],
+    "1462": [
+      {
+        "name": "transitive prerequisite relation",
+        "args": [
+          3,
+          [
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "expected": [
+          true,
+          false
+        ]
+      }
+    ],
+    "2115": [
+      {
+        "name": "recipe becomes available from supplies",
+        "args": [
+          [
+            "bread"
+          ],
+          [
+            [
+              "yeast",
+              "flour"
+            ]
+          ],
+          [
+            "yeast",
+            "flour"
+          ]
+        ],
+        "expected": [
+          "bread"
+        ]
+      }
+    ],
+    "547": [
+      {
+        "name": "two connected components",
+        "args": [
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "990": [
+      {
+        "name": "contradictory equalities",
+        "args": [
+          [
+            "a==b",
+            "b!=a"
+          ]
+        ],
+        "expected": false
+      }
+    ],
+    "1202": [
+      {
+        "name": "sort connected index groups",
+        "args": [
+          "dcab",
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": "bacd"
+      }
+    ],
+    "1319": [
+      {
+        "name": "one redundant cable connects final node",
+        "args": [
+          4,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "1579": [
+      {
+        "name": "remove redundant edges for both users",
+        "args": [
+          4,
+          [
+            [
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              2,
+              3
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "1334": [
+      {
+        "name": "tie picks largest city index",
+        "args": [
+          4,
+          [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          4
+        ],
+        "expected": 3
+      }
+    ],
+    "1514": [
+      {
+        "name": "multiply probabilities on best path",
+        "args": [
+          3,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            0.5,
+            0.5,
+            0.2
+          ]
+        ],
+        "expected": 0.25
+      }
+    ],
+    "1631": [
+      {
+        "name": "minimize maximum step difference",
+        "args": [
+          [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              3,
+              8,
+              2
+            ],
+            [
+              5,
+              3,
+              5
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "1976": [
+      {
+        "name": "count equal shortest routes",
+        "args": [
+          7,
+          [
+            [
+              0,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              6,
+              3,
+              3
+            ],
+            [
+              3,
+              5,
+              1
+            ],
+            [
+              6,
+              5,
+              1
+            ],
+            [
+              2,
+              5,
+              1
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            [
+              4,
+              6,
+              2
+            ]
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "1102": [
+      {
+        "name": "maximize the path bottleneck",
+        "args": [
+          [
+            [
+              5,
+              4,
+              5
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              7,
+              4,
+              6
+            ]
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "1135": [
+      {
+        "name": "use cheapest spanning tree",
+        "args": [
+          3,
+          [
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ]
+        ],
+        "expected": 6
+      }
+    ],
+    "1168": [
+      {
+        "name": "compare wells with pipe connections",
+        "args": [
+          3,
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "1489": [
+      {
+        "name": "identify critical and pseudo-critical edges",
+        "args": [
+          5,
+          [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              0,
+              4,
+              3
+            ],
+            [
+              3,
+              4,
+              3
+            ],
+            [
+              1,
+              4,
+              6
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    ],
+    "279": [
+      {
+        "name": "one square is one",
+        "args": [
+          1
+        ],
+        "expected": 1
+      }
+    ],
+    "474": [
+      {
+        "name": "two-dimensional capacity boundary",
+        "args": [
+          [
+            "10",
+            "0001",
+            "111001",
+            "1",
+            "0"
+          ],
+          5,
+          3
+        ],
+        "expected": 4
+      }
+    ],
+    "879": [
+      {
+        "name": "count schemes meeting profit threshold",
+        "args": [
+          5,
+          3,
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "1049": [
+      {
+        "name": "partition stones into near-equal sums",
+        "args": [
+          [
+            2,
+            7,
+            4,
+            1,
+            8,
+            1
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "63": [
+      {
+        "name": "one route avoids obstacle",
+        "args": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "64": [
+      {
+        "name": "minimum sum around costly center",
+        "args": [
+          [
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ]
+          ]
+        ],
+        "expected": 7
+      }
+    ],
+    "120": [
+      {
+        "name": "choose minimum adjacent path",
+        "args": [
+          [
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              5,
+              7
+            ],
+            [
+              4,
+              1,
+              8,
+              3
+            ]
+          ]
+        ],
+        "expected": 11
+      }
+    ],
+    "221": [
+      {
+        "name": "largest square has side two",
+        "args": [
+          [
+            [
+              "1",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "1",
+              "0"
+            ]
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "931": [
+      {
+        "name": "minimum falling path",
+        "args": [
+          [
+            [
+              2,
+              1,
+              3
+            ],
+            [
+              6,
+              5,
+              4
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ]
+        ],
+        "expected": 13
+      }
+    ],
+    "516": [
+      {
+        "name": "repeated characters form palindrome subsequence",
+        "args": [
+          "bbbab"
+        ],
+        "expected": 4
+      }
+    ],
+    "583": [
+      {
+        "name": "delete unmatched characters",
+        "args": [
+          "sea",
+          "eat"
+        ],
+        "expected": 2
+      }
+    ],
+    "1312": [
+      {
+        "name": "insert to make palindrome",
+        "args": [
+          "mbadm"
+        ],
+        "expected": 2
+      }
+    ],
+    "137": [
+      {
+        "name": "one value appears once among triples",
+        "args": [
+          [
+            2,
+            2,
+            3,
+            2
+          ]
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  "comparators": {
+    "15": "unordered-nested",
+    "18": "unordered-nested",
+    "49": "unordered-nested",
+    "47": "unordered-nested",
+    "77": "unordered-nested",
+    "406": "exact"
+  }
+}

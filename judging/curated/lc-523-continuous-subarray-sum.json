@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "length-two subarray",
+      "args": [
+        [
+          23,
+          2,
+          4,
+          6,
+          7
+        ],
+        6
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-523-continuous-subarray-sum",
+  "kind": "function",
+  "entry": "checkSubarraySum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "bool",
+  "comparator": "exact"
+}

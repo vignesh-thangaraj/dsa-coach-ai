@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "name": "kth largest updates",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            3,
+            [
+              4,
+              5,
+              8,
+              2
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "method": "add",
+          "args": [
+            3
+          ],
+          "expected": 4
+        },
+        {
+          "method": "add",
+          "args": [
+            5
+          ],
+          "expected": 5
+        },
+        {
+          "method": "add",
+          "args": [
+            10
+          ],
+          "expected": 5
+        },
+        {
+          "method": "add",
+          "args": [
+            9
+          ],
+          "expected": 8
+        },
+        {
+          "method": "add",
+          "args": [
+            4
+          ],
+          "expected": 8
+        }
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-703-kth-largest-element-in-a-stream",
+  "kind": "sequence",
+  "names": {
+    "python": "KthLargest"
+  },
+  "class": "KthLargest",
+  "comparator": "exact"
+}

@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "name": "unique quadruplets",
+      "args": [
+        [
+          1,
+          0,
+          -1,
+          0,
+          -2,
+          2
+        ],
+        0
+      ],
+      "expected": [
+        [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        [
+          -2,
+          0,
+          0,
+          2
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-18-4sum",
+  "kind": "function",
+  "names": {
+    "python": "four_sum"
+  },
+  "entry": "fourSum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int[][]",
+  "comparator": "unordered-nested"
+}

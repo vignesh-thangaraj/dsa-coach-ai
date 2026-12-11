@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "odd list returns second middle",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "expected": [
+        3,
+        4,
+        5
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-876-middle-of-the-linked-list",
+  "kind": "function",
+  "entry": "middleNode",
+  "argTypes": [
+    "ListNode"
+  ],
+  "returnType": "ListNode",
+  "comparator": "exact"
+}

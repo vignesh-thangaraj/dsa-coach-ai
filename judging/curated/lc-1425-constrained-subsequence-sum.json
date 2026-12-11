@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "choose positive subsequence",
+      "args": [
+        [
+          10,
+          2,
+          -10,
+          5,
+          20
+        ],
+        2
+      ],
+      "expected": 37,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1425-constrained-subsequence-sum",
+  "kind": "function",
+  "entry": "constrainedSubsetSum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

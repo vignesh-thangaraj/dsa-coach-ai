@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "name": "disjoint lists",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "expected": [],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-160-intersection-of-two-linked-lists",
+  "kind": "function",
+  "entry": "getIntersectionNode",
+  "argTypes": [
+    "int",
+    "ListNode",
+    "ListNode",
+    "int",
+    "int"
+  ],
+  "returnType": "ListNode",
+  "comparator": "exact"
+}

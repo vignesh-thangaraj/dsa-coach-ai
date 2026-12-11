@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "name": "all land is one closed island",
+      "args": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1254-number-of-closed-islands",
+  "kind": "function",
+  "entry": "closedIsland",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

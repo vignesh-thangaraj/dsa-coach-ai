@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "split into two groups",
+      "args": [
+        [
+          7,
+          2,
+          5,
+          10,
+          8
+        ],
+        2
+      ],
+      "expected": 18,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-410-split-array-largest-sum",
+  "kind": "function",
+  "entry": "splitArray",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

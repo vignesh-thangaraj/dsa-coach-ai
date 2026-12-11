@@ -1,0 +1,162 @@
+{
+  "id": "lc-138-copy-list-with-random-pointer",
+  "kind": "function",
+  "entry": "copyRandomList",
+  "names": {
+    "python": "copy_random_list"
+  },
+  "argTypes": [
+    "ListNode"
+  ],
+  "returnType": "ListNode",
+  "comparator": "exact",
+  "mustCopy": 0,
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          [
+            3,
+            null
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          3,
+          null
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          null
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "empty list",
+      "args": [
+        []
+      ],
+      "expected": [],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "single self-random",
+      "args": [
+        [
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "all random to head",
+      "args": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}

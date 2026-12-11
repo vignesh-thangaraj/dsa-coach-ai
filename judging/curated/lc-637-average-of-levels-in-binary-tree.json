@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "name": "average each level",
+      "args": [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      "expected": [
+        3,
+        14.5,
+        11
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-637-average-of-levels-in-binary-tree",
+  "kind": "function",
+  "entry": "averageOfLevels",
+  "argTypes": [
+    "TreeNode"
+  ],
+  "returnType": "float[]",
+  "comparator": "exact"
+}

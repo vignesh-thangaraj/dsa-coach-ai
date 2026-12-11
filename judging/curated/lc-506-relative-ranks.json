@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "name": "rank every competitor",
+      "args": [
+        [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": [
+        "Gold Medal",
+        "Silver Medal",
+        "Bronze Medal",
+        "4",
+        "5"
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-506-relative-ranks",
+  "kind": "function",
+  "entry": "findRelativeRanks",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "string[]",
+  "comparator": "exact"
+}

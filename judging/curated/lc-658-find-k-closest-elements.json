@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "name": "equal distance favors smaller values",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        4,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-658-find-k-closest-elements",
+  "kind": "function",
+  "entry": "findClosestElements",
+  "argTypes": [
+    "int[]",
+    "int",
+    "int"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

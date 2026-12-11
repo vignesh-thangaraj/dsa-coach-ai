@@ -78,6 +78,7 @@ const PY_PARAM_BY_TYPE: Record<string, string> = {
   ListNodeRandom: "head",
   "ListNode[]": "lists",
   TreeNode: "root",
+  TreeNodeNext: "root",
   Graph: "graph",
   GraphNode: "node",
 };
@@ -94,7 +95,8 @@ function pyParams(argTypes: string[]): string[] {
 function pyNodeHint(types: string[]): string {
   const hints: string[] = [];
   if (types.some((t) => t.startsWith("ListNode"))) hints.push("ListNode has .val/.next");
-  if (types.includes("TreeNode")) hints.push("TreeNode has .val/.left/.right");
+  if (types.includes("TreeNodeNext")) hints.push("TreeNode has .val/.left/.right/.next");
+  else if (types.includes("TreeNode")) hints.push("TreeNode has .val/.left/.right");
   if (types.includes("ListNodeRandom")) hints.push("Node has .val/.next/.random");
   if (types.includes("GraphNode")) hints.push("Node has .val/.neighbors");
   return hints.length ? `# ${hints.join("; ")} (provided at runtime).\n` : "";
@@ -155,7 +157,7 @@ export function pythonStarter(m: Manifest): string {
 
 const TS_DECLS: Record<string, string> = {
   ListNode: "type ListNode = { val: number; next: ListNode | null };",
-  TreeNode: "type TreeNode = { val: number; left: TreeNode | null; right: TreeNode | null };",
+  TreeNode: "type TreeNode = { val: number; left: TreeNode | null; right: TreeNode | null; next?: TreeNode | null };",
   RandomNode: "type Node = { val: number; next: Node | null; random: Node | null };",
   GraphNode: "type Node = { val: number; neighbors: Node[] };",
 };
@@ -181,7 +183,7 @@ function tsType(sample: unknown, declared?: string): string {
     case "string[]": return "string[]";
     case "string[][]": case "char[][]": return "string[][]";
     case "ListNode": case "ListNodeCycle": return "ListNode | null";
-    case "TreeNode": return "TreeNode | null";
+    case "TreeNode": case "TreeNodeNext": return "TreeNode | null";
     case "ListNodeRandom": case "GraphNode": return "Node | null";
     case "ListNode[]": return "(ListNode | null)[]";
     default: return tsSampleType(sample);
@@ -200,7 +202,7 @@ function tsDeclsFor(argTypes: string[], returnType?: string): string {
   const decls: string[] = [];
   if (all.some((t) => t === "ListNode" || t === "ListNodeCycle" || t === "ListNode[]"))
     decls.push(TS_DECLS.ListNode);
-  if (all.includes("TreeNode")) decls.push(TS_DECLS.TreeNode);
+  if (all.includes("TreeNode") || all.includes("TreeNodeNext")) decls.push(TS_DECLS.TreeNode);
   if (all.includes("ListNodeRandom")) decls.push(TS_DECLS.RandomNode);
   if (all.includes("GraphNode")) decls.push(TS_DECLS.GraphNode);
   return decls.length ? decls.join("\n") + "\n\n" : "";
@@ -300,7 +302,7 @@ function jType(v: unknown): string {
 
 function javaType(sample: unknown, argType?: string): string {
   if (argType === "ListNode" || argType === "ListNodeCycle") return "ListNode";
-  if (argType === "TreeNode") return "TreeNode";
+  if (argType === "TreeNode" || argType === "TreeNodeNext") return "TreeNode";
   if (argType === "ListNodeRandom" || argType === "GraphNode") return "Node";
   if (argType === "ListNode[]") return "ListNode[]";
   if (argType === "char[][]") return "char[][]";
@@ -398,7 +400,9 @@ export function javaStarter(m: Manifest): string {
   const hints: string[] = [];
   const used = [...paramTypes, ret];
   if (used.includes("ListNode")) hints.push("ListNode has .val/.next");
-  if (used.includes("TreeNode")) hints.push("TreeNode has .val/.left/.right");
+  if (used.includes("TreeNodeNext")) hints.push("TreeNode has .val/.left/.right/.next");
+  else if (used.includes("TreeNode")) hints.push("TreeNode has .val/.left/.right");
+  if (used.includes("TreeNodeNext")) hints.push("TreeNode has .val/.left/.right/.next");
   if (argTypes.includes("ListNodeRandom")) hints.push("Node has .val/.next/.random");
   if (argTypes.includes("GraphNode")) hints.push("Node has .val/.neighbors");
   const nodeHint = hints.length ? `// ${hints.join("; ")} (provided).\n` : "";

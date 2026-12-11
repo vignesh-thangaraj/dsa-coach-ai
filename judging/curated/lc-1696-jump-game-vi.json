@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "name": "jump across negative values",
+      "args": [
+        [
+          1,
+          -1,
+          -2,
+          4,
+          -7,
+          3
+        ],
+        2
+      ],
+      "expected": 7,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1696-jump-game-vi",
+  "kind": "function",
+  "entry": "maxResult",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

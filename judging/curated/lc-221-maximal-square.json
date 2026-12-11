@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "name": "largest square has side two",
+      "args": [
+        [
+          [
+            "1",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        ]
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-221-maximal-square",
+  "kind": "function",
+  "entry": "maximalSquare",
+  "argTypes": [
+    "string[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

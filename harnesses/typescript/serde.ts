@@ -3,7 +3,7 @@
 // typing means the user's solution can read/rewire them without importing a class.
 
 type ListNode = { val: number; next: ListNode | null };
-type TreeNode = { val: number; left: TreeNode | null; right: TreeNode | null };
+type TreeNode = { val: number; left: TreeNode | null; right: TreeNode | null; next?: TreeNode | null };
 type RandomNode = { val: number; next: RandomNode | null; random: RandomNode | null };
 type GraphNode = { val: number; neighbors: GraphNode[] };
 
@@ -150,7 +150,7 @@ export function sharesNodes(input: unknown, output: unknown): boolean {
 
 export function deserializeArg(value: unknown, type: string): unknown {
   if (type === "ListNode") return listFromArray((value as number[]) ?? []);
-  if (type === "TreeNode") return treeFromArray((value as (number | null)[]) ?? []);
+  if (type === "TreeNode" || type === "TreeNodeNext") return treeFromArray((value as (number | null)[]) ?? []);
   if (type === "ListNodeCycle") return cycleListFromSpec(value as { values: number[]; pos: number });
   if (type === "ListNodeRandom") return randomListFromArray((value as [number, number | null][]) ?? []);
   if (type === "GraphNode") return graphFromAdj((value as number[][]) ?? []);
@@ -161,6 +161,21 @@ export function deserializeArg(value: unknown, type: string): unknown {
 export function serializeResult(value: unknown, type: string): unknown {
   if (type === "ListNode") return listToArray(value as ListNode | null);
   if (type === "TreeNode") return treeToArray(value as TreeNode | null);
+  if (type === "TreeNodeNext") {
+    const root = value as TreeNode | null;
+    const levels: number[][] = [];
+    for (let first = root; first;) {
+      const row: number[] = [];
+      let nextFirst: TreeNode | null = null;
+      for (let node: TreeNode | null = first; node; node = node.next ?? null) {
+        row.push(node.val);
+        if (!nextFirst) nextFirst = node.left ?? node.right;
+      }
+      levels.push(row);
+      first = nextFirst;
+    }
+    return levels;
+  }
   if (type === "ListNodeRandom") return randomListToArray(value as RandomNode | null);
   if (type === "GraphNode") return graphToAdj(value as GraphNode | null);
   if (type === "ListNode[]") return ((value as (ListNode | null)[]) ?? []).map(listToArray);

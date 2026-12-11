@@ -1,0 +1,99 @@
+{
+  "id": "lc-217-contains-duplicate",
+  "kind": "function",
+  "entry": "containsDuplicate",
+  "names": {
+    "python": "has_duplicate"
+  },
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "bool",
+  "comparator": "exact",
+  "cases": [
+    {
+      "name": "has a duplicate",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          3
+        ]
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "all unique",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "empty",
+      "args": [
+        []
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "all same",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "single",
+      "args": [
+        [
+          42
+        ]
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "mixed",
+      "args": [
+        [
+          1,
+          2,
+          2,
+          3,
+          3
+        ]
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}

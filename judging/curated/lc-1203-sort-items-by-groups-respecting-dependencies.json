@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "name": "single ungrouped item",
+      "args": [
+        1,
+        1,
+        [
+          -1
+        ],
+        [
+          []
+        ]
+      ],
+      "expected": [
+        0
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1203-sort-items-by-groups-respecting-dependencies",
+  "kind": "function",
+  "entry": "sortItems",
+  "argTypes": [
+    "int",
+    "int",
+    "int[]",
+    "int[][]"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

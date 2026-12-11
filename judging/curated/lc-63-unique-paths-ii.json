@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "name": "one route avoids obstacle",
+      "args": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-63-unique-paths-ii",
+  "kind": "function",
+  "entry": "uniquePathsWithObstacles",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

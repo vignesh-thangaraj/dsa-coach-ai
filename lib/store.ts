@@ -35,6 +35,8 @@ export type ProblemDetail = {
   pattern: { id: string; name: string };
   judgeableLanguages?: string[];
   starters?: Partial<Record<Language, string>>;
+  savedBuffers?: Partial<Record<Language, string>>;
+  lastLanguage?: Language | null;
   judgeKind?: "function" | "sequence" | "roundtrip" | null;
   sampleCount?: number;
   hiddenCount?: number;
@@ -52,6 +54,7 @@ export type RunResult = {
 
 export type JudgeTest = {
   name: string;
+  tags?: string[];
   /** "pass" | "fail" | "error" | "info" (custom input with no reference answer) */
   status: string;
   /** True for machine-generated (gen:/stress:) cases — grouped separately in the UI. */
@@ -155,18 +158,17 @@ export type Recommendation = {
 };
 
 export type Language = "typescript" | "javascript" | "python" | "java";
-export type ChatTurn = { role: "user" | "assistant"; content: string };
+export type ChatTurn = { role: "user" | "assistant"; content: string; mode?: TutorMode | null };
 
 export type HistoryItem = {
   id: string;
   createdAt: string;
-  verdict: string;
-  outcome: string;
-  passed: number;
-  total: number;
+  action: "run" | "submit";
+  verdict: string | null;
+  passed: number | null;
+  total: number | null;
   language: string;
   code: string;
-  confidence: number | null;
 };
 
 export const LANGUAGES: { id: Language; label: string; judged: boolean }[] = [
@@ -340,16 +342,24 @@ export async function selectProblem(id: string) {
     const data = await res.json();
     const problem: ProblemDetail = data.problem;
     const buffers: Record<Language, string> = {
-      typescript: problem.starters?.typescript ?? problem.starterCode,
-      javascript: problem.starters?.javascript ?? SCRATCH_STUB.javascript,
-      python: problem.starters?.python ?? SCRATCH_STUB.python,
-      java: problem.starters?.java ?? SCRATCH_STUB.java,
+      typescript: problem.savedBuffers?.typescript ?? problem.starters?.typescript ?? problem.starterCode,
+      javascript: problem.savedBuffers?.javascript ?? problem.starters?.javascript ?? SCRATCH_STUB.javascript,
+      python: problem.savedBuffers?.python ?? problem.starters?.python ?? SCRATCH_STUB.python,
+      java: problem.savedBuffers?.java ?? problem.starters?.java ?? SCRATCH_STUB.java,
     };
+    const offered = problem.judgeableLanguages?.length ? problem.judgeableLanguages : ["typescript"];
+    const validLangs: readonly string[] = ["typescript", "javascript", "python", "java"];
+    const initialLang: Language =
+      problem.lastLanguage &&
+      validLangs.includes(problem.lastLanguage) &&
+      offered.includes(problem.lastLanguage)
+        ? problem.lastLanguage
+        : "typescript";
     set({
       problem,
-      language: "typescript",
+      language: initialLang,
       buffers,
-      code: buffers.typescript,
+      code: buffers[initialLang],
     });
     void loadChat(id);
     void loadHistory(id);
@@ -360,10 +370,10 @@ export async function selectProblem(id: string) {
 
 export async function loadHistory(problemId: string) {
   try {
-    const res = await fetch(`/api/attempts?problemId=${encodeURIComponent(problemId)}`);
+    const res = await fetch(`/api/snapshots?problemId=${encodeURIComponent(problemId)}`);
     const data = await res.json();
-    if (state.problemId === problemId && Array.isArray(data.attempts)) {
-      set({ history: data.attempts as HistoryItem[] });
+    if (state.problemId === problemId && Array.isArray(data.snapshots)) {
+      set({ history: data.snapshots as HistoryItem[] });
     }
   } catch {
     /* non-critical */
@@ -414,9 +424,15 @@ export async function doRun(stdin?: string) {
     const res = await fetch("/api/run", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ code: state.code, stdin, language: state.language }),
+      body: JSON.stringify({
+        problemId: state.problemId,
+        code: state.code,
+        stdin,
+        language: state.language,
+      }),
     });
     set({ runResult: await res.json() });
+    if (state.problemId) void loadHistory(state.problemId);
   } catch (e) {
     set({
       runResult: {
@@ -450,6 +466,7 @@ export async function doRunTests(custom?: unknown[][]) {
       }),
     });
     set({ runTestsResult: await res.json() });
+    if (state.problemId) void loadHistory(state.problemId);
   } catch (e) {
     set({
       runTestsResult: {
@@ -576,9 +593,10 @@ export async function loadChat(problemId: string) {
     // Only adopt history if we're still on the same problem.
     if (state.problemId === problemId && Array.isArray(data.messages)) {
       set({
-        chat: data.messages.map((m: { role: string; content: string }) => ({
+        chat: data.messages.map((m: { role: string; content: string; mode?: string | null }) => ({
           role: m.role === "assistant" ? "assistant" : "user",
           content: m.content,
+          mode: (m.mode as TutorMode | null) ?? null,
         })),
       });
     }
@@ -592,8 +610,8 @@ export async function sendTutor(mode: TutorMode, text?: string) {
   const content = mode === "chat" ? (text ?? "").trim() : MODE_PROMPT[mode];
   if (!content) return;
 
-  const baseChat: ChatTurn[] = [...state.chat, { role: "user", content }];
-  set({ chat: [...baseChat, { role: "assistant", content: "" }], tutorStreaming: true });
+  const baseChat: ChatTurn[] = [...state.chat, { role: "user", content, mode }];
+  set({ chat: [...baseChat, { role: "assistant", content: "", mode }], tutorStreaming: true });
 
   const problem = state.problem
     ? {
@@ -630,11 +648,11 @@ export async function sendTutor(mode: TutorMode, text?: string) {
       const { value, done } = await reader.read();
       if (done) break;
       acc += decoder.decode(value, { stream: true });
-      set({ chat: [...baseChat, { role: "assistant", content: acc }] });
+      set({ chat: [...baseChat, { role: "assistant", content: acc, mode }] });
     }
   } catch (e) {
     set({
-      chat: [...baseChat, { role: "assistant", content: `[tutor error: ${String(e)}]` }],
+      chat: [...baseChat, { role: "assistant", content: `[tutor error: ${String(e)}]`, mode }],
     });
   } finally {
     set({ tutorStreaming: false });

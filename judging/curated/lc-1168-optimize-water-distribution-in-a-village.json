@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "name": "compare wells with pipe connections",
+      "args": [
+        3,
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ]
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1168-optimize-water-distribution-in-a-village",
+  "kind": "function",
+  "entry": "minCostToSupplyWater",
+  "argTypes": [
+    "int",
+    "int[]",
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

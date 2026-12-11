@@ -6,6 +6,7 @@ import {
   type ProblemProgress,
 } from "@/lib/store";
 import { computeXp, computeLevel, xpIntoLevel, xpToNextLevel } from "@/lib/gamify";
+import LogoutButton from "@/components/LogoutButton";
 
 const DIFF: Record<string, string> = { E: "Easy", M: "Med", H: "Hard" };
 const DIFF_LONG: Record<string, string> = { E: "Easy", M: "Medium", H: "Hard" };
@@ -95,6 +96,7 @@ export default function Dashboard() {
           <span className="appbar-pill">NeetCode 150</span>
         </div>
         <div className="appbar-actions">
+          <LogoutButton />
           <div className="streak-pill">
             <span className="flame">🔥</span>
             <b>{h?.streak ?? 0}</b>

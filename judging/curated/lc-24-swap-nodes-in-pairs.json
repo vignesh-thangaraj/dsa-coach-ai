@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "odd list leaves final node",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        2,
+        1,
+        3
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-24-swap-nodes-in-pairs",
+  "kind": "function",
+  "entry": "swapPairs",
+  "argTypes": [
+    "ListNode"
+  ],
+  "returnType": "ListNode",
+  "comparator": "exact"
+}

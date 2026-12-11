@@ -1,0 +1,125 @@
+{
+  "id": "lc-11-container-with-most-water",
+  "kind": "function",
+  "entry": "maxArea",
+  "names": {
+    "python": "max_area"
+  },
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact",
+  "cases": [
+    {
+      "name": "first example",
+      "args": [
+        [
+          1,
+          7,
+          2,
+          5,
+          4,
+          7,
+          3,
+          6
+        ]
+      ],
+      "expected": 36,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "all heights equal",
+      "args": [
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "two elements",
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "expected": 5,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "increasing heights",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "expected": 9,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "decreasing heights",
+      "args": [
+        [
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": 9,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "large values",
+      "args": [
+        [
+          1000,
+          999,
+          998,
+          997,
+          996,
+          995
+        ]
+      ],
+      "expected": 4975,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "minimum size",
+      "args": [
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "name": "overlapping meeting",
+      "args": [
+        [
+          [
+            0,
+            30
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            15,
+            20
+          ]
+        ]
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-252-meeting-rooms",
+  "kind": "function",
+  "entry": "canAttendMeetings",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "bool",
+  "comparator": "exact"
+}

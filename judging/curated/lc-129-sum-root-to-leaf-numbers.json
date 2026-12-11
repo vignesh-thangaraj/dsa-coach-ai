@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "name": "two root-to-leaf numbers",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 25,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-129-sum-root-to-leaf-numbers",
+  "kind": "function",
+  "entry": "sumNumbers",
+  "argTypes": [
+    "TreeNode"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

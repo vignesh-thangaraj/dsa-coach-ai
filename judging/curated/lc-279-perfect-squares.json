@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "name": "one square is one",
+      "args": [
+        1
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-279-perfect-squares",
+  "kind": "function",
+  "entry": "numSquares",
+  "argTypes": [
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

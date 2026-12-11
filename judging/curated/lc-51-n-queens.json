@@ -1,0 +1,72 @@
+{
+  "id": "lc-51-n-queens",
+  "kind": "function",
+  "entry": "solveNQueens",
+  "names": {
+    "python": "solve_n_queens"
+  },
+  "argTypes": [
+    "int"
+  ],
+  "returnType": "string[][]",
+  "comparator": "unordered-nested",
+  "cases": [
+    {
+      "name": "n = 4",
+      "args": [
+        4
+      ],
+      "expected": [
+        [
+          ".Q..",
+          "...Q",
+          "Q...",
+          "..Q."
+        ],
+        [
+          "..Q.",
+          "Q...",
+          "...Q",
+          ".Q.."
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "n = 1",
+      "args": [
+        1
+      ],
+      "expected": [
+        [
+          "Q"
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "n = 2 has no solution",
+      "args": [
+        2
+      ],
+      "expected": [],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "n = 3 has no solution",
+      "args": [
+        3
+      ],
+      "expected": [],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}

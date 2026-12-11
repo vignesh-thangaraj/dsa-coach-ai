@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "two-dimensional capacity boundary",
+      "args": [
+        [
+          "10",
+          "0001",
+          "111001",
+          "1",
+          "0"
+        ],
+        5,
+        3
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-474-ones-and-zeroes",
+  "kind": "function",
+  "entry": "findMaxForm",
+  "argTypes": [
+    "string[]",
+    "int",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

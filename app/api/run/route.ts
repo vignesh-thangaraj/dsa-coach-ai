@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { prisma } from "@/lib/db";
 import { run } from "@/lib/executor";
 
 export const runtime = "nodejs";
@@ -15,5 +16,26 @@ export async function POST(req: Request) {
       ? body.language
       : "typescript";
   const result = await run({ code: body.code, stdin: body.stdin, language, timeoutMs });
-  return NextResponse.json(result);
+
+  let snapshotId: string | undefined;
+  if (typeof body.problemId === "string" && body.problemId) {
+    const exists = await prisma.problem.findUnique({
+      where: { id: body.problemId },
+      select: { id: true },
+    });
+    if (exists) {
+      const snapshot = await prisma.codeSnapshot.create({
+        data: {
+          problemId: exists.id,
+          action: "run",
+          language,
+          code: body.code,
+          verdict: result.timedOut ? "tle" : result.exitCode === 0 ? "ok" : "error",
+        },
+      });
+      snapshotId = snapshot.id;
+    }
+  }
+
+  return NextResponse.json({ ...result, snapshotId });
 }

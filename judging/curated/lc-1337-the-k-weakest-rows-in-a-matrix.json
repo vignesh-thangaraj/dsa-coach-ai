@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "choose weakest row by index",
+      "args": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        1
+      ],
+      "expected": [
+        2
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1337-the-k-weakest-rows-in-a-matrix",
+  "kind": "function",
+  "entry": "kWeakestRows",
+  "argTypes": [
+    "int[][]",
+    "int"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

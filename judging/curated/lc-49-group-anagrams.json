@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "empty strings group together",
+      "args": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "expected": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-49-group-anagrams",
+  "kind": "function",
+  "entry": "groupAnagrams",
+  "argTypes": [
+    "string[]"
+  ],
+  "returnType": "string[][]",
+  "comparator": "unordered-nested"
+}

@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "name": "zero capacity never stores",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            0
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            1,
+            1
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": -1
+        }
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-460-lfu-cache",
+  "kind": "sequence",
+  "names": {
+    "python": "LFUCache"
+  },
+  "class": "LFUCache",
+  "comparator": "exact"
+}

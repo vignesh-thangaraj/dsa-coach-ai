@@ -31,6 +31,7 @@ model Problem {
   judged      Boolean         @default(false) // reference solution passes its tests
   genTests    GeneratedTest[]
   attempts    Attempt[]
+  snapshots   CodeSnapshot[]
 }
 
 enum Difficulty {
@@ -87,4 +88,20 @@ model ChatMessage {
   content   String
   mode      String?
   createdAt DateTime @default(now())
+}
+
+model CodeSnapshot {
+  id        String   @id @default(cuid())
+  problemId String
+  problem   Problem  @relation(fields: [problemId], references: [id])
+  action    String // "run" | "submit"
+  language  String   @default("typescript")
+  code      String
+  verdict   String?
+  passed    Int?
+  total     Int?
+  createdAt DateTime @default(now())
+
+  @@index([problemId, createdAt])
+  @@index([problemId, language, createdAt])
 }

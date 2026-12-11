@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "name": "replace with shortest root",
+      "args": [
+        [
+          "cat",
+          "bat",
+          "rat"
+        ],
+        "the cattle was rattled by the battery"
+      ],
+      "expected": "the cat was rat by the bat",
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-648-replace-words",
+  "kind": "function",
+  "entry": "replaceWords",
+  "argTypes": [
+    "string[]",
+    "string"
+  ],
+  "returnType": "string",
+  "comparator": "exact"
+}

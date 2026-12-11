@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "name": "valid window ends at final element",
+      "args": [
+        [
+          1,
+          5,
+          6,
+          7
+        ],
+        4
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+  "kind": "function",
+  "entry": "longestSubarray",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

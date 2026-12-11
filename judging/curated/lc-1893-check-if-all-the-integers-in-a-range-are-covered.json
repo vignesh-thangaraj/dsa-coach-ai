@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "adjacent ranges cover interval",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        1,
+        6
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1893-check-if-all-the-integers-in-a-range-are-covered",
+  "kind": "function",
+  "entry": "isCovered",
+  "argTypes": [
+    "int[][]",
+    "int",
+    "int"
+  ],
+  "returnType": "bool",
+  "comparator": "exact"
+}

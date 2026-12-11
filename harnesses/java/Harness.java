@@ -162,7 +162,7 @@ class ListNode {
 
 class TreeNode {
     int val;
-    TreeNode left, right;
+    TreeNode left, right, next;
     TreeNode() {}
     TreeNode(int val) { this.val = val; }
     TreeNode(int val, TreeNode left, TreeNode right) { this.val = val; this.left = left; this.right = right; }
@@ -382,6 +382,7 @@ class Serde {
     static Object serialize(Object o, String returnType) {
         if ("ListNodeRandom".equals(returnType)) return randomListToJson((Node) o);
         if ("GraphNode".equals(returnType)) return graphToJson((Node) o);
+        if ("TreeNodeNext".equals(returnType)) return treeNextToJson((TreeNode) o);
         if (o == null)
             return ("ListNode".equals(returnType) || "TreeNode".equals(returnType))
                 ? new ArrayList<>() : null;
@@ -425,6 +426,22 @@ class Serde {
         if (o instanceof Double || o instanceof Float) return ((Number) o).doubleValue();
         if (o instanceof Character) return o.toString();
         return o; // Boolean / String
+    }
+
+    static Object treeNextToJson(TreeNode root) {
+        List<Object> levels = new ArrayList<>();
+        TreeNode first = root;
+        while (first != null) {
+            List<Object> row = new ArrayList<>();
+            TreeNode nextFirst = null;
+            for (TreeNode n = first; n != null; n = n.next) {
+                row.add((long) n.val);
+                if (nextFirst == null) nextFirst = n.left != null ? n.left : n.right;
+            }
+            levels.add(row);
+            first = nextFirst;
+        }
+        return levels;
     }
 }
 

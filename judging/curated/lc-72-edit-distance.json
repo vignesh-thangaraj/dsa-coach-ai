@@ -1,0 +1,82 @@
+{
+  "id": "lc-72-edit-distance",
+  "kind": "function",
+  "entry": "minDistance",
+  "names": {
+    "python": "min_distance"
+  },
+  "argTypes": [
+    "string",
+    "string"
+  ],
+  "returnType": "int",
+  "comparator": "exact",
+  "cases": [
+    {
+      "name": "horse -> ros",
+      "args": [
+        "horse",
+        "ros"
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "intention -> execution",
+      "args": [
+        "intention",
+        "execution"
+      ],
+      "expected": 5,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "from empty",
+      "args": [
+        "",
+        "abc"
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "to empty",
+      "args": [
+        "abc",
+        ""
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "already equal",
+      "args": [
+        "same",
+        "same"
+      ],
+      "expected": 0,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "single replace",
+      "args": [
+        "a",
+        "b"
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}

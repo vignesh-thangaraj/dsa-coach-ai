@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "name": "first row supplies all smallest pairs",
+      "args": [
+        [
+          1,
+          7,
+          11
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        3
+      ],
+      "expected": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-373-find-k-pairs-with-smallest-sums",
+  "kind": "function",
+  "entry": "kSmallestPairs",
+  "argTypes": [
+    "int[]",
+    "int[]",
+    "int"
+  ],
+  "returnType": "int[][]",
+  "comparator": "exact"
+}

@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "name": "nearest eligible pair",
+      "args": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        1
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1499-max-value-of-equation",
+  "kind": "function",
+  "entry": "findMaxValueOfEquation",
+  "argTypes": [
+    "int[][]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "name": "threshold reached at divisor five",
+      "args": [
+        [
+          1,
+          2,
+          5,
+          9
+        ],
+        6
+      ],
+      "expected": 5,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1283-find-the-smallest-divisor-given-a-threshold",
+  "kind": "function",
+  "entry": "smallestDivisor",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

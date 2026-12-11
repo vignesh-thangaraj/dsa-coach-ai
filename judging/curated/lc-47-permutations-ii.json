@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "name": "skip duplicate permutations",
+      "args": [
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-47-permutations-ii",
+  "kind": "function",
+  "entry": "permuteUnique",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int[][]",
+  "comparator": "unordered-nested"
+}

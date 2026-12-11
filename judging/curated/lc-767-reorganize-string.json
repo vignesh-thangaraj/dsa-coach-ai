@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "name": "rearrange without adjacent duplicates",
+      "args": [
+        "aab"
+      ],
+      "expected": "aba",
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-767-reorganize-string",
+  "kind": "function",
+  "entry": "reorganizeString",
+  "argTypes": [
+    "string"
+  ],
+  "returnType": "string",
+  "comparator": "exact"
+}

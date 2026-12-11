@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "name": "minimum window at tail",
+      "args": [
+        [
+          2,
+          3,
+          1,
+          2,
+          4,
+          3
+        ],
+        7
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-209-minimum-size-subarray-sum",
+  "kind": "function",
+  "entry": "minSubArrayLen",
+  "argTypes": [
+    "int",
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

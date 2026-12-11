@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "split people between two cities",
+      "args": [
+        [
+          [
+            10,
+            20
+          ],
+          [
+            30,
+            200
+          ],
+          [
+            400,
+            50
+          ],
+          [
+            30,
+            20
+          ]
+        ]
+      ],
+      "expected": 110,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1029-two-city-scheduling",
+  "kind": "function",
+  "entry": "twoCitySchedCost",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

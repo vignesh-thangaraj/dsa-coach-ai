@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "name": "zero remainder and exact multiple",
+      "args": [
+        [
+          5,
+          0
+        ],
+        5
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-974-subarray-sums-divisible-by-k",
+  "kind": "function",
+  "entry": "subarraysDivByK",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

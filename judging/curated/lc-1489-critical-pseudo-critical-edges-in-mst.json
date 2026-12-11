@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "name": "identify critical and pseudo-critical edges",
+      "args": [
+        5,
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            4,
+            3
+          ],
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            1,
+            4,
+            6
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1489-critical-pseudo-critical-edges-in-mst",
+  "kind": "function",
+  "entry": "findCriticalAndPseudoCriticalEdges",
+  "argTypes": [
+    "int",
+    "int[][]"
+  ],
+  "returnType": "int[][]",
+  "comparator": "exact"
+}

@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "name": "partition stones into near-equal sums",
+      "args": [
+        [
+          2,
+          7,
+          4,
+          1,
+          8,
+          1
+        ]
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1049-last-stone-weight-ii",
+  "kind": "function",
+  "entry": "lastStoneWeightII",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

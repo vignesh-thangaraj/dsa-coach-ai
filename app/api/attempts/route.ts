@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import type { Outcome } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { deriveOutcome, schedule, type Verdict } from "@/lib/scoring";
 
@@ -64,7 +65,7 @@ export async function PATCH(req: Request) {
   if (!body || typeof body.attemptId !== "string") {
     return NextResponse.json({ error: "Missing 'attemptId'." }, { status: 400 });
   }
-  const data: { confidence?: number; notes?: string; outcome?: string } = {};
+  const data: { confidence?: number; notes?: string; outcome?: Outcome } = {};
   if (typeof body.confidence === "number") {
     data.confidence = Math.max(1, Math.min(5, Math.round(body.confidence)));
   }
@@ -73,7 +74,7 @@ export async function PATCH(req: Request) {
     typeof body.outcome === "string" &&
     ["clean", "hinted", "solution", "failed"].includes(body.outcome)
   ) {
-    data.outcome = body.outcome;
+    data.outcome = body.outcome as Outcome;
   }
   try {
     const updated = await prisma.attempt.update({ where: { id: body.attemptId }, data });

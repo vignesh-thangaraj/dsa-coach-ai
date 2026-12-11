@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "name": "monotone span reset",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "next",
+          "args": [
+            100
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            80
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            120
+          ],
+          "expected": 3
+        },
+        {
+          "method": "next",
+          "args": [
+            70
+          ],
+          "expected": 1
+        }
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-901-online-stock-span",
+  "kind": "sequence",
+  "names": {
+    "python": "StockSpanner"
+  },
+  "class": "StockSpanner",
+  "comparator": "exact"
+}

@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "name": "zigzag direction alternates",
+      "args": [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      "expected": [
+        [
+          3
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          15,
+          7
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-103-binary-tree-zigzag-level-order-traversal",
+  "kind": "function",
+  "entry": "zigzagLevelOrder",
+  "argTypes": [
+    "TreeNode"
+  ],
+  "returnType": "int[][]",
+  "comparator": "exact"
+}

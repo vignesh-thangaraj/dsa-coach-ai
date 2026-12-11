@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "name": "one value appears once among triples",
+      "args": [
+        [
+          2,
+          2,
+          3,
+          2
+        ]
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-137-single-number-ii",
+  "kind": "function",
+  "entry": "singleNumber",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

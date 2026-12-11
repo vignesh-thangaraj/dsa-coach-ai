@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "name": "prefix includes nested keys",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "insert",
+          "args": [
+            "apple",
+            3
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "app"
+          ],
+          "expected": 3
+        },
+        {
+          "method": "insert",
+          "args": [
+            "app",
+            2
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "ap"
+          ],
+          "expected": 5
+        }
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-677-map-sum-pairs",
+  "kind": "sequence",
+  "names": {
+    "python": "MapSum"
+  },
+  "class": "MapSum",
+  "comparator": "exact"
+}

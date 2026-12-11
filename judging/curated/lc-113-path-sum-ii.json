@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "name": "one matching root-to-leaf path",
+      "args": [
+        [
+          5,
+          4,
+          8,
+          11,
+          null,
+          13,
+          4,
+          7,
+          2,
+          null,
+          null,
+          null,
+          1
+        ],
+        22
+      ],
+      "expected": [
+        [
+          5,
+          4,
+          11,
+          2
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-113-path-sum-ii",
+  "kind": "function",
+  "entry": "pathSum",
+  "argTypes": [
+    "TreeNode",
+    "int"
+  ],
+  "returnType": "int[][]",
+  "comparator": "exact"
+}

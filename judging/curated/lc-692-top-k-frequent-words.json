@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "name": "frequency then lexicographic tie-break",
+      "args": [
+        [
+          "i",
+          "love",
+          "leetcode",
+          "i",
+          "love",
+          "coding"
+        ],
+        2
+      ],
+      "expected": [
+        "i",
+        "love"
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-692-top-k-frequent-words",
+  "kind": "function",
+  "entry": "topKFrequent",
+  "argTypes": [
+    "string[]",
+    "int"
+  ],
+  "returnType": "string[]",
+  "comparator": "exact"
+}

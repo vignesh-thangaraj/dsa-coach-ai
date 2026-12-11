@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "wraparound next greater element",
+      "args": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "expected": [
+        2,
+        -1,
+        2
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-503-next-greater-element-ii",
+  "kind": "function",
+  "entry": "nextGreaterElements",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

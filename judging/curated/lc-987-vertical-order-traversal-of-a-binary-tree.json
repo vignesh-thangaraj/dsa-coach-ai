@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "name": "sort values sharing a column and row",
+      "args": [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      "expected": [
+        [
+          9
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          20
+        ],
+        [
+          7
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-987-vertical-order-traversal-of-a-binary-tree",
+  "kind": "function",
+  "entry": "verticalTraversal",
+  "argTypes": [
+    "TreeNode"
+  ],
+  "returnType": "int[][]",
+  "comparator": "exact"
+}

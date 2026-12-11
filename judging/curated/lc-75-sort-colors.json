@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "name": "all three colors",
+      "args": [
+        [
+          2,
+          0,
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-75-sort-colors",
+  "kind": "function",
+  "entry": "sortColors",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int[]",
+  "resultFrom": 0,
+  "comparator": "exact"
+}

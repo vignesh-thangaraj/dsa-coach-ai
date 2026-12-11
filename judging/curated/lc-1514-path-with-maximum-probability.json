@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "name": "multiply probabilities on best path",
+      "args": [
+        3,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          0.5,
+          0.5,
+          0.2
+        ]
+      ],
+      "expected": 0.25,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1514-path-with-maximum-probability",
+  "kind": "function",
+  "entry": "maxProbability",
+  "argTypes": [
+    "int",
+    "int[][]",
+    "float[]",
+    "int",
+    "int"
+  ],
+  "returnType": "float",
+  "comparator": "exact"
+}

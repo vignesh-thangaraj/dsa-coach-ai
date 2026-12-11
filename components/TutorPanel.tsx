@@ -5,12 +5,42 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { useStore, sendTutor, type TutorMode } from "@/lib/store";
 
-const MODES: { mode: Exclude<TutorMode, "chat">; label: string; needsProblem: boolean }[] = [
-  { mode: "hint", label: "Hint", needsProblem: true },
-  { mode: "explain_pattern", label: "Explain pattern", needsProblem: true },
-  { mode: "review", label: "Review", needsProblem: true },
-  { mode: "pick_next", label: "Pick next", needsProblem: false },
+const MODES: { mode: Exclude<TutorMode, "chat">; icon: string; label: string; needsProblem: boolean }[] = [
+  { mode: "hint", icon: "💡", label: "Hint", needsProblem: true },
+  { mode: "explain_pattern", icon: "🧩", label: "Explain pattern", needsProblem: true },
+  { mode: "review", icon: "🔍", label: "Review", needsProblem: true },
+  { mode: "pick_next", icon: "🎯", label: "Pick next", needsProblem: false },
 ];
+
+const MODE_BADGE: Partial<Record<TutorMode, string>> = {
+  hint: "💡 Hint",
+  explain_pattern: "🧩 Pattern",
+  review: "🔍 Review",
+  pick_next: "🎯 Pick next",
+};
+
+function CopyButton({ text }: { text: string }) {
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1500);
+    } catch {
+      /* ignore clipboard errors */
+    }
+  };
+  return (
+    <button
+      type="button"
+      className="tutor-copy-btn"
+      onClick={() => void copy()}
+      title="Copy response"
+    >
+      {copied ? "Copied ✓" : "Copy"}
+    </button>
+  );
+}
 
 export default function TutorPanel() {
   const chat = useStore((s) => s.chat);
@@ -41,39 +71,68 @@ export default function TutorPanel() {
             onClick={() => void sendTutor(m.mode)}
             title={m.needsProblem && !problem ? "Load a problem first" : undefined}
           >
-            {m.mode === "hint" ? "💡 Hint" : m.label}
+            <span>{m.icon}</span>
+            <span>{m.label}</span>
           </button>
         ))}
       </div>
 
-      <div className="panel-body" ref={scrollRef}>
-        {chat.length === 0 && (
-          <p className="muted">
-            Ask the tutor anything, or use a mode button. It sees the current
-            problem, your code, and which tests failed.
-          </p>
-        )}
-        {chat.map((m, i) => (
-          <div key={i} className="tutor-turn">
-            <div
-              className="tutor-turn-role"
-              style={{ color: m.role === "user" ? "var(--accent)" : "var(--muted)" }}
-            >
-              {m.role === "user" ? "You" : "Tutor"}
-            </div>
-            {m.role === "assistant" ? (
-              <div className="md">
-                <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                  {m.content || (streaming && i === chat.length - 1 ? "…" : "")}
-                </ReactMarkdown>
-              </div>
-            ) : (
-              <div style={{ whiteSpace: "pre-wrap", wordBreak: "break-word", fontSize: 13.5 }}>
-                {m.content}
-              </div>
-            )}
+      <div className="panel-body tutor-feed" ref={scrollRef}>
+        {chat.length === 0 ? (
+          <div className="tutor-empty">
+            <div className="tutor-empty-icon">✦</div>
+            <div className="tutor-empty-title">AI Interview Tutor</div>
+            <p className="tutor-empty-desc">
+              Ask a question below or pick a quick action above. I can see the current
+              problem, your code, and any failing test cases.
+            </p>
           </div>
-        ))}
+        ) : (
+          chat.map((m, i) => {
+            const isUser = m.role === "user";
+            const isStreamingTurn = !isUser && streaming && i === chat.length - 1;
+            const modeTag = m.mode ? MODE_BADGE[m.mode] : undefined;
+
+            if (isUser) {
+              return (
+                <div key={i} className="tutor-msg user">
+                  <div className="tutor-user-meta">
+                    {modeTag && <span className="tutor-mode-pill">{modeTag}</span>}
+                    <span className="tutor-who">You</span>
+                  </div>
+                  <div className="tutor-user-bubble">{m.content}</div>
+                </div>
+              );
+            }
+
+            return (
+              <div key={i} className="tutor-msg assistant">
+                <div className="tutor-assistant-card">
+                  <div className="tutor-assistant-head">
+                    <span className="tutor-assistant-avatar" aria-hidden="true">✦</span>
+                    <span className="tutor-assistant-name">AI Tutor</span>
+                    {modeTag && <span className="tutor-mode-pill subtle">{modeTag}</span>}
+                    {isStreamingTurn ? (
+                      <span className="tutor-streaming-pill">
+                        <span className="tutor-dot" />
+                        Thinking…
+                      </span>
+                    ) : (
+                      m.content && <CopyButton text={m.content} />
+                    )}
+                  </div>
+                  <div className="tutor-assistant-body md">
+                    {m.content ? (
+                      <ReactMarkdown remarkPlugins={[remarkGfm]}>{m.content}</ReactMarkdown>
+                    ) : isStreamingTurn ? (
+                      <span className="muted">Drafting response…</span>
+                    ) : null}
+                  </div>
+                </div>
+              </div>
+            );
+          })
+        )}
       </div>
 
       <div className="tutor-composer">

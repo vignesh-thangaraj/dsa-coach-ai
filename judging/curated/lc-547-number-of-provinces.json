@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "name": "two connected components",
+      "args": [
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-547-number-of-provinces",
+  "kind": "function",
+  "entry": "findCircleNum",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

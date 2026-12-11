@@ -1,10 +1,10 @@
 import { prisma } from "@/lib/db";
+import { getTutorModel, buildSystemPrompt, type TutorMode } from "@/lib/llm";
 import {
-  getAnthropic,
-  buildSystemPrompt,
-  TUTOR_MODEL,
-  type TutorMode,
-} from "@/lib/anthropic";
+  AIMessage,
+  HumanMessage,
+  SystemMessage,
+} from "@langchain/core/messages";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -13,7 +13,11 @@ type Turn = { role: "user" | "assistant"; content: string };
 
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
-  if (!body || !Array.isArray(body.conversation) || body.conversation.length === 0) {
+  if (
+    !body ||
+    !Array.isArray(body.conversation) ||
+    body.conversation.length === 0
+  ) {
     return Response.json({ error: "Missing 'conversation'." }, { status: 400 });
   }
 
@@ -34,30 +38,32 @@ export async function POST(req: Request) {
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
       try {
-        const anthropic = getAnthropic();
-        const messageStream = anthropic.messages.stream({
-          model: TUTOR_MODEL,
-          max_tokens: 2048,
-          system,
-          messages: conversation.map((t) => ({
-            role: t.role,
-            content: t.content,
-          })),
-        });
+        const model = await getTutorModel();
+        const messageStream = await model.stream([
+          new SystemMessage(system),
+          ...conversation.map((t) =>
+            t.role === "user"
+              ? new HumanMessage(t.content)
+              : new AIMessage(t.content),
+          ),
+        ]);
 
-        for await (const event of messageStream) {
-          if (
-            event.type === "content_block_delta" &&
-            event.delta.type === "text_delta"
-          ) {
-            full += event.delta.text;
-            controller.enqueue(encoder.encode(event.delta.text));
+        for await (const chunk of messageStream) {
+          const text =
+            typeof chunk.content === "string"
+              ? chunk.content
+              : chunk.content
+                  .filter((part) => part.type === "text")
+                  .map((part) => part.text)
+                  .join("");
+          if (text) {
+            full += text;
+            controller.enqueue(encoder.encode(text));
           }
         }
       } catch (err) {
-        const msg =
-          err instanceof Error ? err.message : "unknown error";
-        const note = `\n\n[tutor error: ${msg}\nIf this is an auth error, set ANTHROPIC_API_KEY in .env.local and restart the dev server.]`;
+        const msg = err instanceof Error ? err.message : "unknown error";
+        const note = `\n\n[tutor error: ${msg}\nCheck your LLM_* / TUTOR_MODEL settings and API key in .env, then restart the app.]`;
         full += note;
         controller.enqueue(encoder.encode(note));
       } finally {

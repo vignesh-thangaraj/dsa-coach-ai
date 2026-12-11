@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "name": "single filled cell",
+      "args": [
+        [
+          [
+            "1"
+          ]
+        ]
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-85-maximal-rectangle",
+  "kind": "function",
+  "entry": "maximalRectangle",
+  "argTypes": [
+    "string[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

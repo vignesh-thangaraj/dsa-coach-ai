@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "name": "transitive prerequisite relation",
+      "args": [
+        3,
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "expected": [
+        true,
+        false
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1462-course-schedule-iv",
+  "kind": "function",
+  "entry": "checkIfPrerequisite",
+  "argTypes": [
+    "int",
+    "int[][]",
+    "int[][]"
+  ],
+  "returnType": "bool[]",
+  "comparator": "exact"
+}

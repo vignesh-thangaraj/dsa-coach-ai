@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "smallest pair",
+      "args": [
+        [
+          2,
+          7,
+          11,
+          15
+        ],
+        9
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1-two-sum",
+  "kind": "function",
+  "entry": "twoSum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

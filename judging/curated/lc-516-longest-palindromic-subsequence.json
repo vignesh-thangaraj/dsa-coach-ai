@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "name": "repeated characters form palindrome subsequence",
+      "args": [
+        "bbbab"
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-516-longest-palindromic-subsequence",
+  "kind": "function",
+  "entry": "longestPalindromeSubseq",
+  "argTypes": [
+    "string"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

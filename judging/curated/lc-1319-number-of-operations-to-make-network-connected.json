@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "name": "one redundant cable connects final node",
+      "args": [
+        4,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1319-number-of-operations-to-make-network-connected",
+  "kind": "function",
+  "entry": "makeConnected",
+  "argTypes": [
+    "int",
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "name": "flip the smallest positive value",
+      "args": [
+        [
+          4,
+          2,
+          3
+        ],
+        1
+      ],
+      "expected": 5,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1005-maximize-sum-of-array-after-k-negations",
+  "kind": "function",
+  "entry": "largestSumAfterKNegations",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

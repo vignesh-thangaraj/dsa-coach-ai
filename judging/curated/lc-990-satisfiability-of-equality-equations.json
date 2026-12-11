@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "name": "contradictory equalities",
+      "args": [
+        [
+          "a==b",
+          "b!=a"
+        ]
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-990-satisfiability-of-equality-equations",
+  "kind": "function",
+  "entry": "equationsPossible",
+  "argTypes": [
+    "string[]"
+  ],
+  "returnType": "bool",
+  "comparator": "exact"
+}

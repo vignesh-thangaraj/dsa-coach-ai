@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "name": "even length palindrome",
+      "args": [
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "two different nodes",
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-234-palindrome-linked-list",
+  "kind": "function",
+  "entry": "isPalindrome",
+  "argTypes": [
+    "ListNode"
+  ],
+  "returnType": "bool",
+  "comparator": "exact"
+}

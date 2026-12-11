@@ -8,6 +8,8 @@ prisma/dev.db
 prisma/dev.db-journal
 .DS_Store
 next-env.d.ts
+*.tsbuildinfo
+.github/modernize/
 
 # judging/problems is a build artifact — rebuilt from judging/curated + judging/generators
 # by prisma/build-cases.ts (runs automatically before dev/start)

@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "closest sum with negatives",
+      "args": [
+        [
+          -1,
+          2,
+          1,
+          -4
+        ],
+        1
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-16-3sum-closest",
+  "kind": "function",
+  "names": {
+    "python": "three_sum_closest"
+  },
+  "entry": "threeSumClosest",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

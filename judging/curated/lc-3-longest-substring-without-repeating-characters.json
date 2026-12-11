@@ -1,0 +1,85 @@
+{
+  "id": "lc-3-longest-substring-without-repeating-characters",
+  "kind": "function",
+  "entry": "lengthOfLongestSubstring",
+  "names": {
+    "python": "length_of_longest_substring"
+  },
+  "argTypes": [
+    "string"
+  ],
+  "returnType": "int",
+  "comparator": "exact",
+  "cases": [
+    {
+      "name": "should return the correct length for 'zxyzxyz'",
+      "args": [
+        "zxyzxyz"
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "should return the correct length for 'xxxx'",
+      "args": [
+        "xxxx"
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "should return 0 for an empty string",
+      "args": [
+        ""
+      ],
+      "expected": 0,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "should return the length of the entire string when there are no duplicates",
+      "args": [
+        "abcdef"
+      ],
+      "expected": 6,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "should return the correct length for a complex mixed string",
+      "args": [
+        "abcabcbb"
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "should handle special characters and numbers",
+      "args": [
+        "a1b2c3!"
+      ],
+      "expected": 7,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "should return the correct length for a single character string",
+      "args": [
+        "a"
+      ],
+      "expected": 1,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}

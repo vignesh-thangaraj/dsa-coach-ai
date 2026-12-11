@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "name": "all-zero binary array",
+      "args": [
+        [
+          0,
+          0,
+          0
+        ],
+        0
+      ],
+      "expected": 6,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-930-binary-subarrays-with-sum",
+  "kind": "function",
+  "entry": "numSubarraysWithSum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

@@ -171,7 +171,13 @@ export async function generateFor(slug: string): Promise<boolean> {
   }
 
   const kept = manifest.cases.filter(
-    (c) => !c.name.startsWith("gen: ") && !c.name.startsWith("stress: "),
+    (c) => {
+      const name = (c as { name?: unknown }).name;
+      return (
+        typeof name !== "string" ||
+        (!name.startsWith("gen: ") && !name.startsWith("stress: "))
+      );
+    },
   );
   manifest.cases = [...kept, ...out] as typeof manifest.cases;
   const manifestPath = outPath;

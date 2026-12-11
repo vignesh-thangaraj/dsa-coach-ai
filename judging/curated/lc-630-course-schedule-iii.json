@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "name": "greedily retain three courses",
+      "args": [
+        [
+          [
+            100,
+            200
+          ],
+          [
+            200,
+            1300
+          ],
+          [
+            1000,
+            1250
+          ],
+          [
+            2000,
+            3200
+          ]
+        ],
+        3
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-630-course-schedule-iii",
+  "kind": "function",
+  "entry": "scheduleCourse",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

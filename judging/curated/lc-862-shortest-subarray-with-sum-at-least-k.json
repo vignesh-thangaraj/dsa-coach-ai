@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "name": "shortest qualifying subarray",
+      "args": [
+        [
+          84,
+          -37,
+          32,
+          40,
+          95
+        ],
+        167
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-862-shortest-subarray-with-sum-at-least-k",
+  "kind": "function",
+  "entry": "shortestSubarray",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

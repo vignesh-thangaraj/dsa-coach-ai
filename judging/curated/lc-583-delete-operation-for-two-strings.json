@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "name": "delete unmatched characters",
+      "args": [
+        "sea",
+        "eat"
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-583-delete-operation-for-two-strings",
+  "kind": "function",
+  "entry": "minDistance",
+  "argTypes": [
+    "string",
+    "string"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

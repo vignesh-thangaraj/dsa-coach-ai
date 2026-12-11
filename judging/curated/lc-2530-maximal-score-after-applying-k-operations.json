@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "name": "two operations on one value",
+      "args": [
+        [
+          10
+        ],
+        2
+      ],
+      "expected": 14,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-2530-maximal-score-after-applying-k-operations",
+  "kind": "function",
+  "entry": "maxKelements",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "long",
+  "comparator": "exact"
+}

@@ -1,0 +1,75 @@
+{
+  "cases": [
+    {
+      "name": "count equal shortest routes",
+      "args": [
+        7,
+        [
+          [
+            0,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            6,
+            3,
+            3
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            6,
+            5,
+            1
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            4,
+            6,
+            2
+          ]
+        ]
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1976-number-of-ways-to-arrive-at-destination",
+  "kind": "function",
+  "entry": "countPaths",
+  "argTypes": [
+    "int",
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "name": "limit sorted suggestions to three",
+      "args": [
+        [
+          "mobile",
+          "mouse",
+          "moneypot",
+          "monitor",
+          "mouse"
+        ],
+        "mouse"
+      ],
+      "expected": [
+        [
+          "mobile",
+          "moneypot",
+          "monitor"
+        ],
+        [
+          "mobile",
+          "moneypot",
+          "monitor"
+        ],
+        [
+          "mouse"
+        ],
+        [
+          "mouse"
+        ],
+        [
+          "mouse"
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1268-search-suggestions-system",
+  "kind": "function",
+  "entry": "suggestedProducts",
+  "argTypes": [
+    "string[]",
+    "string"
+  ],
+  "returnType": "string[][]",
+  "comparator": "exact"
+}

@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "name": "pivot at first position",
+      "args": [
+        [
+          2,
+          1,
+          -1
+        ]
+      ],
+      "expected": 0,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-724-find-pivot-index",
+  "kind": "function",
+  "entry": "pivotIndex",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

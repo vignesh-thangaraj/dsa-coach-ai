@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "name": "path reaches target leaf",
+      "args": [
+        [
+          5,
+          4,
+          8,
+          11,
+          null,
+          13,
+          4,
+          7,
+          2,
+          null,
+          null,
+          null,
+          1
+        ],
+        22
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-112-path-sum",
+  "kind": "function",
+  "entry": "hasPathSum",
+  "argTypes": [
+    "TreeNode",
+    "int"
+  ],
+  "returnType": "bool",
+  "comparator": "exact"
+}

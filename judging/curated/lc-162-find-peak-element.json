@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "name": "single element peak",
+      "args": [
+        [
+          1
+        ]
+      ],
+      "expected": 0,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-162-find-peak-element",
+  "kind": "function",
+  "entry": "findPeakElement",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

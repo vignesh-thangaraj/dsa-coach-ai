@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "name": "recover swapped BST nodes",
+      "args": [
+        [
+          3,
+          1,
+          4,
+          null,
+          null,
+          2
+        ]
+      ],
+      "expected": [
+        2,
+        1,
+        4,
+        null,
+        null,
+        3
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-99-recover-binary-search-tree",
+  "kind": "function",
+  "entry": "recoverTree",
+  "argTypes": [
+    "TreeNode"
+  ],
+  "returnType": "TreeNode",
+  "resultFrom": 0,
+  "comparator": "exact"
+}

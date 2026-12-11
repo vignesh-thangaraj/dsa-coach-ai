@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "name": "zeros move to the end",
+      "args": [
+        [
+          0,
+          1,
+          0,
+          3,
+          12
+        ]
+      ],
+      "expected": [
+        1,
+        3,
+        12,
+        0,
+        0
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-283-move-zeroes",
+  "kind": "function",
+  "entry": "moveZeroes",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int[]",
+  "resultFrom": 0,
+  "comparator": "exact"
+}

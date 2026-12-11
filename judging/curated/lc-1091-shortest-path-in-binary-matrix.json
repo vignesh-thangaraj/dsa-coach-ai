@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "name": "shortest diagonal path",
+      "args": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1091-shortest-path-in-binary-matrix",
+  "kind": "function",
+  "entry": "shortestPathBinaryMatrix",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

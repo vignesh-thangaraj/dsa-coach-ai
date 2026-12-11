@@ -12,6 +12,7 @@ class TreeNode:
         self.val = val
         self.left = left
         self.right = right
+        self.next = None
 
 
 class Node:
@@ -176,7 +177,7 @@ def deserialize_arg(value, type_):
         return float(value)
     if type_ == "ListNode":
         return _list_from_array(value or [])
-    if type_ == "TreeNode":
+    if type_ in ("TreeNode", "TreeNodeNext"):
         return _tree_from_array(value or [])
     if type_ == "ListNodeCycle":
         return _cycle_list_from_spec(value or {})
@@ -194,6 +195,21 @@ def serialize_result(value, type_):
         return _list_to_array(value)
     if type_ == "TreeNode":
         return _tree_to_array(value)
+    if type_ == "TreeNodeNext":
+        levels = []
+        first = value
+        while first is not None:
+            row = []
+            node = first
+            next_first = None
+            while node is not None:
+                row.append(node.val)
+                if next_first is None:
+                    next_first = node.left or node.right
+                node = node.next
+            levels.append(row)
+            first = next_first
+        return levels
     if type_ == "ListNodeRandom":
         return _random_list_to_array(value)
     if type_ == "GraphNode":

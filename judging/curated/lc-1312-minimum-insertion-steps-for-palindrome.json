@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "name": "insert to make palindrome",
+      "args": [
+        "mbadm"
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1312-minimum-insertion-steps-for-palindrome",
+  "kind": "function",
+  "entry": "minInsertions",
+  "argTypes": [
+    "string"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

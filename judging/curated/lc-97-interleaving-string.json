@@ -1,0 +1,101 @@
+{
+  "id": "lc-97-interleaving-string",
+  "kind": "function",
+  "entry": "isInterleave",
+  "names": {
+    "python": "is_interleave"
+  },
+  "argTypes": [
+    "string",
+    "string",
+    "string"
+  ],
+  "returnType": "bool",
+  "comparator": "exact",
+  "cases": [
+    {
+      "name": "classic true",
+      "args": [
+        "aabcc",
+        "dbbca",
+        "aadbbcbcac"
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "classic false",
+      "args": [
+        "aabcc",
+        "dbbca",
+        "aadbbbaccc"
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "all empty",
+      "args": [
+        "",
+        "",
+        ""
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "one side empty",
+      "args": [
+        "",
+        "b",
+        "b"
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "other side empty",
+      "args": [
+        "a",
+        "",
+        "a"
+      ],
+      "expected": true,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "order violated",
+      "args": [
+        "ab",
+        "cd",
+        "abdc"
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "length mismatch",
+      "args": [
+        "a",
+        "b",
+        "abc"
+      ],
+      "expected": false,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}

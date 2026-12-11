@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "name": "third fruit type ends window",
+      "args": [
+        [
+          1,
+          2,
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-904-fruit-into-baskets",
+  "kind": "function",
+  "entry": "totalFruit",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "name": "disjoint segments",
+      "args": [
+        [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            4,
+            7,
+            7
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          4,
+          7,
+          7
+        ]
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1943-describe-the-painting",
+  "kind": "function",
+  "entry": "splitPainting",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "long[][]",
+  "comparator": "exact"
+}

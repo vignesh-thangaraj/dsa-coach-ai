@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "name": "four-queens has two arrangements",
+      "args": [
+        4
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-52-n-queens-ii",
+  "kind": "function",
+  "entry": "totalNQueens",
+  "argTypes": [
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

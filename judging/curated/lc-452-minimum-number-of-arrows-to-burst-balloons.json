@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "closed endpoints share arrow",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-452-minimum-number-of-arrows-to-burst-balloons",
+  "kind": "function",
+  "entry": "findMinArrowShots",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

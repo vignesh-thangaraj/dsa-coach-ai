@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "name": "minimize maximum step difference",
+      "args": [
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            8,
+            2
+          ],
+          [
+            5,
+            3,
+            5
+          ]
+        ]
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1631-path-with-minimum-effort",
+  "kind": "function",
+  "entry": "minimumEffortPath",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

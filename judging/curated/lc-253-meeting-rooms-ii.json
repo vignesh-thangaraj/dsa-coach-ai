@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "name": "reuse a room after meetings end",
+      "args": [
+        [
+          [
+            0,
+            30
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            15,
+            20
+          ]
+        ]
+      ],
+      "expected": 2,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-253-meeting-rooms-ii",
+  "kind": "function",
+  "entry": "minMeetingRooms",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

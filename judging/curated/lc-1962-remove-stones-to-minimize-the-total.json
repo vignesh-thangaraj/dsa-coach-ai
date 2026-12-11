@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "name": "reduce one pile",
+      "args": [
+        [
+          5
+        ],
+        1
+      ],
+      "expected": 3,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-1962-remove-stones-to-minimize-the-total",
+  "kind": "function",
+  "entry": "minStoneSum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

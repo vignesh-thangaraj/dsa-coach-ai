@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "name": "harmonious subsequence uses adjacent values",
+      "args": [
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "expected": 4,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-594-longest-harmonious-subsequence",
+  "kind": "function",
+  "entry": "findLHS",
+  "argTypes": [
+    "int[]"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

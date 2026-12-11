@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "name": "pair at the beginning",
+      "args": [
+        [
+          2,
+          7,
+          11,
+          15
+        ],
+        9
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-167-two-sum-ii-input-array-is-sorted",
+  "kind": "function",
+  "names": {
+    "python": "two_sum"
+  },
+  "entry": "twoSum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

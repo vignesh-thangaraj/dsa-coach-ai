@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "name": "exclude nodes in cycles",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5
+          ],
+          [
+            0
+          ],
+          [
+            5
+          ],
+          [],
+          []
+        ]
+      ],
+      "expected": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-802-find-eventual-safe-states",
+  "kind": "function",
+  "entry": "eventualSafeNodes",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

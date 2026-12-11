@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "name": "single matching value",
+      "args": [
+        [
+          1
+        ],
+        1
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-34-find-first-and-last-position-of-element-in-sorted-array",
+  "kind": "function",
+  "entry": "searchRange",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact"
+}

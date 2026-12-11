@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "name": "single and full range sums",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            1,
+            1
+          ],
+          "expected": 2
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            2
+          ],
+          "expected": 6
+        }
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-303-range-sum-query-immutable",
+  "kind": "sequence",
+  "names": {
+    "python": "NumArray"
+  },
+  "class": "NumArray",
+  "comparator": "exact"
+}

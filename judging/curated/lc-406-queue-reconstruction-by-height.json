@@ -1,0 +1,73 @@
+{
+  "cases": [
+    {
+      "name": "edge case",
+      "args": [
+        [
+          [
+            7,
+            0
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "expected": "insert by height and in-front count",
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-406-queue-reconstruction-by-height",
+  "kind": "function",
+  "entry": "reconstructQueue",
+  "argTypes": [
+    "int[][]"
+  ],
+  "returnType": "int[][]",
+  "comparator": "exact"
+}

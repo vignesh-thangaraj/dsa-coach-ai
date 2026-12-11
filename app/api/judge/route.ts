@@ -16,6 +16,7 @@ export const dynamic = "force-dynamic";
 
 type AnyCase = {
   name: string;
+  tags?: string[];
   args?: unknown[];
   expected?: unknown;
   steps?: unknown;
@@ -118,6 +119,7 @@ export async function POST(req: Request) {
       }
       return {
         name: t.name,
+        tags: c?.tags,
         status,
         hidden: c ? isHiddenCase(c.name) : false,
         input: c ? inputPreview(manifest, c) : undefined,
@@ -133,12 +135,25 @@ export async function POST(req: Request) {
           ? "wrong"
           : "accepted";
 
+    const snapshot = await prisma.codeSnapshot.create({
+      data: {
+        problemId: problem.id,
+        action: mode,
+        language,
+        code: body.code,
+        verdict,
+        passed,
+        total,
+      },
+    });
+
     return NextResponse.json({
       ...result,
       verdict,
       passed,
       total,
       mode,
+      snapshotId: snapshot.id,
       tests,
       raw:
         result.raw.length > 20_000
@@ -159,7 +174,18 @@ export async function POST(req: Request) {
       extraTests,
       timeoutMs,
     });
-    return NextResponse.json(result);
+    const snapshot = await prisma.codeSnapshot.create({
+      data: {
+        problemId: problem.id,
+        action: mode,
+        language,
+        code: body.code,
+        verdict: result.verdict,
+        passed: result.passed,
+        total: result.total,
+      },
+    });
+    return NextResponse.json({ ...result, mode, snapshotId: snapshot.id });
   }
 
   return NextResponse.json(

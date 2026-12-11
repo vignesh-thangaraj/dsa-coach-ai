@@ -46,12 +46,30 @@ export async function GET(
   const sampleCount = cases.filter((c) => !isHiddenCase(c.name)).length;
   const firstArgs = manifest?.kind === "function" ? cases[0]?.args : undefined;
 
+  // Restore the latest saved code per language (from either Run or Submit).
+  const snapshots = await prisma.codeSnapshot.findMany({
+    where: { problemId: problem.id },
+    orderBy: { createdAt: "desc" },
+    distinct: ["language"],
+    select: { language: true, code: true },
+  });
+  const savedBuffers: Record<string, string> = {};
+  let lastLanguage: string | null = null;
+  for (const s of snapshots) {
+    if (!lastLanguage) lastLanguage = s.language;
+    if (!(s.language in savedBuffers)) {
+      savedBuffers[s.language] = s.code;
+    }
+  }
+
   return NextResponse.json({
     problem: {
       ...problem,
       statement,
       judgeableLanguages: languages,
       starters,
+      savedBuffers,
+      lastLanguage,
       judgeKind: manifest?.kind ?? null,
       sampleCount,
       hiddenCount: cases.length - sampleCount,

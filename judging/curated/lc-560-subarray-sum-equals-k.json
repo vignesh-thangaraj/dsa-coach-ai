@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "name": "zero target counts every subarray",
+      "args": [
+        [
+          0,
+          0,
+          0
+        ],
+        0
+      ],
+      "expected": 6,
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ],
+  "id": "lc-560-subarray-sum-equals-k",
+  "kind": "function",
+  "entry": "subarraySum",
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int",
+  "comparator": "exact"
+}

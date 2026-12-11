@@ -1,0 +1,133 @@
+{
+  "id": "lc-239-sliding-window-maximum",
+  "kind": "function",
+  "entry": "maxSlidingWindow",
+  "names": {
+    "python": "max_sliding_window"
+  },
+  "argTypes": [
+    "int[]",
+    "int"
+  ],
+  "returnType": "int[]",
+  "comparator": "exact",
+  "cases": [
+    {
+      "name": "classic k=3",
+      "args": [
+        [
+          1,
+          3,
+          -1,
+          -3,
+          5,
+          3,
+          6,
+          7
+        ],
+        3
+      ],
+      "expected": [
+        3,
+        3,
+        5,
+        5,
+        6,
+        7
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "single element",
+      "args": [
+        [
+          1
+        ],
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "k=1 identity",
+      "args": [
+        [
+          9,
+          8,
+          7
+        ],
+        1
+      ],
+      "expected": [
+        9,
+        8,
+        7
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "k equals length",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        3
+      ],
+      "expected": [
+        3
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "two elements",
+      "args": [
+        [
+          4,
+          -2
+        ],
+        2
+      ],
+      "expected": [
+        4
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    },
+    {
+      "name": "max leaves window",
+      "args": [
+        [
+          1,
+          3,
+          1,
+          2,
+          0,
+          5
+        ],
+        3
+      ],
+      "expected": [
+        3,
+        3,
+        2,
+        5
+      ],
+      "tags": [
+        "vignesh"
+      ]
+    }
+  ]
+}
