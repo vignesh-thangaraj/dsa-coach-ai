@@ -12,10 +12,70 @@
         ],
         2
       ],
-      "expected": 37,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 37
+    },
+    {
+      "name": "single negative element",
+      "args": [
+        [
+          -5
+        ],
+        1
+      ],
+      "expected": -5
+    },
+    {
+      "name": "all negative values pick maximum",
+      "args": [
+        [
+          -1,
+          -2,
+          -3
+        ],
+        1
+      ],
+      "expected": -1
+    },
+    {
+      "name": "all zeros",
+      "args": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "name": "k equals one forces contiguous subarray",
+      "args": [
+        [
+          10,
+          -2,
+          -10,
+          -5,
+          20
+        ],
+        1
+      ],
+      "expected": 20
+    },
+    {
+      "name": "bridge across deep negative gap",
+      "args": [
+        [
+          10,
+          -2,
+          -10,
+          -5,
+          20
+        ],
+        2
+      ],
+      "expected": 23
     }
   ],
   "id": "lc-1425-constrained-subsequence-sum",

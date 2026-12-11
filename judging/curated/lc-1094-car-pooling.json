@@ -17,10 +17,107 @@
         ],
         4
       ],
-      "expected": false,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": false
+    },
+    {
+      "name": "exact capacity allowed",
+      "args": [
+        [
+          [
+            2,
+            1,
+            5
+          ],
+          [
+            3,
+            3,
+            7
+          ]
+        ],
+        5
+      ],
+      "expected": true
+    },
+    {
+      "name": "drop-off before pick-up at same location",
+      "args": [
+        [
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            3,
+            2,
+            5
+          ]
+        ],
+        3
+      ],
+      "expected": true
+    },
+    {
+      "name": "single trip exceeds capacity",
+      "args": [
+        [
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        4
+      ],
+      "expected": false
+    },
+    {
+      "name": "unsorted trips peak in middle",
+      "args": [
+        [
+          [
+            2,
+            4,
+            8
+          ],
+          [
+            3,
+            1,
+            5
+          ],
+          [
+            2,
+            2,
+            6
+          ]
+        ],
+        6
+      ],
+      "expected": false
+    },
+    {
+      "name": "simultaneous pickups at location zero",
+      "args": [
+        [
+          [
+            2,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            4
+          ],
+          [
+            4,
+            3,
+            6
+          ]
+        ],
+        6
+      ],
+      "expected": true
     }
   ],
   "id": "lc-1094-car-pooling",

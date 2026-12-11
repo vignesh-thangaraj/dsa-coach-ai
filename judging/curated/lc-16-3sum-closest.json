@@ -11,10 +11,74 @@
         ],
         1
       ],
-      "expected": 2,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 2
+    },
+    {
+      "name": "all zeros minimal triplet",
+      "args": [
+        [
+          0,
+          0,
+          0
+        ],
+        1
+      ],
+      "expected": 0
+    },
+    {
+      "name": "exact match in middle",
+      "args": [
+        [
+          -3,
+          -2,
+          -5,
+          3,
+          -4
+        ],
+        -1
+      ],
+      "expected": -2
+    },
+    {
+      "name": "all positive above target",
+      "args": [
+        [
+          10,
+          20,
+          30,
+          40
+        ],
+        5
+      ],
+      "expected": 60
+    },
+    {
+      "name": "all negative below target",
+      "args": [
+        [
+          -10,
+          -20,
+          -30,
+          -40
+        ],
+        -5
+      ],
+      "expected": -60
+    },
+    {
+      "name": "duplicates with exact target hit",
+      "args": [
+        [
+          1,
+          1,
+          1,
+          0,
+          -1,
+          2
+        ],
+        2
+      ],
+      "expected": 2
     }
   ],
   "id": "lc-16-3sum-closest",

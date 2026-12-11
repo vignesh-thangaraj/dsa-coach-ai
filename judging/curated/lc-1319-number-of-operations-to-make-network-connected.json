@@ -19,10 +19,123 @@
           ]
         ]
       ],
-      "expected": 1,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 1
+    },
+    {
+      "name": "single computer needs zero operations",
+      "args": [
+        1,
+        []
+      ],
+      "expected": 0
+    },
+    {
+      "name": "insufficient cables returns negative one",
+      "args": [
+        6,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "expected": -1
+    },
+    {
+      "name": "already connected tree needs zero operations",
+      "args": [
+        4,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "two extra cables connect three components",
+      "args": [
+        6,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "dense cluster supplies cables for isolated nodes",
+      "args": [
+        7,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "expected": 3
     }
   ],
   "id": "lc-1319-number-of-operations-to-make-network-connected",

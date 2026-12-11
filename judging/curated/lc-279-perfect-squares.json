@@ -5,10 +5,42 @@
       "args": [
         1
       ],
-      "expected": 1,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 1
+    },
+    {
+      "name": "twelve splits into three fours",
+      "args": [
+        12
+      ],
+      "expected": 3
+    },
+    {
+      "name": "thirteen splits into four and nine",
+      "args": [
+        13
+      ],
+      "expected": 2
+    },
+    {
+      "name": "seven requires four squares",
+      "args": [
+        7
+      ],
+      "expected": 4
+    },
+    {
+      "name": "perfect square returns one",
+      "args": [
+        100
+      ],
+      "expected": 1
+    },
+    {
+      "name": "greedy choice fails on forty-three",
+      "args": [
+        43
+      ],
+      "expected": 3
     }
   ],
   "id": "lc-279-perfect-squares",

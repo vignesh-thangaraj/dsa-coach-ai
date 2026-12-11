@@ -11,10 +11,73 @@
           3
         ]
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 4
+    },
+    {
+      "name": "single tree",
+      "args": [
+        [
+          5
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "all identical fruit types",
+      "args": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "best window starts in middle",
+      "args": [
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "alternating pair after prefix",
+      "args": [
+        [
+          3,
+          3,
+          3,
+          1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "all distinct fruit types",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "expected": 2
     }
   ],
   "id": "lc-904-fruit-into-baskets",

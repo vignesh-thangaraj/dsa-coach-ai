@@ -189,41 +189,6 @@
   ],
   "problems": [
     {
-      "leetcodeId": 3,
-      "id": "lc-3-longest-substring-without-repeating-characters",
-      "title": "Longest Substring Without Repeating Characters",
-      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-      "patternId": "lc-phase-01-pattern-01",
-      "difficulty": "M",
-      "leetcodeSlug": "longest-substring-without-repeating-characters",
-      "contract": {
-        "kind": "function",
-        "entry": "lengthOfLongestSubstring",
-        "argTypes": [
-          "string"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 76,
-      "id": "lc-76-minimum-window-substring",
-      "title": "Minimum Window Substring",
-      "url": "https://leetcode.com/problems/minimum-window-substring/",
-      "patternId": "lc-phase-01-pattern-01",
-      "difficulty": "H",
-      "leetcodeSlug": "minimum-window-substring",
-      "contract": {
-        "kind": "function",
-        "entry": "minWindow",
-        "argTypes": [
-          "string",
-          "string"
-        ],
-        "returnType": "string"
-      }
-    },
-    {
       "leetcodeId": 209,
       "id": "lc-209-minimum-size-subarray-sum",
       "title": "Minimum Size Subarray Sum",
@@ -242,42 +207,6 @@
       }
     },
     {
-      "leetcodeId": 424,
-      "id": "lc-424-longest-repeating-character-replacement",
-      "title": "Longest Repeating Character Replacement",
-      "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
-      "patternId": "lc-phase-01-pattern-01",
-      "difficulty": "M",
-      "leetcodeSlug": "longest-repeating-character-replacement",
-      "contract": {
-        "kind": "function",
-        "entry": "characterReplacement",
-        "argTypes": [
-          "string",
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 567,
-      "id": "lc-567-permutation-in-string",
-      "title": "Permutation in String",
-      "url": "https://leetcode.com/problems/permutation-in-string/",
-      "patternId": "lc-phase-01-pattern-01",
-      "difficulty": "M",
-      "leetcodeSlug": "permutation-in-string",
-      "contract": {
-        "kind": "function",
-        "entry": "checkInclusion",
-        "argTypes": [
-          "string",
-          "string"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
       "leetcodeId": 904,
       "id": "lc-904-fruit-into-baskets",
       "title": "Fruit Into Baskets",
@@ -292,40 +221,6 @@
           "int[]"
         ],
         "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 11,
-      "id": "lc-11-container-with-most-water",
-      "title": "Container With Most Water",
-      "url": "https://leetcode.com/problems/container-with-most-water/",
-      "patternId": "lc-phase-01-pattern-02",
-      "difficulty": "M",
-      "leetcodeSlug": "container-with-most-water",
-      "contract": {
-        "kind": "function",
-        "entry": "maxArea",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 15,
-      "id": "lc-15-3sum",
-      "title": "3Sum",
-      "url": "https://leetcode.com/problems/3sum/",
-      "patternId": "lc-phase-01-pattern-02",
-      "difficulty": "M",
-      "leetcodeSlug": "3sum",
-      "contract": {
-        "kind": "function",
-        "entry": "threeSum",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int[][]"
       }
     },
     {
@@ -365,41 +260,6 @@
       }
     },
     {
-      "leetcodeId": 42,
-      "id": "lc-42-trapping-rain-water",
-      "title": "Trapping Rain Water",
-      "url": "https://leetcode.com/problems/trapping-rain-water/",
-      "patternId": "lc-phase-01-pattern-02",
-      "difficulty": "H",
-      "leetcodeSlug": "trapping-rain-water",
-      "contract": {
-        "kind": "function",
-        "entry": "trap",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 167,
-      "id": "lc-167-two-sum-ii-input-array-is-sorted",
-      "title": "Two Sum II - Input Array Is Sorted",
-      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
-      "patternId": "lc-phase-01-pattern-02",
-      "difficulty": "M",
-      "leetcodeSlug": "two-sum-ii-input-array-is-sorted",
-      "contract": {
-        "kind": "function",
-        "entry": "twoSum",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int[]"
-      }
-    },
-    {
       "leetcodeId": 283,
       "id": "lc-283-move-zeroes",
       "title": "Move Zeroes",
@@ -415,42 +275,6 @@
         ],
         "returnType": "int[]",
         "resultFrom": 0
-      }
-    },
-    {
-      "leetcodeId": 19,
-      "id": "lc-19-remove-nth-node-from-end-of-list",
-      "title": "Remove Nth Node From End of List",
-      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
-      "patternId": "lc-phase-01-pattern-03",
-      "difficulty": "M",
-      "leetcodeSlug": "remove-nth-node-from-end-of-list",
-      "contract": {
-        "kind": "function",
-        "entry": "removeNthFromEnd",
-        "argTypes": [
-          "ListNode",
-          "int"
-        ],
-        "returnType": "ListNode"
-      }
-    },
-    {
-      "leetcodeId": 141,
-      "id": "lc-141-linked-list-cycle",
-      "title": "Linked List Cycle",
-      "url": "https://leetcode.com/problems/linked-list-cycle/",
-      "patternId": "lc-phase-01-pattern-03",
-      "difficulty": "E",
-      "leetcodeSlug": "linked-list-cycle",
-      "contract": {
-        "kind": "function",
-        "entry": "hasCycle",
-        "argTypes": [
-          "ListNode",
-          "int"
-        ],
-        "returnType": "bool"
       }
     },
     {
@@ -527,41 +351,6 @@
       }
     },
     {
-      "leetcodeId": 21,
-      "id": "lc-21-merge-two-sorted-lists",
-      "title": "Merge Two Sorted Lists",
-      "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
-      "patternId": "lc-phase-01-pattern-04",
-      "difficulty": "E",
-      "leetcodeSlug": "merge-two-sorted-lists",
-      "contract": {
-        "kind": "function",
-        "entry": "mergeTwoLists",
-        "argTypes": [
-          "ListNode",
-          "ListNode"
-        ],
-        "returnType": "ListNode"
-      }
-    },
-    {
-      "leetcodeId": 23,
-      "id": "lc-23-merge-k-sorted-lists",
-      "title": "Merge k Sorted Lists",
-      "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
-      "patternId": "lc-phase-01-pattern-04",
-      "difficulty": "H",
-      "leetcodeSlug": "merge-k-sorted-lists",
-      "contract": {
-        "kind": "function",
-        "entry": "mergeKLists",
-        "argTypes": [
-          "ListNode[]"
-        ],
-        "returnType": "ListNode"
-      }
-    },
-    {
       "leetcodeId": 24,
       "id": "lc-24-swap-nodes-in-pairs",
       "title": "Swap Nodes in Pairs",
@@ -574,24 +363,6 @@
         "entry": "swapPairs",
         "argTypes": [
           "ListNode"
-        ],
-        "returnType": "ListNode"
-      }
-    },
-    {
-      "leetcodeId": 25,
-      "id": "lc-25-reverse-nodes-in-k-group",
-      "title": "Reverse Nodes in k-Group",
-      "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
-      "patternId": "lc-phase-01-pattern-04",
-      "difficulty": "H",
-      "leetcodeSlug": "reverse-nodes-in-k-group",
-      "contract": {
-        "kind": "function",
-        "entry": "reverseKGroup",
-        "argTypes": [
-          "ListNode",
-          "int"
         ],
         "returnType": "ListNode"
       }
@@ -611,23 +382,6 @@
           "ListNode",
           "int",
           "int"
-        ],
-        "returnType": "ListNode"
-      }
-    },
-    {
-      "leetcodeId": 138,
-      "id": "lc-138-copy-list-with-random-pointer",
-      "title": "Copy List with Random Pointer",
-      "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
-      "patternId": "lc-phase-01-pattern-04",
-      "difficulty": "M",
-      "leetcodeSlug": "copy-list-with-random-pointer",
-      "contract": {
-        "kind": "function",
-        "entry": "copyRandomList",
-        "argTypes": [
-          "ListNode"
         ],
         "returnType": "ListNode"
       }
@@ -846,111 +600,6 @@
       }
     },
     {
-      "leetcodeId": 1,
-      "id": "lc-1-two-sum",
-      "title": "Two Sum",
-      "url": "https://leetcode.com/problems/two-sum/",
-      "patternId": "lc-phase-02-pattern-07",
-      "difficulty": "E",
-      "leetcodeSlug": "two-sum",
-      "contract": {
-        "kind": "function",
-        "entry": "twoSum",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int[]"
-      }
-    },
-    {
-      "leetcodeId": 49,
-      "id": "lc-49-group-anagrams",
-      "title": "Group Anagrams",
-      "url": "https://leetcode.com/problems/group-anagrams/",
-      "patternId": "lc-phase-02-pattern-07",
-      "difficulty": "M",
-      "leetcodeSlug": "group-anagrams",
-      "contract": {
-        "kind": "function",
-        "entry": "groupAnagrams",
-        "argTypes": [
-          "string[]"
-        ],
-        "returnType": "string[][]"
-      }
-    },
-    {
-      "leetcodeId": 128,
-      "id": "lc-128-longest-consecutive-sequence",
-      "title": "Longest Consecutive Sequence",
-      "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
-      "patternId": "lc-phase-02-pattern-07",
-      "difficulty": "M",
-      "leetcodeSlug": "longest-consecutive-sequence",
-      "contract": {
-        "kind": "function",
-        "entry": "longestConsecutive",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 217,
-      "id": "lc-217-contains-duplicate",
-      "title": "Contains Duplicate",
-      "url": "https://leetcode.com/problems/contains-duplicate/",
-      "patternId": "lc-phase-02-pattern-07",
-      "difficulty": "E",
-      "leetcodeSlug": "contains-duplicate",
-      "contract": {
-        "kind": "function",
-        "entry": "containsDuplicate",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
-      "leetcodeId": 242,
-      "id": "lc-242-valid-anagram",
-      "title": "Valid Anagram",
-      "url": "https://leetcode.com/problems/valid-anagram/",
-      "patternId": "lc-phase-02-pattern-07",
-      "difficulty": "E",
-      "leetcodeSlug": "valid-anagram",
-      "contract": {
-        "kind": "function",
-        "entry": "isAnagram",
-        "argTypes": [
-          "string",
-          "string"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
-      "leetcodeId": 347,
-      "id": "lc-347-top-k-frequent-elements",
-      "title": "Top K Frequent Elements",
-      "url": "https://leetcode.com/problems/top-k-frequent-elements/",
-      "patternId": "lc-phase-02-pattern-07",
-      "difficulty": "M",
-      "leetcodeSlug": "top-k-frequent-elements",
-      "contract": {
-        "kind": "function",
-        "entry": "topKFrequent",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int[]"
-      }
-    },
-    {
       "leetcodeId": 228,
       "id": "lc-228-summary-ranges",
       "title": "Summary Ranges",
@@ -995,23 +644,6 @@
       "contract": {
         "kind": "function",
         "entry": "findLHS",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 84,
-      "id": "lc-84-largest-rectangle-in-histogram",
-      "title": "Largest Rectangle in Histogram",
-      "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
-      "patternId": "lc-phase-02-pattern-08",
-      "difficulty": "H",
-      "leetcodeSlug": "largest-rectangle-in-histogram",
-      "contract": {
-        "kind": "function",
-        "entry": "largestRectangleArea",
         "argTypes": [
           "int[]"
         ],
@@ -1071,23 +703,6 @@
       }
     },
     {
-      "leetcodeId": 739,
-      "id": "lc-739-daily-temperatures",
-      "title": "Daily Temperatures",
-      "url": "https://leetcode.com/problems/daily-temperatures/",
-      "patternId": "lc-phase-02-pattern-08",
-      "difficulty": "M",
-      "leetcodeSlug": "daily-temperatures",
-      "contract": {
-        "kind": "function",
-        "entry": "dailyTemperatures",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int[]"
-      }
-    },
-    {
       "leetcodeId": 901,
       "id": "lc-901-online-stock-span",
       "title": "Online Stock Span",
@@ -1101,24 +716,6 @@
         "methods": [
           "next"
         ]
-      }
-    },
-    {
-      "leetcodeId": 239,
-      "id": "lc-239-sliding-window-maximum",
-      "title": "Sliding Window Maximum",
-      "url": "https://leetcode.com/problems/sliding-window-maximum/",
-      "patternId": "lc-phase-02-pattern-09",
-      "difficulty": "H",
-      "leetcodeSlug": "sliding-window-maximum",
-      "contract": {
-        "kind": "function",
-        "entry": "maxSlidingWindow",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int[]"
       }
     },
     {
@@ -1212,23 +809,6 @@
       }
     },
     {
-      "leetcodeId": 146,
-      "id": "lc-146-lru-cache",
-      "title": "LRU Cache",
-      "url": "https://leetcode.com/problems/lru-cache/",
-      "patternId": "lc-phase-02-pattern-09",
-      "difficulty": "M",
-      "leetcodeSlug": "lru-cache",
-      "contract": {
-        "kind": "sequence",
-        "class": "LRUCache",
-        "methods": [
-          "get",
-          "put"
-        ]
-      }
-    },
-    {
       "leetcodeId": 460,
       "id": "lc-460-lfu-cache",
       "title": "LFU Cache",
@@ -1243,24 +823,6 @@
           "get",
           "put"
         ]
-      }
-    },
-    {
-      "leetcodeId": 33,
-      "id": "lc-33-search-in-rotated-sorted-array",
-      "title": "Search in Rotated Sorted Array",
-      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-      "patternId": "lc-phase-03-pattern-10",
-      "difficulty": "M",
-      "leetcodeSlug": "search-in-rotated-sorted-array",
-      "contract": {
-        "kind": "function",
-        "entry": "search",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int"
       }
     },
     {
@@ -1300,23 +862,6 @@
       }
     },
     {
-      "leetcodeId": 153,
-      "id": "lc-153-find-minimum-in-rotated-sorted-array",
-      "title": "Find Minimum in Rotated Sorted Array",
-      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-      "patternId": "lc-phase-03-pattern-10",
-      "difficulty": "M",
-      "leetcodeSlug": "find-minimum-in-rotated-sorted-array",
-      "contract": {
-        "kind": "function",
-        "entry": "findMin",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 162,
       "id": "lc-162-find-peak-element",
       "title": "Find Peak Element",
@@ -1331,42 +876,6 @@
           "int[]"
         ],
         "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 704,
-      "id": "lc-704-binary-search",
-      "title": "Binary Search",
-      "url": "https://leetcode.com/problems/binary-search/",
-      "patternId": "lc-phase-03-pattern-10",
-      "difficulty": "E",
-      "leetcodeSlug": "binary-search",
-      "contract": {
-        "kind": "function",
-        "entry": "search",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 4,
-      "id": "lc-4-median-of-two-sorted-arrays",
-      "title": "Median of Two Sorted Arrays",
-      "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
-      "patternId": "lc-phase-03-pattern-11",
-      "difficulty": "H",
-      "leetcodeSlug": "median-of-two-sorted-arrays",
-      "contract": {
-        "kind": "function",
-        "entry": "findMedianSortedArrays",
-        "argTypes": [
-          "int[]",
-          "int[]"
-        ],
-        "returnType": "float"
       }
     },
     {
@@ -1403,24 +912,6 @@
           "int"
         ],
         "returnType": "float"
-      }
-    },
-    {
-      "leetcodeId": 875,
-      "id": "lc-875-koko-eating-bananas",
-      "title": "Koko Eating Bananas",
-      "url": "https://leetcode.com/problems/koko-eating-bananas/",
-      "patternId": "lc-phase-03-pattern-11",
-      "difficulty": "M",
-      "leetcodeSlug": "koko-eating-bananas",
-      "contract": {
-        "kind": "function",
-        "entry": "minEatingSpeed",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int"
       }
     },
     {
@@ -1479,41 +970,6 @@
       }
     },
     {
-      "leetcodeId": 48,
-      "id": "lc-48-rotate-image",
-      "title": "Rotate Image",
-      "url": "https://leetcode.com/problems/rotate-image/",
-      "patternId": "lc-phase-03-pattern-12",
-      "difficulty": "M",
-      "leetcodeSlug": "rotate-image",
-      "contract": {
-        "kind": "function",
-        "entry": "rotate",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int[][]",
-        "resultFrom": 0
-      }
-    },
-    {
-      "leetcodeId": 54,
-      "id": "lc-54-spiral-matrix",
-      "title": "Spiral Matrix",
-      "url": "https://leetcode.com/problems/spiral-matrix/",
-      "patternId": "lc-phase-03-pattern-12",
-      "difficulty": "M",
-      "leetcodeSlug": "spiral-matrix",
-      "contract": {
-        "kind": "function",
-        "entry": "spiralOrder",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int[]"
-      }
-    },
-    {
       "leetcodeId": 867,
       "id": "lc-867-transpose-matrix",
       "title": "Transpose Matrix",
@@ -1526,41 +982,6 @@
         "entry": "transpose",
         "argTypes": [
           "int[][]"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 56,
-      "id": "lc-56-merge-intervals",
-      "title": "Merge Intervals",
-      "url": "https://leetcode.com/problems/merge-intervals/",
-      "patternId": "lc-phase-03-pattern-13",
-      "difficulty": "M",
-      "leetcodeSlug": "merge-intervals",
-      "contract": {
-        "kind": "function",
-        "entry": "merge",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 57,
-      "id": "lc-57-insert-interval",
-      "title": "Insert Interval",
-      "url": "https://leetcode.com/problems/insert-interval/",
-      "patternId": "lc-phase-03-pattern-13",
-      "difficulty": "M",
-      "leetcodeSlug": "insert-interval",
-      "contract": {
-        "kind": "function",
-        "entry": "insert",
-        "argTypes": [
-          "int[][]",
-          "int[]"
         ],
         "returnType": "int[][]"
       }
@@ -1584,57 +1005,6 @@
       }
     },
     {
-      "leetcodeId": 252,
-      "id": "lc-252-meeting-rooms",
-      "title": "Meeting Rooms",
-      "url": "https://leetcode.com/problems/meeting-rooms/",
-      "patternId": "lc-phase-03-pattern-13",
-      "difficulty": "E",
-      "leetcodeSlug": "meeting-rooms",
-      "contract": {
-        "kind": "function",
-        "entry": "canAttendMeetings",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
-      "leetcodeId": 253,
-      "id": "lc-253-meeting-rooms-ii",
-      "title": "Meeting Rooms II",
-      "url": "https://leetcode.com/problems/meeting-rooms-ii/",
-      "patternId": "lc-phase-03-pattern-13",
-      "difficulty": "M",
-      "leetcodeSlug": "meeting-rooms-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "minMeetingRooms",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 435,
-      "id": "lc-435-non-overlapping-intervals",
-      "title": "Non-overlapping Intervals",
-      "url": "https://leetcode.com/problems/non-overlapping-intervals/",
-      "patternId": "lc-phase-03-pattern-13",
-      "difficulty": "M",
-      "leetcodeSlug": "non-overlapping-intervals",
-      "contract": {
-        "kind": "function",
-        "entry": "eraseOverlapIntervals",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 452,
       "id": "lc-452-minimum-number-of-arrows-to-burst-balloons",
       "title": "Minimum Number of Arrows to Burst Balloons",
@@ -1647,23 +1017,6 @@
         "entry": "findMinArrowShots",
         "argTypes": [
           "int[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 104,
-      "id": "lc-104-maximum-depth-of-binary-tree",
-      "title": "Maximum Depth of Binary Tree",
-      "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
-      "patternId": "lc-phase-04-pattern-14",
-      "difficulty": "E",
-      "leetcodeSlug": "maximum-depth-of-binary-tree",
-      "contract": {
-        "kind": "function",
-        "entry": "maxDepth",
-        "argTypes": [
-          "TreeNode"
         ],
         "returnType": "int"
       }
@@ -1705,23 +1058,6 @@
       }
     },
     {
-      "leetcodeId": 124,
-      "id": "lc-124-binary-tree-maximum-path-sum",
-      "title": "Binary Tree Maximum Path Sum",
-      "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
-      "patternId": "lc-phase-04-pattern-14",
-      "difficulty": "H",
-      "leetcodeSlug": "binary-tree-maximum-path-sum",
-      "contract": {
-        "kind": "function",
-        "entry": "maxPathSum",
-        "argTypes": [
-          "TreeNode"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 129,
       "id": "lc-129-sum-root-to-leaf-numbers",
       "title": "Sum Root to Leaf Numbers",
@@ -1736,57 +1072,6 @@
           "TreeNode"
         ],
         "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 226,
-      "id": "lc-226-invert-binary-tree",
-      "title": "Invert Binary Tree",
-      "url": "https://leetcode.com/problems/invert-binary-tree/",
-      "patternId": "lc-phase-04-pattern-14",
-      "difficulty": "E",
-      "leetcodeSlug": "invert-binary-tree",
-      "contract": {
-        "kind": "function",
-        "entry": "invertTree",
-        "argTypes": [
-          "TreeNode"
-        ],
-        "returnType": "TreeNode"
-      }
-    },
-    {
-      "leetcodeId": 543,
-      "id": "lc-543-diameter-of-binary-tree",
-      "title": "Diameter of Binary Tree",
-      "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
-      "patternId": "lc-phase-04-pattern-14",
-      "difficulty": "E",
-      "leetcodeSlug": "diameter-of-binary-tree",
-      "contract": {
-        "kind": "function",
-        "entry": "diameterOfBinaryTree",
-        "argTypes": [
-          "TreeNode"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 102,
-      "id": "lc-102-binary-tree-level-order-traversal",
-      "title": "Binary Tree Level Order Traversal",
-      "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
-      "patternId": "lc-phase-04-pattern-15",
-      "difficulty": "M",
-      "leetcodeSlug": "binary-tree-level-order-traversal",
-      "contract": {
-        "kind": "function",
-        "entry": "levelOrder",
-        "argTypes": [
-          "TreeNode"
-        ],
-        "returnType": "int[][]"
       }
     },
     {
@@ -1821,23 +1106,6 @@
           "TreeNodeNext"
         ],
         "returnType": "TreeNodeNext"
-      }
-    },
-    {
-      "leetcodeId": 199,
-      "id": "lc-199-binary-tree-right-side-view",
-      "title": "Binary Tree Right Side View",
-      "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
-      "patternId": "lc-phase-04-pattern-15",
-      "difficulty": "M",
-      "leetcodeSlug": "binary-tree-right-side-view",
-      "contract": {
-        "kind": "function",
-        "entry": "rightSideView",
-        "argTypes": [
-          "TreeNode"
-        ],
-        "returnType": "int[]"
       }
     },
     {
@@ -1892,23 +1160,6 @@
       }
     },
     {
-      "leetcodeId": 98,
-      "id": "lc-98-validate-binary-search-tree",
-      "title": "Validate Binary Search Tree",
-      "url": "https://leetcode.com/problems/validate-binary-search-tree/",
-      "patternId": "lc-phase-04-pattern-16",
-      "difficulty": "M",
-      "leetcodeSlug": "validate-binary-search-tree",
-      "contract": {
-        "kind": "function",
-        "entry": "isValidBST",
-        "argTypes": [
-          "TreeNode"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
       "leetcodeId": 99,
       "id": "lc-99-recover-binary-search-tree",
       "title": "Recover Binary Search Tree",
@@ -1924,43 +1175,6 @@
         ],
         "returnType": "TreeNode",
         "resultFrom": 0
-      }
-    },
-    {
-      "leetcodeId": 230,
-      "id": "lc-230-kth-smallest-element-in-a-bst",
-      "title": "Kth Smallest Element in a BST",
-      "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
-      "patternId": "lc-phase-04-pattern-16",
-      "difficulty": "M",
-      "leetcodeSlug": "kth-smallest-element-in-a-bst",
-      "contract": {
-        "kind": "function",
-        "entry": "kthSmallest",
-        "argTypes": [
-          "TreeNode",
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 235,
-      "id": "lc-235-lowest-common-ancestor-of-a-bst",
-      "title": "Lowest Common Ancestor of a BST",
-      "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
-      "patternId": "lc-phase-04-pattern-16",
-      "difficulty": "M",
-      "leetcodeSlug": "lowest-common-ancestor-of-a-binary-search-tree",
-      "contract": {
-        "kind": "function",
-        "entry": "lowestCommonAncestor",
-        "argTypes": [
-          "TreeNode",
-          "int",
-          "int"
-        ],
-        "returnType": "TreeNode"
       }
     },
     {
@@ -1997,24 +1211,6 @@
           "int"
         ],
         "returnType": "TreeNode"
-      }
-    },
-    {
-      "leetcodeId": 215,
-      "id": "lc-215-kth-largest-element-in-an-array",
-      "title": "Kth Largest Element in an Array",
-      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
-      "patternId": "lc-phase-04-pattern-17",
-      "difficulty": "M",
-      "leetcodeSlug": "kth-largest-element-in-an-array",
-      "contract": {
-        "kind": "function",
-        "entry": "findKthLargest",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int"
       }
     },
     {
@@ -2090,24 +1286,6 @@
       }
     },
     {
-      "leetcodeId": 621,
-      "id": "lc-621-task-scheduler",
-      "title": "Task Scheduler",
-      "url": "https://leetcode.com/problems/task-scheduler/",
-      "patternId": "lc-phase-04-pattern-17",
-      "difficulty": "M",
-      "leetcodeSlug": "task-scheduler",
-      "contract": {
-        "kind": "function",
-        "entry": "leastInterval",
-        "argTypes": [
-          "string[]",
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 658,
       "id": "lc-658-find-k-closest-elements",
       "title": "Find K Closest Elements",
@@ -2145,22 +1323,6 @@
       }
     },
     {
-      "leetcodeId": 703,
-      "id": "lc-703-kth-largest-element-in-a-stream",
-      "title": "Kth Largest Element in a Stream",
-      "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
-      "patternId": "lc-phase-04-pattern-17",
-      "difficulty": "E",
-      "leetcodeSlug": "kth-largest-element-in-a-stream",
-      "contract": {
-        "kind": "sequence",
-        "class": "KthLargest",
-        "methods": [
-          "add"
-        ]
-      }
-    },
-    {
       "leetcodeId": 767,
       "id": "lc-767-reorganize-string",
       "title": "Reorganize String",
@@ -2175,41 +1337,6 @@
           "string"
         ],
         "returnType": "string"
-      }
-    },
-    {
-      "leetcodeId": 973,
-      "id": "lc-973-k-closest-points-to-origin",
-      "title": "K Closest Points to Origin",
-      "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
-      "patternId": "lc-phase-04-pattern-17",
-      "difficulty": "M",
-      "leetcodeSlug": "k-closest-points-to-origin",
-      "contract": {
-        "kind": "function",
-        "entry": "kClosest",
-        "argTypes": [
-          "int[][]",
-          "int"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 1046,
-      "id": "lc-1046-last-stone-weight",
-      "title": "Last Stone Weight",
-      "url": "https://leetcode.com/problems/last-stone-weight/",
-      "patternId": "lc-phase-04-pattern-17",
-      "difficulty": "E",
-      "leetcodeSlug": "last-stone-weight",
-      "contract": {
-        "kind": "function",
-        "entry": "lastStoneWeight",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
       }
     },
     {
@@ -2267,59 +1394,6 @@
       }
     },
     {
-      "leetcodeId": 208,
-      "id": "lc-208-implement-trie-prefix-tree",
-      "title": "Implement Trie (Prefix Tree)",
-      "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
-      "patternId": "lc-phase-04-pattern-18",
-      "difficulty": "M",
-      "leetcodeSlug": "implement-trie-prefix-tree",
-      "contract": {
-        "kind": "sequence",
-        "class": "Trie",
-        "methods": [
-          "insert",
-          "search",
-          "startsWith"
-        ]
-      }
-    },
-    {
-      "leetcodeId": 211,
-      "id": "lc-211-design-add-and-search-words-data-structure",
-      "title": "Design Add and Search Words Data Structure",
-      "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
-      "patternId": "lc-phase-04-pattern-18",
-      "difficulty": "M",
-      "leetcodeSlug": "design-add-and-search-words-data-structure",
-      "contract": {
-        "kind": "sequence",
-        "class": "WordDictionary",
-        "methods": [
-          "addWord",
-          "search"
-        ]
-      }
-    },
-    {
-      "leetcodeId": 212,
-      "id": "lc-212-word-search-ii",
-      "title": "Word Search II",
-      "url": "https://leetcode.com/problems/word-search-ii/",
-      "patternId": "lc-phase-04-pattern-18",
-      "difficulty": "H",
-      "leetcodeSlug": "word-search-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "findWords",
-        "argTypes": [
-          "string[][]",
-          "string[]"
-        ],
-        "returnType": "string[]"
-      }
-    },
-    {
       "leetcodeId": 648,
       "id": "lc-648-replace-words",
       "title": "Replace Words",
@@ -2373,41 +1447,6 @@
       }
     },
     {
-      "leetcodeId": 39,
-      "id": "lc-39-combination-sum",
-      "title": "Combination Sum",
-      "url": "https://leetcode.com/problems/combination-sum/",
-      "patternId": "lc-phase-05-pattern-19",
-      "difficulty": "M",
-      "leetcodeSlug": "combination-sum",
-      "contract": {
-        "kind": "function",
-        "entry": "combinationSum",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 46,
-      "id": "lc-46-permutations",
-      "title": "Permutations",
-      "url": "https://leetcode.com/problems/permutations/",
-      "patternId": "lc-phase-05-pattern-19",
-      "difficulty": "M",
-      "leetcodeSlug": "permutations",
-      "contract": {
-        "kind": "function",
-        "entry": "permute",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
       "leetcodeId": 47,
       "id": "lc-47-permutations-ii",
       "title": "Permutations II",
@@ -2443,92 +1482,6 @@
       }
     },
     {
-      "leetcodeId": 78,
-      "id": "lc-78-subsets",
-      "title": "Subsets",
-      "url": "https://leetcode.com/problems/subsets/",
-      "patternId": "lc-phase-05-pattern-19",
-      "difficulty": "M",
-      "leetcodeSlug": "subsets",
-      "contract": {
-        "kind": "function",
-        "entry": "subsets",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 90,
-      "id": "lc-90-subsets-ii",
-      "title": "Subsets II",
-      "url": "https://leetcode.com/problems/subsets-ii/",
-      "patternId": "lc-phase-05-pattern-19",
-      "difficulty": "M",
-      "leetcodeSlug": "subsets-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "subsetsWithDup",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 17,
-      "id": "lc-17-letter-combinations-of-a-phone-number",
-      "title": "Letter Combinations of a Phone Number",
-      "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
-      "patternId": "lc-phase-05-pattern-20",
-      "difficulty": "M",
-      "leetcodeSlug": "letter-combinations-of-a-phone-number",
-      "contract": {
-        "kind": "function",
-        "entry": "letterCombinations",
-        "argTypes": [
-          "string"
-        ],
-        "returnType": "string[]"
-      }
-    },
-    {
-      "leetcodeId": 40,
-      "id": "lc-40-combination-sum-ii",
-      "title": "Combination Sum II",
-      "url": "https://leetcode.com/problems/combination-sum-ii/",
-      "patternId": "lc-phase-05-pattern-20",
-      "difficulty": "M",
-      "leetcodeSlug": "combination-sum-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "combinationSum2",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 51,
-      "id": "lc-51-n-queens",
-      "title": "N-Queens",
-      "url": "https://leetcode.com/problems/n-queens/",
-      "patternId": "lc-phase-05-pattern-20",
-      "difficulty": "H",
-      "leetcodeSlug": "n-queens",
-      "contract": {
-        "kind": "function",
-        "entry": "solveNQueens",
-        "argTypes": [
-          "int"
-        ],
-        "returnType": "string[][]"
-      }
-    },
-    {
       "leetcodeId": 52,
       "id": "lc-52-n-queens-ii",
       "title": "N-Queens II",
@@ -2541,93 +1494,6 @@
         "entry": "totalNQueens",
         "argTypes": [
           "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 79,
-      "id": "lc-79-word-search",
-      "title": "Word Search",
-      "url": "https://leetcode.com/problems/word-search/",
-      "patternId": "lc-phase-05-pattern-20",
-      "difficulty": "M",
-      "leetcodeSlug": "word-search",
-      "contract": {
-        "kind": "function",
-        "entry": "exist",
-        "argTypes": [
-          "string[][]",
-          "string"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
-      "leetcodeId": 131,
-      "id": "lc-131-palindrome-partitioning",
-      "title": "Palindrome Partitioning",
-      "url": "https://leetcode.com/problems/palindrome-partitioning/",
-      "patternId": "lc-phase-05-pattern-20",
-      "difficulty": "M",
-      "leetcodeSlug": "palindrome-partitioning",
-      "contract": {
-        "kind": "function",
-        "entry": "partition",
-        "argTypes": [
-          "string"
-        ],
-        "returnType": "string[][]"
-      }
-    },
-    {
-      "leetcodeId": 45,
-      "id": "lc-45-jump-game-ii",
-      "title": "Jump Game II",
-      "url": "https://leetcode.com/problems/jump-game-ii/",
-      "patternId": "lc-phase-05-pattern-21",
-      "difficulty": "M",
-      "leetcodeSlug": "jump-game-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "jump",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 55,
-      "id": "lc-55-jump-game",
-      "title": "Jump Game",
-      "url": "https://leetcode.com/problems/jump-game/",
-      "patternId": "lc-phase-05-pattern-21",
-      "difficulty": "M",
-      "leetcodeSlug": "jump-game",
-      "contract": {
-        "kind": "function",
-        "entry": "canJump",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
-      "leetcodeId": 134,
-      "id": "lc-134-gas-station",
-      "title": "Gas Station",
-      "url": "https://leetcode.com/problems/gas-station/",
-      "patternId": "lc-phase-05-pattern-21",
-      "difficulty": "M",
-      "leetcodeSlug": "gas-station",
-      "contract": {
-        "kind": "function",
-        "entry": "canCompleteCircuit",
-        "argTypes": [
-          "int[]",
-          "int[]"
         ],
         "returnType": "int"
       }
@@ -2681,23 +1547,6 @@
           "int[][]"
         ],
         "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 763,
-      "id": "lc-763-partition-labels",
-      "title": "Partition Labels",
-      "url": "https://leetcode.com/problems/partition-labels/",
-      "patternId": "lc-phase-05-pattern-21",
-      "difficulty": "M",
-      "leetcodeSlug": "partition-labels",
-      "contract": {
-        "kind": "function",
-        "entry": "partitionLabels",
-        "argTypes": [
-          "string"
-        ],
-        "returnType": "int[]"
       }
     },
     {
@@ -2755,40 +1604,6 @@
       }
     },
     {
-      "leetcodeId": 200,
-      "id": "lc-200-number-of-islands",
-      "title": "Number of Islands",
-      "url": "https://leetcode.com/problems/number-of-islands/",
-      "patternId": "lc-phase-06-pattern-22",
-      "difficulty": "M",
-      "leetcodeSlug": "number-of-islands",
-      "contract": {
-        "kind": "function",
-        "entry": "numIslands",
-        "argTypes": [
-          "string[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 695,
-      "id": "lc-695-max-area-of-island",
-      "title": "Max Area of Island",
-      "url": "https://leetcode.com/problems/max-area-of-island/",
-      "patternId": "lc-phase-06-pattern-22",
-      "difficulty": "M",
-      "leetcodeSlug": "max-area-of-island",
-      "contract": {
-        "kind": "function",
-        "entry": "maxAreaOfIsland",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 733,
       "id": "lc-733-flood-fill",
       "title": "Flood Fill",
@@ -2806,23 +1621,6 @@
           "int"
         ],
         "returnType": "int[][]"
-      }
-    },
-    {
-      "leetcodeId": 994,
-      "id": "lc-994-rotting-oranges",
-      "title": "Rotting Oranges",
-      "url": "https://leetcode.com/problems/rotting-oranges/",
-      "patternId": "lc-phase-06-pattern-22",
-      "difficulty": "M",
-      "leetcodeSlug": "rotting-oranges",
-      "contract": {
-        "kind": "function",
-        "entry": "orangesRotting",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int"
       }
     },
     {
@@ -2857,42 +1655,6 @@
           "int[][]"
         ],
         "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 207,
-      "id": "lc-207-course-schedule",
-      "title": "Course Schedule",
-      "url": "https://leetcode.com/problems/course-schedule/",
-      "patternId": "lc-phase-06-pattern-23",
-      "difficulty": "M",
-      "leetcodeSlug": "course-schedule",
-      "contract": {
-        "kind": "function",
-        "entry": "canFinish",
-        "argTypes": [
-          "int",
-          "int[][]"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
-      "leetcodeId": 210,
-      "id": "lc-210-course-schedule-ii",
-      "title": "Course Schedule II",
-      "url": "https://leetcode.com/problems/course-schedule-ii/",
-      "patternId": "lc-phase-06-pattern-23",
-      "difficulty": "M",
-      "leetcodeSlug": "course-schedule-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "findOrder",
-        "argTypes": [
-          "int",
-          "int[][]"
-        ],
-        "returnType": "int[]"
       }
     },
     {
@@ -2988,23 +1750,6 @@
       }
     },
     {
-      "leetcodeId": 684,
-      "id": "lc-684-redundant-connection",
-      "title": "Redundant Connection",
-      "url": "https://leetcode.com/problems/redundant-connection/",
-      "patternId": "lc-phase-06-pattern-24",
-      "difficulty": "M",
-      "leetcodeSlug": "redundant-connection",
-      "contract": {
-        "kind": "function",
-        "entry": "findRedundantConnection",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int[]"
-      }
-    },
-    {
       "leetcodeId": 990,
       "id": "lc-990-satisfiability-of-equality-equations",
       "title": "Satisfiability of Equality Equations",
@@ -3071,46 +1816,6 @@
         "argTypes": [
           "int",
           "int[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 743,
-      "id": "lc-743-network-delay-time-dijkstra",
-      "title": "Network Delay Time (Dijkstra)",
-      "url": "https://leetcode.com/problems/network-delay-time/",
-      "patternId": "lc-phase-06-pattern-25",
-      "difficulty": "M",
-      "leetcodeSlug": "network-delay-time",
-      "contract": {
-        "kind": "function",
-        "entry": "networkDelayTime",
-        "argTypes": [
-          "int[][]",
-          "int",
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 787,
-      "id": "lc-787-cheapest-flights-within-k-stops-bellman-ford",
-      "title": "Cheapest Flights Within K Stops (Bellman-Ford)",
-      "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
-      "patternId": "lc-phase-06-pattern-25",
-      "difficulty": "M",
-      "leetcodeSlug": "cheapest-flights-within-k-stops",
-      "contract": {
-        "kind": "function",
-        "entry": "findCheapestPrice",
-        "argTypes": [
-          "int",
-          "int[][]",
-          "int",
-          "int",
-          "int"
         ],
         "returnType": "int"
       }
@@ -3191,23 +1896,6 @@
       }
     },
     {
-      "leetcodeId": 778,
-      "id": "lc-778-swim-in-rising-water",
-      "title": "Swim in Rising Water",
-      "url": "https://leetcode.com/problems/swim-in-rising-water/",
-      "patternId": "lc-phase-06-pattern-26",
-      "difficulty": "H",
-      "leetcodeSlug": "swim-in-rising-water",
-      "contract": {
-        "kind": "function",
-        "entry": "swimInWater",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 1102,
       "id": "lc-1102-path-with-maximum-minimum-value",
       "title": "Path With Maximum Minimum Value",
@@ -3280,74 +1968,6 @@
       }
     },
     {
-      "leetcodeId": 1584,
-      "id": "lc-1584-min-cost-to-connect-all-points",
-      "title": "Min Cost to Connect All Points",
-      "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
-      "patternId": "lc-phase-06-pattern-26",
-      "difficulty": "M",
-      "leetcodeSlug": "min-cost-to-connect-all-points",
-      "contract": {
-        "kind": "function",
-        "entry": "minCostConnectPoints",
-        "argTypes": [
-          "int[][]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 70,
-      "id": "lc-70-climbing-stairs",
-      "title": "Climbing Stairs",
-      "url": "https://leetcode.com/problems/climbing-stairs/",
-      "patternId": "lc-phase-07-pattern-27",
-      "difficulty": "E",
-      "leetcodeSlug": "climbing-stairs",
-      "contract": {
-        "kind": "function",
-        "entry": "climbStairs",
-        "argTypes": [
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 198,
-      "id": "lc-198-house-robber",
-      "title": "House Robber",
-      "url": "https://leetcode.com/problems/house-robber/",
-      "patternId": "lc-phase-07-pattern-27",
-      "difficulty": "M",
-      "leetcodeSlug": "house-robber",
-      "contract": {
-        "kind": "function",
-        "entry": "rob",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 213,
-      "id": "lc-213-house-robber-ii",
-      "title": "House Robber II",
-      "url": "https://leetcode.com/problems/house-robber-ii/",
-      "patternId": "lc-phase-07-pattern-27",
-      "difficulty": "M",
-      "leetcodeSlug": "house-robber-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "rob",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 279,
       "id": "lc-279-perfect-squares",
       "title": "Perfect Squares",
@@ -3365,58 +1985,6 @@
       }
     },
     {
-      "leetcodeId": 300,
-      "id": "lc-300-longest-increasing-subsequence",
-      "title": "Longest Increasing Subsequence",
-      "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
-      "patternId": "lc-phase-07-pattern-27",
-      "difficulty": "M",
-      "leetcodeSlug": "longest-increasing-subsequence",
-      "contract": {
-        "kind": "function",
-        "entry": "lengthOfLIS",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 322,
-      "id": "lc-322-coin-change",
-      "title": "Coin Change",
-      "url": "https://leetcode.com/problems/coin-change/",
-      "patternId": "lc-phase-07-pattern-27",
-      "difficulty": "M",
-      "leetcodeSlug": "coin-change",
-      "contract": {
-        "kind": "function",
-        "entry": "coinChange",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 416,
-      "id": "lc-416-partition-equal-subset-sum",
-      "title": "Partition Equal Subset Sum",
-      "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
-      "patternId": "lc-phase-07-pattern-28",
-      "difficulty": "M",
-      "leetcodeSlug": "partition-equal-subset-sum",
-      "contract": {
-        "kind": "function",
-        "entry": "canPartition",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
       "leetcodeId": 474,
       "id": "lc-474-ones-and-zeroes",
       "title": "Ones and Zeroes",
@@ -3431,42 +1999,6 @@
           "string[]",
           "int",
           "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 494,
-      "id": "lc-494-target-sum",
-      "title": "Target Sum",
-      "url": "https://leetcode.com/problems/target-sum/",
-      "patternId": "lc-phase-07-pattern-28",
-      "difficulty": "M",
-      "leetcodeSlug": "target-sum",
-      "contract": {
-        "kind": "function",
-        "entry": "findTargetSumWays",
-        "argTypes": [
-          "int[]",
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 518,
-      "id": "lc-518-coin-change-ii",
-      "title": "Coin Change II",
-      "url": "https://leetcode.com/problems/coin-change-ii/",
-      "patternId": "lc-phase-07-pattern-28",
-      "difficulty": "M",
-      "leetcodeSlug": "coin-change-ii",
-      "contract": {
-        "kind": "function",
-        "entry": "change",
-        "argTypes": [
-          "int",
-          "int[]"
         ],
         "returnType": "int"
       }
@@ -3504,24 +2036,6 @@
         "entry": "lastStoneWeightII",
         "argTypes": [
           "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 62,
-      "id": "lc-62-unique-paths",
-      "title": "Unique Paths",
-      "url": "https://leetcode.com/problems/unique-paths/",
-      "patternId": "lc-phase-07-pattern-29",
-      "difficulty": "M",
-      "leetcodeSlug": "unique-paths",
-      "contract": {
-        "kind": "function",
-        "entry": "uniquePaths",
-        "argTypes": [
-          "int",
-          "int"
         ],
         "returnType": "int"
       }
@@ -3612,61 +2126,6 @@
       }
     },
     {
-      "leetcodeId": 72,
-      "id": "lc-72-edit-distance",
-      "title": "Edit Distance",
-      "url": "https://leetcode.com/problems/edit-distance/",
-      "patternId": "lc-phase-07-pattern-30",
-      "difficulty": "M",
-      "leetcodeSlug": "edit-distance",
-      "contract": {
-        "kind": "function",
-        "entry": "minDistance",
-        "argTypes": [
-          "string",
-          "string"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 97,
-      "id": "lc-97-interleaving-string",
-      "title": "Interleaving String",
-      "url": "https://leetcode.com/problems/interleaving-string/",
-      "patternId": "lc-phase-07-pattern-30",
-      "difficulty": "M",
-      "leetcodeSlug": "interleaving-string",
-      "contract": {
-        "kind": "function",
-        "entry": "isInterleave",
-        "argTypes": [
-          "string",
-          "string",
-          "string"
-        ],
-        "returnType": "bool"
-      }
-    },
-    {
-      "leetcodeId": 115,
-      "id": "lc-115-distinct-subsequences",
-      "title": "Distinct Subsequences",
-      "url": "https://leetcode.com/problems/distinct-subsequences/",
-      "patternId": "lc-phase-07-pattern-30",
-      "difficulty": "H",
-      "leetcodeSlug": "distinct-subsequences",
-      "contract": {
-        "kind": "function",
-        "entry": "numDistinct",
-        "argTypes": [
-          "string",
-          "string"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 516,
       "id": "lc-516-longest-palindromic-subsequence",
       "title": "Longest Palindromic Subsequence",
@@ -3702,24 +2161,6 @@
       }
     },
     {
-      "leetcodeId": 1143,
-      "id": "lc-1143-longest-common-subsequence",
-      "title": "Longest Common Subsequence",
-      "url": "https://leetcode.com/problems/longest-common-subsequence/",
-      "patternId": "lc-phase-07-pattern-30",
-      "difficulty": "M",
-      "leetcodeSlug": "longest-common-subsequence",
-      "contract": {
-        "kind": "function",
-        "entry": "longestCommonSubsequence",
-        "argTypes": [
-          "string",
-          "string"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
       "leetcodeId": 1312,
       "id": "lc-1312-minimum-insertion-steps-for-palindrome",
       "title": "Minimum Insertion Steps for Palindrome",
@@ -3732,23 +2173,6 @@
         "entry": "minInsertions",
         "argTypes": [
           "string"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 136,
-      "id": "lc-136-single-number",
-      "title": "Single Number",
-      "url": "https://leetcode.com/problems/single-number/",
-      "patternId": "lc-phase-08-pattern-31",
-      "difficulty": "E",
-      "leetcodeSlug": "single-number",
-      "contract": {
-        "kind": "function",
-        "entry": "singleNumber",
-        "argTypes": [
-          "int[]"
         ],
         "returnType": "int"
       }
@@ -3768,74 +2192,6 @@
           "int[]"
         ],
         "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 190,
-      "id": "lc-190-reverse-bits",
-      "title": "Reverse Bits",
-      "url": "https://leetcode.com/problems/reverse-bits/",
-      "patternId": "lc-phase-08-pattern-31",
-      "difficulty": "E",
-      "leetcodeSlug": "reverse-bits",
-      "contract": {
-        "kind": "function",
-        "entry": "reverseBits",
-        "argTypes": [
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 191,
-      "id": "lc-191-number-of-1-bits",
-      "title": "Number of 1 Bits",
-      "url": "https://leetcode.com/problems/number-of-1-bits/",
-      "patternId": "lc-phase-08-pattern-31",
-      "difficulty": "E",
-      "leetcodeSlug": "number-of-1-bits",
-      "contract": {
-        "kind": "function",
-        "entry": "hammingWeight",
-        "argTypes": [
-          "int"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 268,
-      "id": "lc-268-missing-number",
-      "title": "Missing Number",
-      "url": "https://leetcode.com/problems/missing-number/",
-      "patternId": "lc-phase-08-pattern-31",
-      "difficulty": "E",
-      "leetcodeSlug": "missing-number",
-      "contract": {
-        "kind": "function",
-        "entry": "missingNumber",
-        "argTypes": [
-          "int[]"
-        ],
-        "returnType": "int"
-      }
-    },
-    {
-      "leetcodeId": 338,
-      "id": "lc-338-counting-bits",
-      "title": "Counting Bits",
-      "url": "https://leetcode.com/problems/counting-bits/",
-      "patternId": "lc-phase-08-pattern-31",
-      "difficulty": "E",
-      "leetcodeSlug": "counting-bits",
-      "contract": {
-        "kind": "function",
-        "entry": "countBits",
-        "argTypes": [
-          "int"
-        ],
-        "returnType": "int[]"
       }
     }
   ]

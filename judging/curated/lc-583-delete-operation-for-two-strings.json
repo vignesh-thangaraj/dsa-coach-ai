@@ -6,10 +6,47 @@
         "sea",
         "eat"
       ],
-      "expected": 2,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 2
+    },
+    {
+      "name": "identical strings need zero deletions",
+      "args": [
+        "abc",
+        "abc"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "disjoint strings delete all characters",
+      "args": [
+        "abc",
+        "def"
+      ],
+      "expected": 6
+    },
+    {
+      "name": "single character mismatch deletes both",
+      "args": [
+        "a",
+        "b"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "substring match deletes remaining",
+      "args": [
+        "leetcode",
+        "etco"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "repeated characters preserve longest common subsequence",
+      "args": [
+        "aabbcc",
+        "abcabc"
+      ],
+      "expected": 4
     }
   ],
   "id": "lc-583-delete-operation-for-two-strings",

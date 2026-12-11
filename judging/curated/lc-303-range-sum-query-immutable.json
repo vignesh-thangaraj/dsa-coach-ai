@@ -30,9 +30,203 @@
           ],
           "expected": 6
         }
-      ],
-      "tags": [
-        "vignesh"
+      ]
+    },
+    {
+      "name": "single element array",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            [
+              -7
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            0
+          ],
+          "expected": -7
+        }
+      ]
+    },
+    {
+      "name": "all zeros",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            3
+          ],
+          "expected": 0
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            1,
+            2
+          ],
+          "expected": 0
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            3,
+            3
+          ],
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "name": "leetcode mixed positives and negatives",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            [
+              -2,
+              0,
+              3,
+              -5,
+              2,
+              -1
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            2
+          ],
+          "expected": 1
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            2,
+            5
+          ],
+          "expected": -1
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            5
+          ],
+          "expected": -3
+        }
+      ]
+    },
+    {
+      "name": "all negatives prefix and suffix",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            [
+              -1,
+              -2,
+              -3,
+              -4
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            1
+          ],
+          "expected": -3
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            2,
+            3
+          ],
+          "expected": -7
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            3
+          ],
+          "expected": -10
+        }
+      ]
+    },
+    {
+      "name": "repeated queries on overlapping ranges",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            [
+              5,
+              -5,
+              5,
+              -5,
+              5
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            4
+          ],
+          "expected": 5
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            0,
+            3
+          ],
+          "expected": 0
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            1,
+            4
+          ],
+          "expected": 0
+        },
+        {
+          "method": "sumRange",
+          "args": [
+            2,
+            2
+          ],
+          "expected": 5
+        }
       ]
     }
   ],

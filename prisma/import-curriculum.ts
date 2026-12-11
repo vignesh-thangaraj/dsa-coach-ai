@@ -4,6 +4,7 @@
 import { PrismaClient, Difficulty } from "@prisma/client";
 import curriculum from "./curriculum.json";
 import patternMap from "./curriculum-pattern-map.json";
+import removedDuplicates from "./curriculum-removed-duplicates.json";
 
 const prisma = new PrismaClient();
 
@@ -57,6 +58,23 @@ export function solution(...args: unknown[]): unknown {
     });
   }
 
+  // Safely migrate any user history from removed duplicate lc-* problems to
+  // their surviving core problem IDs, then remove the duplicate Problem rows.
+  let removedDupCount = 0;
+  for (const [dupId, coreId] of Object.entries(removedDuplicates as Record<string, string>)) {
+    const dupExists = await prisma.problem.findUnique({ where: { id: dupId }, select: { id: true } });
+    if (!dupExists) continue;
+    const coreExists = await prisma.problem.findUnique({ where: { id: coreId }, select: { id: true } });
+    if (coreExists) {
+      await prisma.attempt.updateMany({ where: { problemId: dupId }, data: { problemId: coreId } });
+      await prisma.codeSnapshot.updateMany({ where: { problemId: dupId }, data: { problemId: coreId } });
+      await prisma.generatedTest.updateMany({ where: { problemId: dupId }, data: { problemId: coreId } });
+      await prisma.chatMessage.updateMany({ where: { problemId: dupId }, data: { problemId: coreId } });
+      await prisma.problem.delete({ where: { id: dupId } });
+      removedDupCount++;
+    }
+  }
+
   // Drop legacy phase patterns after moving their problems into the core set.
   await prisma.pattern.deleteMany({ where: { id: { in: importedPatternIds } } });
 
@@ -70,7 +88,7 @@ export function solution(...args: unknown[]): unknown {
   }
 
   console.log(
-    `Imported ${curriculum.problems.length} LeetCode problems into ${targetPatternIds.length} existing patterns (with curated testcase suites).`,
+    `Imported ${curriculum.problems.length} LeetCode problems into ${targetPatternIds.length} existing patterns (removed ${removedDupCount} duplicate rows).`,
   );
 }
 

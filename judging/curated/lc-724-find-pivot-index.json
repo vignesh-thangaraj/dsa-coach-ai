@@ -9,10 +9,64 @@
           -1
         ]
       ],
-      "expected": 0,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 0
+    },
+    {
+      "name": "single element is always pivot zero",
+      "args": [
+        [
+          42
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "no pivot exists",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": -1
+    },
+    {
+      "name": "pivot in the middle",
+      "args": [
+        [
+          1,
+          7,
+          3,
+          6,
+          5,
+          6
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "pivot at last position",
+      "args": [
+        [
+          -1,
+          1,
+          5
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "multiple pivots return leftmost",
+      "args": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": 0
     }
   ],
   "id": "lc-724-find-pivot-index",

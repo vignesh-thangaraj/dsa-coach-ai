@@ -5,10 +5,42 @@
       "args": [
         "mbadm"
       ],
-      "expected": 2,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 2
+    },
+    {
+      "name": "already palindrome needs zero insertions",
+      "args": [
+        "zzazz"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "single character needs zero insertions",
+      "args": [
+        "x"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "distinct prefix and suffix require five insertions",
+      "args": [
+        "leetcode"
+      ],
+      "expected": 5
+    },
+    {
+      "name": "two different characters need one insertion",
+      "args": [
+        "ab"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "asymmetric repeats need minimal insertions",
+      "args": [
+        "abcaa"
+      ],
+      "expected": 2
     }
   ],
   "id": "lc-1312-minimum-insertion-steps-for-palindrome",

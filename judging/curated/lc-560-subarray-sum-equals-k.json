@@ -10,10 +10,68 @@
         ],
         0
       ],
-      "expected": 6,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 6
+    },
+    {
+      "name": "single element matches target",
+      "args": [
+        [
+          5
+        ],
+        5
+      ],
+      "expected": 1
+    },
+    {
+      "name": "single element misses target",
+      "args": [
+        [
+          5
+        ],
+        3
+      ],
+      "expected": 0
+    },
+    {
+      "name": "negatives create overlapping matches",
+      "args": [
+        [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        0
+      ],
+      "expected": 6
+    },
+    {
+      "name": "all positives standard case",
+      "args": [
+        [
+          1,
+          1,
+          1
+        ],
+        2
+      ],
+      "expected": 2
+    },
+    {
+      "name": "negative target with mixed signs",
+      "args": [
+        [
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          2
+        ],
+        -3
+      ],
+      "expected": 2
     }
   ],
   "id": "lc-560-subarray-sum-equals-k",

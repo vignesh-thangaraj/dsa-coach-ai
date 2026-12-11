@@ -16,9 +16,80 @@
         "0->2",
         "4->5",
         "7"
+      ]
+    },
+    {
+      "name": "empty array",
+      "args": [
+        []
       ],
-      "tags": [
-        "vignesh"
+      "expected": []
+    },
+    {
+      "name": "single element",
+      "args": [
+        [
+          42
+        ]
+      ],
+      "expected": [
+        "42"
+      ]
+    },
+    {
+      "name": "all consecutive single range",
+      "args": [
+        [
+          -3,
+          -2,
+          -1,
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        "-3->1"
+      ]
+    },
+    {
+      "name": "no consecutive elements",
+      "args": [
+        [
+          -10,
+          -5,
+          0,
+          5,
+          10
+        ]
+      ],
+      "expected": [
+        "-10",
+        "-5",
+        "0",
+        "5",
+        "10"
+      ]
+    },
+    {
+      "name": "mixed negative and positive ranges",
+      "args": [
+        [
+          -5,
+          -4,
+          -3,
+          -1,
+          0,
+          2,
+          3,
+          4,
+          9
+        ]
+      ],
+      "expected": [
+        "-5->-3",
+        "-1->0",
+        "2->4",
+        "9"
       ]
     }
   ],

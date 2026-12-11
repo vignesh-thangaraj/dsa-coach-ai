@@ -13,9 +13,75 @@
         2,
         1,
         3
+      ]
+    },
+    {
+      "name": "empty list",
+      "args": [
+        []
       ],
-      "tags": [
-        "vignesh"
+      "expected": []
+    },
+    {
+      "name": "single node unchanged",
+      "args": [
+        [
+          9
+        ]
+      ],
+      "expected": [
+        9
+      ]
+    },
+    {
+      "name": "two nodes swapped",
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        2,
+        1
+      ]
+    },
+    {
+      "name": "even length four nodes",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": [
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "six nodes with duplicates",
+      "args": [
+        [
+          5,
+          5,
+          1,
+          2,
+          3,
+          3
+        ]
+      ],
+      "expected": [
+        5,
+        5,
+        2,
+        1,
+        3,
+        3
       ]
     }
   ],

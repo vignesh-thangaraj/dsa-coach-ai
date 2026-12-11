@@ -5,10 +5,42 @@
       "args": [
         "aab"
       ],
-      "expected": "aba",
-      "tags": [
-        "vignesh"
-      ]
+      "expected": "aba"
+    },
+    {
+      "name": "impossible when majority exceeds half",
+      "args": [
+        "aaab"
+      ],
+      "expected": ""
+    },
+    {
+      "name": "single character string",
+      "args": [
+        "z"
+      ],
+      "expected": "z"
+    },
+    {
+      "name": "two identical characters impossible",
+      "args": [
+        "aa"
+      ],
+      "expected": ""
+    },
+    {
+      "name": "exact half ceiling alternating",
+      "args": [
+        "ababa"
+      ],
+      "expected": "ababa"
+    },
+    {
+      "name": "longer unique alternating arrangement",
+      "args": [
+        "bbbabab"
+      ],
+      "expected": ""
     }
   ],
   "id": "lc-767-reorganize-string",

@@ -7,8 +7,7 @@
           "mobile",
           "mouse",
           "moneypot",
-          "monitor",
-          "mouse"
+          "monitor"
         ],
         "mouse"
       ],
@@ -32,9 +31,140 @@
         [
           "mouse"
         ]
+      ]
+    },
+    {
+      "name": "exact single product match",
+      "args": [
+        [
+          "havana"
+        ],
+        "havana"
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        [
+          "havana"
+        ],
+        [
+          "havana"
+        ],
+        [
+          "havana"
+        ],
+        [
+          "havana"
+        ],
+        [
+          "havana"
+        ],
+        [
+          "havana"
+        ]
+      ]
+    },
+    {
+      "name": "no products match prefix",
+      "args": [
+        [
+          "apple",
+          "apricot"
+        ],
+        "banana"
+      ],
+      "expected": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "prefix diverges midway",
+      "args": [
+        [
+          "bags",
+          "baggage",
+          "banner",
+          "box",
+          "cloths"
+        ],
+        "bags"
+      ],
+      "expected": [
+        [
+          "baggage",
+          "bags",
+          "banner"
+        ],
+        [
+          "baggage",
+          "bags",
+          "banner"
+        ],
+        [
+          "baggage",
+          "bags"
+        ],
+        [
+          "bags"
+        ]
+      ]
+    },
+    {
+      "name": "search word longer than all products",
+      "args": [
+        [
+          "a",
+          "ab"
+        ],
+        "abcd"
+      ],
+      "expected": [
+        [
+          "a",
+          "ab"
+        ],
+        [
+          "ab"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "more than three matches narrow down",
+      "args": [
+        [
+          "code",
+          "coder",
+          "codex",
+          "coding",
+          "cold",
+          "comb"
+        ],
+        "codi"
+      ],
+      "expected": [
+        [
+          "code",
+          "coder",
+          "codex"
+        ],
+        [
+          "code",
+          "coder",
+          "codex"
+        ],
+        [
+          "code",
+          "coder",
+          "codex"
+        ],
+        [
+          "coding"
+        ]
       ]
     }
   ],

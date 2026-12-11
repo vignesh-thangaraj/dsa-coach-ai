@@ -11,10 +11,76 @@
         ],
         4
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 3
+    },
+    {
+      "name": "single element with zero limit",
+      "args": [
+        [
+          7
+        ],
+        0
+      ],
+      "expected": 1
+    },
+    {
+      "name": "zero limit counts longest equal run",
+      "args": [
+        [
+          4,
+          2,
+          2,
+          2,
+          4,
+          4,
+          2,
+          2
+        ],
+        0
+      ],
+      "expected": 3
+    },
+    {
+      "name": "all elements identical",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        0
+      ],
+      "expected": 5
+    },
+    {
+      "name": "strictly increasing exceeds limit every step",
+      "args": [
+        [
+          1,
+          10,
+          20,
+          30
+        ],
+        5
+      ],
+      "expected": 1
+    },
+    {
+      "name": "multiple windows with alternating peaks",
+      "args": [
+        [
+          10,
+          1,
+          2,
+          4,
+          7,
+          2
+        ],
+        5
+      ],
+      "expected": 4
     }
   ],
   "id": "lc-1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",

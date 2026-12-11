@@ -22,9 +22,91 @@
         3,
         5,
         6
+      ]
+    },
+    {
+      "name": "window size one returns array",
+      "args": [
+        [
+          4,
+          -2,
+          7
+        ],
+        1
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        4,
+        -2,
+        7
+      ]
+    },
+    {
+      "name": "even window with half-integer medians",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        2
+      ],
+      "expected": [
+        1.5,
+        2.5,
+        3.5
+      ]
+    },
+    {
+      "name": "window spans entire array",
+      "args": [
+        [
+          10,
+          -10,
+          20,
+          -20
+        ],
+        4
+      ],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "name": "all duplicate values",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        3
+      ],
+      "expected": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "name": "large integer boundary values",
+      "args": [
+        [
+          2147483647,
+          2147483647,
+          -2147483648,
+          0,
+          2147483647
+        ],
+        2
+      ],
+      "expected": [
+        2147483647,
+        -0.5,
+        -1073741824,
+        1073741823.5
       ]
     }
   ],

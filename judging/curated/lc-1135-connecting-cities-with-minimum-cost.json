@@ -22,10 +22,141 @@
           ]
         ]
       ],
-      "expected": 6,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 6
+    },
+    {
+      "name": "single city costs zero",
+      "args": [
+        1,
+        []
+      ],
+      "expected": 0
+    },
+    {
+      "name": "disconnected cities return negative one",
+      "args": [
+        4,
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ]
+      ],
+      "expected": -1
+    },
+    {
+      "name": "parallel edges choose cheaper connection",
+      "args": [
+        3,
+        [
+          [
+            1,
+            2,
+            10
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "zero cost edges form zero cost tree",
+      "args": [
+        4,
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "five cities spanning tree avoids expensive edges",
+      "args": [
+        5,
+        [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            8
+          ],
+          [
+            3,
+            5,
+            10
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ]
+      ],
+      "expected": 10
     }
   ],
   "id": "lc-1135-connecting-cities-with-minimum-cost",

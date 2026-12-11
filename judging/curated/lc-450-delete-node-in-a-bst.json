@@ -22,9 +22,92 @@
         null,
         null,
         7
+      ]
+    },
+    {
+      "name": "empty tree",
+      "args": [
+        [],
+        0
       ],
-      "tags": [
-        "vignesh"
+      "expected": []
+    },
+    {
+      "name": "key not present leaves tree unchanged",
+      "args": [
+        [
+          5,
+          3,
+          6,
+          2,
+          4,
+          null,
+          7
+        ],
+        0
+      ],
+      "expected": [
+        5,
+        3,
+        6,
+        2,
+        4,
+        null,
+        7
+      ]
+    },
+    {
+      "name": "delete single root node",
+      "args": [
+        [
+          5
+        ],
+        5
+      ],
+      "expected": []
+    },
+    {
+      "name": "delete leaf node",
+      "args": [
+        [
+          5,
+          3,
+          6,
+          2,
+          4,
+          null,
+          7
+        ],
+        7
+      ],
+      "expected": [
+        5,
+        3,
+        6,
+        2,
+        4
+      ]
+    },
+    {
+      "name": "delete root with two children",
+      "args": [
+        [
+          5,
+          3,
+          6,
+          2,
+          4,
+          null,
+          7
+        ],
+        5
+      ],
+      "expected": [
+        6,
+        3,
+        7,
+        2,
+        4
       ]
     }
   ],

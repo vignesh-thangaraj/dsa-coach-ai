@@ -29,9 +29,145 @@
           3,
           6
         ]
+      ]
+    },
+    {
+      "name": "single cell matrix",
+      "args": [
+        [
+          [
+            42
+          ]
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        [
+          42
+        ]
+      ]
+    },
+    {
+      "name": "single row becomes single column",
+      "args": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "name": "single column becomes single row",
+      "args": [
+        [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "square matrix",
+      "args": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          3,
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "negative and zero entries",
+      "args": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            5,
+            -3
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          5,
+          2
+        ],
+        [
+          0,
+          -3,
+          8
+        ]
       ]
     }
   ],

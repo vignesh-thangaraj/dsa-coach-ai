@@ -13,10 +13,86 @@
         3,
         1
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 3
+    },
+    {
+      "name": "not enough flowers returns minus one",
+      "args": [
+        [
+          1,
+          10,
+          3,
+          10,
+          2
+        ],
+        3,
+        2
+      ],
+      "expected": -1
+    },
+    {
+      "name": "single flower single bouquet",
+      "args": [
+        [
+          7
+        ],
+        1,
+        1
+      ],
+      "expected": 7
+    },
+    {
+      "name": "all flowers bloom same day",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        2,
+        3
+      ],
+      "expected": 5
+    },
+    {
+      "name": "exact total flowers needed",
+      "args": [
+        [
+          7,
+          7,
+          7,
+          7,
+          12,
+          7,
+          7
+        ],
+        2,
+        3
+      ],
+      "expected": 12
+    },
+    {
+      "name": "non-adjacent early blooms must wait",
+      "args": [
+        [
+          1,
+          10,
+          2,
+          9,
+          3,
+          8,
+          4,
+          7,
+          5,
+          6
+        ],
+        4,
+        2
+      ],
+      "expected": 9
     }
   ],
   "id": "lc-1482-minimum-number-of-days-to-make-m-bouquets",

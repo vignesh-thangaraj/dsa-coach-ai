@@ -7,10 +7,71 @@
           1
         ]
       ],
-      "expected": 0,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 0
+    },
+    {
+      "name": "strictly increasing peak at end",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "strictly decreasing peak at start",
+      "args": [
+        [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "two elements second is peak",
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "unimodal mountain peak in middle",
+      "args": [
+        [
+          1,
+          3,
+          7,
+          12,
+          9,
+          4,
+          2
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "negative values unimodal peak",
+      "args": [
+        [
+          -10,
+          -8,
+          -3,
+          -5,
+          -9
+        ]
+      ],
+      "expected": 2
     }
   ],
   "id": "lc-162-find-peak-element",

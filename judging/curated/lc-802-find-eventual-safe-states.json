@@ -30,9 +30,95 @@
         4,
         5,
         6
+      ]
+    },
+    {
+      "name": "single terminal node",
+      "args": [
+        [
+          []
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        0
+      ]
+    },
+    {
+      "name": "self loop makes node unsafe",
+      "args": [
+        [
+          [
+            0
+          ]
+        ]
+      ],
+      "expected": []
+    },
+    {
+      "name": "all nodes form one cycle",
+      "args": [
+        [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ]
+      ],
+      "expected": []
+    },
+    {
+      "name": "pure DAG all nodes safe",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          []
+        ]
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "node leading to both safe and cycle is unsafe",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            1
+          ],
+          []
+        ]
+      ],
+      "expected": [
+        2,
+        4
       ]
     }
   ],

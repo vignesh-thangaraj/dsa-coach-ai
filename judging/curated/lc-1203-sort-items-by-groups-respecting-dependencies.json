@@ -14,9 +14,143 @@
       ],
       "expected": [
         0
+      ]
+    },
+    {
+      "name": "item dependency cycle returns empty",
+      "args": [
+        2,
+        1,
+        [
+          0,
+          0
+        ],
+        [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": []
+    },
+    {
+      "name": "group dependency cycle returns empty",
+      "args": [
+        4,
+        2,
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          [],
+          [
+            2
+          ],
+          [],
+          [
+            0
+          ]
+        ]
+      ],
+      "expected": []
+    },
+    {
+      "name": "strict chain across ungrouped items",
+      "args": [
+        3,
+        1,
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "expected": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "unique ordering with two groups",
+      "args": [
+        4,
+        2,
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          []
+        ]
+      ],
+      "expected": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "inter-group constraint forces unique group and item order",
+      "args": [
+        5,
+        2,
+        [
+          0,
+          0,
+          1,
+          1,
+          -1
+        ],
+        [
+          [
+            1
+          ],
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "expected": [
+        4,
+        1,
+        0,
+        3,
+        2
       ]
     }
   ],

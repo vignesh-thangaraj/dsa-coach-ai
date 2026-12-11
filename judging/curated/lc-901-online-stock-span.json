@@ -36,9 +36,217 @@
           ],
           "expected": 1
         }
-      ],
-      "tags": [
-        "vignesh"
+      ]
+    },
+    {
+      "name": "single price query",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "next",
+          "args": [
+            50
+          ],
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "name": "strictly increasing prices",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "next",
+          "args": [
+            10
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            20
+          ],
+          "expected": 2
+        },
+        {
+          "method": "next",
+          "args": [
+            30
+          ],
+          "expected": 3
+        },
+        {
+          "method": "next",
+          "args": [
+            40
+          ],
+          "expected": 4
+        },
+        {
+          "method": "next",
+          "args": [
+            50
+          ],
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "name": "strictly decreasing prices",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "next",
+          "args": [
+            50
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            40
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            30
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            20
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            10
+          ],
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "name": "all equal prices accumulate span",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "next",
+          "args": [
+            42
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            42
+          ],
+          "expected": 2
+        },
+        {
+          "method": "next",
+          "args": [
+            42
+          ],
+          "expected": 3
+        },
+        {
+          "method": "next",
+          "args": [
+            42
+          ],
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "name": "classic multi-peak stock series",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "next",
+          "args": [
+            100
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            80
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            60
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            70
+          ],
+          "expected": 2
+        },
+        {
+          "method": "next",
+          "args": [
+            60
+          ],
+          "expected": 1
+        },
+        {
+          "method": "next",
+          "args": [
+            75
+          ],
+          "expected": 4
+        },
+        {
+          "method": "next",
+          "args": [
+            85
+          ],
+          "expected": 6
+        },
+        {
+          "method": "next",
+          "args": [
+            100
+          ],
+          "expected": 8
+        }
       ]
     }
   ],

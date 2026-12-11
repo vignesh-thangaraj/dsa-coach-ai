@@ -19,9 +19,97 @@
         1,
         2,
         2
+      ]
+    },
+    {
+      "name": "single element",
+      "args": [
+        [
+          1
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        1
+      ]
+    },
+    {
+      "name": "already sorted",
+      "args": [
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "reverse sorted",
+      "args": [
+        [
+          2,
+          2,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "all same color",
+      "args": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "only zeros and twos",
+      "args": [
+        [
+          2,
+          0,
+          2,
+          0,
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2
       ]
     }
   ],

@@ -14,10 +14,99 @@
           3
         ]
       ],
-      "expected": 2,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 2
+    },
+    {
+      "name": "zero profit threshold includes empty scheme",
+      "args": [
+        10,
+        0,
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "expected": 8
+    },
+    {
+      "name": "insufficient members for any profitable crime",
+      "args": [
+        1,
+        1,
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "zero profit crime multiplies valid schemes",
+      "args": [
+        5,
+        3,
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "profit clamped at minProfit threshold",
+      "args": [
+        10,
+        5,
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "name": "multiple small crimes count combinations",
+      "args": [
+        6,
+        4,
+        [
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": 19
     }
   ],
   "id": "lc-879-profitable-schemes",

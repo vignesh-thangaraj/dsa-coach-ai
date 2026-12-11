@@ -28,9 +28,164 @@
           1,
           6
         ]
+      ]
+    },
+    {
+      "name": "single element in each array",
+      "args": [
+        [
+          5
+        ],
+        [
+          9
+        ],
+        1
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        [
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "k exceeds total pairs",
+      "args": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        10
+      ],
+      "expected": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "negative numbers with distinct sums",
+      "args": [
+        [
+          -10,
+          -2,
+          5
+        ],
+        [
+          -3,
+          1,
+          7
+        ],
+        4
+      ],
+      "expected": [
+        [
+          -10,
+          -3
+        ],
+        [
+          -10,
+          1
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -10,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "interleaved rows beat first row",
+      "args": [
+        [
+          1,
+          2,
+          10
+        ],
+        [
+          1,
+          100,
+          200
+        ],
+        3
+      ],
+      "expected": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "multi-row heap frontier expansion",
+      "args": [
+        [
+          1,
+          4,
+          10,
+          16
+        ],
+        [
+          2,
+          7,
+          18,
+          25
+        ],
+        6
+      ],
+      "expected": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          7
+        ]
       ]
     }
   ],

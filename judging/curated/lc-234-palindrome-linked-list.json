@@ -10,10 +10,7 @@
           1
         ]
       ],
-      "expected": true,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": true
     },
     {
       "name": "two different nodes",
@@ -23,10 +20,55 @@
           2
         ]
       ],
-      "expected": false,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": false
+    },
+    {
+      "name": "single node palindrome",
+      "args": [
+        [
+          5
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "odd length palindrome",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "odd length non-palindrome",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          1
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "all identical values",
+      "args": [
+        [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "expected": true
     }
   ],
   "id": "lc-234-palindrome-linked-list",

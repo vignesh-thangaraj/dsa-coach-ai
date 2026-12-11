@@ -5,10 +5,42 @@
       "args": [
         "leetcode"
       ],
-      "expected": 0,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 0
+    },
+    {
+      "name": "single character string",
+      "args": [
+        "z"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "no unique character returns minus one",
+      "args": [
+        "aabbcc"
+      ],
+      "expected": -1
+    },
+    {
+      "name": "unique character in middle",
+      "args": [
+        "loveleetcode"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "unique character at last index",
+      "args": [
+        "aabbccddeef"
+      ],
+      "expected": 10
+    },
+    {
+      "name": "all characters unique",
+      "args": [
+        "abcdef"
+      ],
+      "expected": 0
     }
   ],
   "id": "lc-387-first-unique-character-in-a-string",

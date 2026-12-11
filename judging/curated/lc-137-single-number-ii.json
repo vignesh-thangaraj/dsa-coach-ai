@@ -10,10 +10,76 @@
           2
         ]
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 3
+    },
+    {
+      "name": "single element array",
+      "args": [
+        [
+          42
+        ]
+      ],
+      "expected": 42
+    },
+    {
+      "name": "negative unique number with positive triples",
+      "args": [
+        [
+          -2,
+          -2,
+          1,
+          1,
+          4,
+          1,
+          4,
+          4,
+          -4,
+          -2
+        ]
+      ],
+      "expected": -4
+    },
+    {
+      "name": "zero appears once among triples",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          0,
+          -3,
+          -3,
+          -3
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "int32 minimum value as unique",
+      "args": [
+        [
+          -2147483648,
+          7,
+          7,
+          7
+        ]
+      ],
+      "expected": -2147483648
+    },
+    {
+      "name": "int32 maximum value as unique",
+      "args": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2147483647
+        ]
+      ],
+      "expected": 2147483647
     }
   ],
   "id": "lc-137-single-number-ii",

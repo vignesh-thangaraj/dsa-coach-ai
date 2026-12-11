@@ -19,9 +19,148 @@
       ],
       "expected": [
         "bread"
+      ]
+    },
+    {
+      "name": "chained recipe dependencies",
+      "args": [
+        [
+          "bread",
+          "sandwich",
+          "burger"
+        ],
+        [
+          [
+            "yeast",
+            "flour"
+          ],
+          [
+            "bread",
+            "meat"
+          ],
+          [
+            "sandwich",
+            "meat",
+            "bread"
+          ]
+        ],
+        [
+          "yeast",
+          "flour",
+          "meat"
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        "bread",
+        "sandwich",
+        "burger"
+      ]
+    },
+    {
+      "name": "cyclic recipes cannot be made",
+      "args": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          [
+            "b"
+          ],
+          [
+            "a"
+          ]
+        ],
+        [
+          "c"
+        ]
+      ],
+      "expected": []
+    },
+    {
+      "name": "missing supply blocks entire chain",
+      "args": [
+        [
+          "bread",
+          "sandwich"
+        ],
+        [
+          [
+            "yeast",
+            "flour"
+          ],
+          [
+            "bread",
+            "meat"
+          ]
+        ],
+        [
+          "yeast"
+        ]
+      ],
+      "expected": []
+    },
+    {
+      "name": "partial recipes makeable while others blocked",
+      "args": [
+        [
+          "toast",
+          "omelette",
+          "breakfast"
+        ],
+        [
+          [
+            "bread"
+          ],
+          [
+            "egg",
+            "milk"
+          ],
+          [
+            "toast",
+            "omelette"
+          ]
+        ],
+        [
+          "bread",
+          "egg"
+        ]
+      ],
+      "expected": [
+        "toast"
+      ]
+    },
+    {
+      "name": "diamond dependency graph",
+      "args": [
+        [
+          "dough",
+          "sauce",
+          "pizza"
+        ],
+        [
+          [
+            "flour",
+            "water"
+          ],
+          [
+            "tomato"
+          ],
+          [
+            "dough",
+            "sauce"
+          ]
+        ],
+        [
+          "flour",
+          "water",
+          "tomato"
+        ]
+      ],
+      "expected": [
+        "dough",
+        "sauce",
+        "pizza"
       ]
     }
   ],

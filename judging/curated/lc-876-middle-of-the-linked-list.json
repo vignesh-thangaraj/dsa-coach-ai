@@ -1,7 +1,7 @@
 {
   "cases": [
     {
-      "name": "odd list returns second middle",
+      "name": "odd list returns middle",
       "args": [
         [
           1,
@@ -15,9 +15,82 @@
         3,
         4,
         5
+      ]
+    },
+    {
+      "name": "even list returns second middle",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "single node list",
+      "args": [
+        [
+          42
+        ]
+      ],
+      "expected": [
+        42
+      ]
+    },
+    {
+      "name": "two node list returns second",
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        2
+      ]
+    },
+    {
+      "name": "three node list",
+      "args": [
+        [
+          10,
+          20,
+          30
+        ]
+      ],
+      "expected": [
+        20,
+        30
+      ]
+    },
+    {
+      "name": "longer even list with duplicates",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ]
+      ],
+      "expected": [
+        3,
+        3,
+        4,
+        4
       ]
     }
   ],

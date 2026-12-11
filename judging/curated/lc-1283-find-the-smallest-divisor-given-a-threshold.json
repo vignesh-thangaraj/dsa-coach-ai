@@ -11,10 +11,71 @@
         ],
         6
       ],
-      "expected": 5,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 5
+    },
+    {
+      "name": "single element exact divisor",
+      "args": [
+        [
+          10
+        ],
+        2
+      ],
+      "expected": 5
+    },
+    {
+      "name": "threshold equals array length forces max",
+      "args": [
+        [
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        5
+      ],
+      "expected": 11
+    },
+    {
+      "name": "large threshold allows divisor one",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        100
+      ],
+      "expected": 1
+    },
+    {
+      "name": "all identical elements",
+      "args": [
+        [
+          8,
+          8,
+          8,
+          8
+        ],
+        8
+      ],
+      "expected": 4
+    },
+    {
+      "name": "tight ceiling rounding boundary",
+      "args": [
+        [
+          44,
+          22,
+          33,
+          11,
+          1
+        ],
+        5
+      ],
+      "expected": 44
     }
   ],
   "id": "lc-1283-find-the-smallest-divisor-given-a-threshold",

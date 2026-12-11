@@ -8,10 +8,62 @@
           "b!=a"
         ]
       ],
-      "expected": false,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": false
+    },
+    {
+      "name": "self inequality is impossible",
+      "args": [
+        [
+          "a!=a"
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "self equality is trivially satisfied",
+      "args": [
+        [
+          "a==a"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "transitive chain contradicts inequality",
+      "args": [
+        [
+          "a==b",
+          "b==c",
+          "c==d",
+          "a!=d"
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "inequality declared before equalities",
+      "args": [
+        [
+          "a!=c",
+          "a==b",
+          "b==c"
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "disjoint equivalence classes satisfied",
+      "args": [
+        [
+          "a==b",
+          "b==c",
+          "d==e",
+          "c!=d",
+          "a!=e",
+          "f!=a"
+        ]
+      ],
+      "expected": true
     }
   ],
   "id": "lc-990-satisfiability-of-equality-equations",

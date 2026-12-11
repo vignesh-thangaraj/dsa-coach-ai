@@ -20,10 +20,60 @@
         ],
         22
       ],
-      "expected": true,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": true
+    },
+    {
+      "name": "empty tree with zero target is false",
+      "args": [
+        [],
+        0
+      ],
+      "expected": false
+    },
+    {
+      "name": "single node matches target",
+      "args": [
+        [
+          5
+        ],
+        5
+      ],
+      "expected": true
+    },
+    {
+      "name": "non-leaf prefix match does not count",
+      "args": [
+        [
+          1,
+          2
+        ],
+        1
+      ],
+      "expected": false
+    },
+    {
+      "name": "negative node values reach negative target",
+      "args": [
+        [
+          -2,
+          null,
+          -3
+        ],
+        -5
+      ],
+      "expected": true
+    },
+    {
+      "name": "no root-to-leaf path matches",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        5
+      ],
+      "expected": false
     }
   ],
   "id": "lc-112-path-sum",

@@ -15,10 +15,98 @@
           ]
         ]
       ],
-      "expected": "bacd",
-      "tags": [
-        "vignesh"
-      ]
+      "expected": "bacd"
+    },
+    {
+      "name": "no swaps leaves string unchanged",
+      "args": [
+        "cba",
+        []
+      ],
+      "expected": "cba"
+    },
+    {
+      "name": "single character string",
+      "args": [
+        "a",
+        []
+      ],
+      "expected": "a"
+    },
+    {
+      "name": "single connected component sorts entire string",
+      "args": [
+        "dcab",
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "expected": "abcd"
+    },
+    {
+      "name": "duplicate and self pairs handled safely",
+      "args": [
+        "cba",
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      "expected": "abc"
+    },
+    {
+      "name": "multiple components with mixed indices",
+      "args": [
+        "qdwyt",
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "expected": "dqwyt"
     }
   ],
   "id": "lc-1202-smallest-string-with-swaps",

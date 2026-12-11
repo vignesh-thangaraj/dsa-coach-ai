@@ -20,13 +20,117 @@
             2000,
             3200
           ]
-        ],
-        3
+        ]
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 3
+    },
+    {
+      "name": "single feasible course",
+      "args": [
+        [
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "all courses impossible",
+      "args": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "swap out longer earlier course",
+      "args": [
+        [
+          [
+            5,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "exact deadline fit",
+      "args": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            10
+          ]
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "multiple swaps across deadlines",
+      "args": [
+        [
+          [
+            5,
+            15
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            2,
+            19
+          ]
+        ]
+      ],
+      "expected": 5
     }
   ],
   "id": "lc-630-course-schedule-iii",

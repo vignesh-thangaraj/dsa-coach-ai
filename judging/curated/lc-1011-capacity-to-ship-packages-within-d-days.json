@@ -12,10 +12,80 @@
         ],
         4
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 3
+    },
+    {
+      "name": "single package one day",
+      "args": [
+        [
+          10
+        ],
+        1
+      ],
+      "expected": 10
+    },
+    {
+      "name": "days equals package count",
+      "args": [
+        [
+          3,
+          2,
+          2,
+          4,
+          1,
+          4
+        ],
+        6
+      ],
+      "expected": 4
+    },
+    {
+      "name": "one day requires total sum",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        1
+      ],
+      "expected": 15
+    },
+    {
+      "name": "all equal weights",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        3
+      ],
+      "expected": 10
+    },
+    {
+      "name": "classic ten packages in five days",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        5
+      ],
+      "expected": 15
     }
   ],
   "id": "lc-1011-capacity-to-ship-packages-within-d-days",

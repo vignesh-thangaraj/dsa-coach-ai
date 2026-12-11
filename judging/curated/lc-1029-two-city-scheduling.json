@@ -22,10 +22,127 @@
           ]
         ]
       ],
-      "expected": 110,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 110
+    },
+    {
+      "name": "minimum two people",
+      "args": [
+        [
+          [
+            10,
+            50
+          ],
+          [
+            60,
+            20
+          ]
+        ]
+      ],
+      "expected": 30
+    },
+    {
+      "name": "identical costs for both cities",
+      "args": [
+        [
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      ],
+      "expected": 20
+    },
+    {
+      "name": "everyone prefers city A",
+      "args": [
+        [
+          [
+            1,
+            100
+          ],
+          [
+            2,
+            50
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            10
+          ]
+        ]
+      ],
+      "expected": 33
+    },
+    {
+      "name": "everyone prefers city B",
+      "args": [
+        [
+          [
+            100,
+            1
+          ],
+          [
+            50,
+            2
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            10,
+            4
+          ]
+        ]
+      ],
+      "expected": 33
+    },
+    {
+      "name": "six people mixed deltas",
+      "args": [
+        [
+          [
+            259,
+            770
+          ],
+          [
+            448,
+            54
+          ],
+          [
+            926,
+            667
+          ],
+          [
+            184,
+            139
+          ],
+          [
+            840,
+            118
+          ],
+          [
+            577,
+            469
+          ]
+        ]
+      ],
+      "expected": 1859
     }
   ],
   "id": "lc-1029-two-city-scheduling",

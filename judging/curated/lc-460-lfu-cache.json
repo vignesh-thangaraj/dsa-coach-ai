@@ -25,9 +25,392 @@
           ],
           "expected": -1
         }
-      ],
-      "tags": [
-        "vignesh"
+      ]
+    },
+    {
+      "name": "capacity one evicts on every new key",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            1
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            1,
+            10
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": 10
+        },
+        {
+          "method": "put",
+          "args": [
+            2,
+            20
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": -1
+        },
+        {
+          "method": "get",
+          "args": [
+            2
+          ],
+          "expected": 20
+        }
+      ]
+    },
+    {
+      "name": "frequency beats recency on eviction",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            2
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            1,
+            1
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            2,
+            2
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": 1
+        },
+        {
+          "method": "put",
+          "args": [
+            3,
+            3
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            2
+          ],
+          "expected": -1
+        },
+        {
+          "method": "get",
+          "args": [
+            3
+          ],
+          "expected": 3
+        },
+        {
+          "method": "put",
+          "args": [
+            4,
+            4
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": -1
+        },
+        {
+          "method": "get",
+          "args": [
+            3
+          ],
+          "expected": 3
+        },
+        {
+          "method": "get",
+          "args": [
+            4
+          ],
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "name": "tie break by least recently used",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            2
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            1,
+            10
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            2,
+            20
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": 10
+        },
+        {
+          "method": "get",
+          "args": [
+            2
+          ],
+          "expected": 20
+        },
+        {
+          "method": "put",
+          "args": [
+            3,
+            30
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": -1
+        },
+        {
+          "method": "get",
+          "args": [
+            2
+          ],
+          "expected": 20
+        },
+        {
+          "method": "get",
+          "args": [
+            3
+          ],
+          "expected": 30
+        }
+      ]
+    },
+    {
+      "name": "update existing key increments frequency",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            2
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            1,
+            1
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            2,
+            2
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            1,
+            10
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            3,
+            3
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": 10
+        },
+        {
+          "method": "get",
+          "args": [
+            2
+          ],
+          "expected": -1
+        },
+        {
+          "method": "get",
+          "args": [
+            3
+          ],
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "name": "multi-bucket promotion and missing gets",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [
+            3
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            99
+          ],
+          "expected": -1
+        },
+        {
+          "method": "put",
+          "args": [
+            1,
+            100
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            2,
+            200
+          ],
+          "expected": null
+        },
+        {
+          "method": "put",
+          "args": [
+            3,
+            300
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": 100
+        },
+        {
+          "method": "get",
+          "args": [
+            1
+          ],
+          "expected": 100
+        },
+        {
+          "method": "get",
+          "args": [
+            2
+          ],
+          "expected": 200
+        },
+        {
+          "method": "put",
+          "args": [
+            4,
+            400
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            3
+          ],
+          "expected": -1
+        },
+        {
+          "method": "get",
+          "args": [
+            4
+          ],
+          "expected": 400
+        },
+        {
+          "method": "put",
+          "args": [
+            5,
+            500
+          ],
+          "expected": null
+        },
+        {
+          "method": "get",
+          "args": [
+            2
+          ],
+          "expected": -1
+        },
+        {
+          "method": "get",
+          "args": [
+            4
+          ],
+          "expected": 400
+        },
+        {
+          "method": "get",
+          "args": [
+            5
+          ],
+          "expected": 500
+        }
       ]
     }
   ],

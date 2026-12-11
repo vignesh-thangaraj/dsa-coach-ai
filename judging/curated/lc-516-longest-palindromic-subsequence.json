@@ -5,10 +5,42 @@
       "args": [
         "bbbab"
       ],
-      "expected": 4,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 4
+    },
+    {
+      "name": "single character has length one",
+      "args": [
+        "a"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "all distinct characters return one",
+      "args": [
+        "abcdef"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "full palindrome returns full length",
+      "args": [
+        "racecar"
+      ],
+      "expected": 7
+    },
+    {
+      "name": "even palindrome subsequence",
+      "args": [
+        "cbbd"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "non-contiguous palindrome subsequence",
+      "args": [
+        "agbdba"
+      ],
+      "expected": 5
     }
   ],
   "id": "lc-516-longest-palindromic-subsequence",

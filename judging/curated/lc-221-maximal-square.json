@@ -34,10 +34,88 @@
           ]
         ]
       ],
-      "expected": 4,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 4
+    },
+    {
+      "name": "single zero cell returns zero",
+      "args": [
+        [
+          [
+            "0"
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "single one cell returns one",
+      "args": [
+        [
+          [
+            "1"
+          ]
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "all ones three by three returns nine",
+      "args": [
+        [
+          [
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "name": "all zero matrix returns zero",
+      "args": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "wide rectangle limits square to shorter side",
+      "args": [
+        [
+          [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        ]
+      ],
+      "expected": 4
     }
   ],
   "id": "lc-221-maximal-square",

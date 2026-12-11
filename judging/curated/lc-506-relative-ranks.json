@@ -17,9 +17,85 @@
         "Bronze Medal",
         "4",
         "5"
+      ]
+    },
+    {
+      "name": "single competitor gets gold",
+      "args": [
+        [
+          42
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        "Gold Medal"
+      ]
+    },
+    {
+      "name": "two competitors gold and silver",
+      "args": [
+        [
+          10,
+          20
+        ]
+      ],
+      "expected": [
+        "Silver Medal",
+        "Gold Medal"
+      ]
+    },
+    {
+      "name": "three competitors medals only",
+      "args": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        "Gold Medal",
+        "Bronze Medal",
+        "Silver Medal"
+      ]
+    },
+    {
+      "name": "unsorted scores with zero",
+      "args": [
+        [
+          10,
+          3,
+          8,
+          9,
+          0
+        ]
+      ],
+      "expected": [
+        "Gold Medal",
+        "4",
+        "Bronze Medal",
+        "Silver Medal",
+        "5"
+      ]
+    },
+    {
+      "name": "ascending order reverses ranks",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "expected": [
+        "6",
+        "5",
+        "4",
+        "Bronze Medal",
+        "Silver Medal",
+        "Gold Medal"
       ]
     }
   ],

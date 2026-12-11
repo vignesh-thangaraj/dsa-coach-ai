@@ -21,10 +21,112 @@
           ]
         ]
       ],
-      "expected": 13,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 13
+    },
+    {
+      "name": "single cell returns its value",
+      "args": [
+        [
+          [
+            -48
+          ]
+        ]
+      ],
+      "expected": -48
+    },
+    {
+      "name": "negative diagonal path",
+      "args": [
+        [
+          [
+            -19,
+            57
+          ],
+          [
+            -40,
+            -5
+          ]
+        ]
+      ],
+      "expected": -59
+    },
+    {
+      "name": "uniform grid sums column",
+      "args": [
+        [
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "name": "four by four mixed negatives avoid non-adjacent jump",
+      "args": [
+        [
+          [
+            100,
+            -42,
+            -46,
+            -41
+          ],
+          [
+            31,
+            97,
+            10,
+            -10
+          ],
+          [
+            -58,
+            -51,
+            82,
+            89
+          ],
+          [
+            51,
+            81,
+            69,
+            -51
+          ]
+        ]
+      ],
+      "expected": -36
+    },
+    {
+      "name": "zigzag falling path avoids spikes",
+      "args": [
+        [
+          [
+            1,
+            10,
+            10
+          ],
+          [
+            10,
+            1,
+            10
+          ],
+          [
+            10,
+            10,
+            1
+          ]
+        ]
+      ],
+      "expected": 3
     }
   ],
   "id": "lc-931-minimum-falling-path-sum",

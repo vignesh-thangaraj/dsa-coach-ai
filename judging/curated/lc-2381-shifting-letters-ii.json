@@ -8,21 +8,111 @@
           [
             0,
             1,
-            0,
-            1
+            0
           ],
           [
             1,
             2,
+            1
+          ]
+        ]
+      ],
+      "expected": "zbd"
+    },
+    {
+      "name": "single char backward wrap from a to z",
+      "args": [
+        "a",
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": "z"
+    },
+    {
+      "name": "single char forward wrap from z to a",
+      "args": [
+        "z",
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      ],
+      "expected": "a"
+    },
+    {
+      "name": "canceling shifts leave string unchanged",
+      "args": [
+        "hello",
+        [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            4,
+            0
+          ]
+        ]
+      ],
+      "expected": "hello"
+    },
+    {
+      "name": "leetcode multi-shift example",
+      "args": [
+        "dztz",
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
             1,
             1
           ]
         ]
       ],
-      "expected": "zbd",
-      "tags": [
-        "vignesh"
-      ]
+      "expected": "catz"
+    },
+    {
+      "name": "full-length overlapping shifts",
+      "args": [
+        "abcz",
+        [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            0
+          ]
+        ]
+      ],
+      "expected": "cccz"
     }
   ],
   "id": "lc-2381-shifting-letters-ii",

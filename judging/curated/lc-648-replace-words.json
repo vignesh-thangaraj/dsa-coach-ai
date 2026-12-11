@@ -10,10 +10,64 @@
         ],
         "the cattle was rattled by the battery"
       ],
-      "expected": "the cat was rat by the bat",
-      "tags": [
-        "vignesh"
-      ]
+      "expected": "the cat was rat by the bat"
+    },
+    {
+      "name": "nested roots pick shortest",
+      "args": [
+        [
+          "a",
+          "aa",
+          "aaa",
+          "aaaa"
+        ],
+        "a aa a aaaa aaa aaa aaa aaaaaa bbb baba ababa"
+      ],
+      "expected": "a a a a a a a a bbb baba a"
+    },
+    {
+      "name": "no matching roots leave sentence intact",
+      "args": [
+        [
+          "xyz",
+          "qrs"
+        ],
+        "hello world"
+      ],
+      "expected": "hello world"
+    },
+    {
+      "name": "single word exact root match",
+      "args": [
+        [
+          "dog"
+        ],
+        "dog"
+      ],
+      "expected": "dog"
+    },
+    {
+      "name": "root longer than word does not match",
+      "args": [
+        [
+          "cattle"
+        ],
+        "cat"
+      ],
+      "expected": "cat"
+    },
+    {
+      "name": "overlapping prefixes across multiple words",
+      "args": [
+        [
+          "catt",
+          "cat",
+          "bat",
+          "b"
+        ],
+        "cattle battle banana cat"
+      ],
+      "expected": "cat b b cat"
     }
   ],
   "id": "lc-648-replace-words",

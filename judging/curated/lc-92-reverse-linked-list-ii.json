@@ -19,9 +19,97 @@
         3,
         2,
         5
+      ]
+    },
+    {
+      "name": "single node unchanged",
+      "args": [
+        [
+          5
+        ],
+        1,
+        1
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        5
+      ]
+    },
+    {
+      "name": "reverse entire list",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        1,
+        4
+      ],
+      "expected": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "left equals right no-op",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        3,
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "reverse prefix starting at head",
+      "args": [
+        [
+          10,
+          20,
+          30,
+          40
+        ],
+        1,
+        3
+      ],
+      "expected": [
+        30,
+        20,
+        10,
+        40
+      ]
+    },
+    {
+      "name": "reverse suffix ending at tail",
+      "args": [
+        [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        3,
+        5
+      ],
+      "expected": [
+        10,
+        20,
+        50,
+        40,
+        30
       ]
     }
   ],

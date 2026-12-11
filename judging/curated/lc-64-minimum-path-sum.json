@@ -21,10 +21,85 @@
           ]
         ]
       ],
-      "expected": 7,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 7
+    },
+    {
+      "name": "single cell returns its value",
+      "args": [
+        [
+          [
+            5
+          ]
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "single row sums all cells",
+      "args": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "name": "single column sums all cells",
+      "args": [
+        [
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "name": "all zero grid returns zero",
+      "args": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "rectangular grid picks cheapest path",
+      "args": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      ],
+      "expected": 12
     }
   ],
   "id": "lc-64-minimum-path-sum",

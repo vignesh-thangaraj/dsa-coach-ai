@@ -10,10 +10,71 @@
         ],
         0
       ],
-      "expected": 6,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 6
+    },
+    {
+      "name": "single one matches goal",
+      "args": [
+        [
+          1
+        ],
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "name": "impossible goal exceeds sum",
+      "args": [
+        [
+          1,
+          0,
+          1
+        ],
+        3
+      ],
+      "expected": 0
+    },
+    {
+      "name": "leading and trailing zeros around ones",
+      "args": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        2
+      ],
+      "expected": 4
+    },
+    {
+      "name": "goal zero with interspersed ones",
+      "args": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        0
+      ],
+      "expected": 5
+    },
+    {
+      "name": "all ones with goal two",
+      "args": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        2
+      ],
+      "expected": 3
     }
   ],
   "id": "lc-930-binary-subarrays-with-sum",

@@ -9,10 +9,70 @@
         ],
         5
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 3
+    },
+    {
+      "name": "single element not divisible",
+      "args": [
+        [
+          5
+        ],
+        9
+      ],
+      "expected": 0
+    },
+    {
+      "name": "negative numbers require positive modulo",
+      "args": [
+        [
+          -1,
+          2,
+          9
+        ],
+        2
+      ],
+      "expected": 2
+    },
+    {
+      "name": "classic mixed positive and negative",
+      "args": [
+        [
+          4,
+          5,
+          0,
+          -2,
+          -3,
+          1
+        ],
+        5
+      ],
+      "expected": 7
+    },
+    {
+      "name": "all zeros divisible by any k",
+      "args": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        7
+      ],
+      "expected": 10
+    },
+    {
+      "name": "k equals one counts all subarrays",
+      "args": [
+        [
+          3,
+          -4,
+          2,
+          1
+        ],
+        1
+      ],
+      "expected": 10
     }
   ],
   "id": "lc-974-subarray-sums-divisible-by-k",

@@ -38,9 +38,256 @@
           ],
           "expected": 5
         }
-      ],
-      "tags": [
-        "vignesh"
+      ]
+    },
+    {
+      "name": "empty map returns zero",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "a"
+          ],
+          "expected": 0
+        },
+        {
+          "method": "sum",
+          "args": [
+            "abc"
+          ],
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "name": "overwrite existing key updates delta",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "insert",
+          "args": [
+            "apple",
+            5
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "ap"
+          ],
+          "expected": 5
+        },
+        {
+          "method": "insert",
+          "args": [
+            "apple",
+            1
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "ap"
+          ],
+          "expected": 1
+        },
+        {
+          "method": "insert",
+          "args": [
+            "apple",
+            10
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "apple"
+          ],
+          "expected": 10
+        }
+      ]
+    },
+    {
+      "name": "disjoint prefixes stay isolated",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "insert",
+          "args": [
+            "cat",
+            4
+          ],
+          "expected": null
+        },
+        {
+          "method": "insert",
+          "args": [
+            "car",
+            6
+          ],
+          "expected": null
+        },
+        {
+          "method": "insert",
+          "args": [
+            "dog",
+            9
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "ca"
+          ],
+          "expected": 10
+        },
+        {
+          "method": "sum",
+          "args": [
+            "do"
+          ],
+          "expected": 9
+        },
+        {
+          "method": "sum",
+          "args": [
+            "z"
+          ],
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "name": "prefix longer than stored keys",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "insert",
+          "args": [
+            "a",
+            7
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "a"
+          ],
+          "expected": 7
+        },
+        {
+          "method": "sum",
+          "args": [
+            "ab"
+          ],
+          "expected": 0
+        },
+        {
+          "method": "insert",
+          "args": [
+            "ab",
+            3
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "a"
+          ],
+          "expected": 10
+        },
+        {
+          "method": "sum",
+          "args": [
+            "ab"
+          ],
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "name": "overwrite after multiple siblings",
+      "steps": [
+        {
+          "method": "constructor",
+          "args": [],
+          "expected": null
+        },
+        {
+          "method": "insert",
+          "args": [
+            "aa",
+            3
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "a"
+          ],
+          "expected": 3
+        },
+        {
+          "method": "insert",
+          "args": [
+            "ab",
+            2
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "a"
+          ],
+          "expected": 5
+        },
+        {
+          "method": "insert",
+          "args": [
+            "aa",
+            1
+          ],
+          "expected": null
+        },
+        {
+          "method": "sum",
+          "args": [
+            "a"
+          ],
+          "expected": 3
+        },
+        {
+          "method": "sum",
+          "args": [
+            "aa"
+          ],
+          "expected": 1
+        }
       ]
     }
   ],

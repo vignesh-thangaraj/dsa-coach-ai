@@ -10,10 +10,67 @@
         ],
         1
       ],
-      "expected": 5,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 5
+    },
+    {
+      "name": "zero absorbs extra odd flips",
+      "args": [
+        [
+          3,
+          -1,
+          0,
+          2
+        ],
+        3
+      ],
+      "expected": 6
+    },
+    {
+      "name": "flip negatives then even remaining k",
+      "args": [
+        [
+          2,
+          -3,
+          -1,
+          5,
+          -4
+        ],
+        4
+      ],
+      "expected": 13
+    },
+    {
+      "name": "single negative flipped odd times",
+      "args": [
+        [
+          -7
+        ],
+        3
+      ],
+      "expected": 7
+    },
+    {
+      "name": "single positive flipped even times",
+      "args": [
+        [
+          7
+        ],
+        4
+      ],
+      "expected": 7
+    },
+    {
+      "name": "all negatives with k less than length",
+      "args": [
+        [
+          -8,
+          -3,
+          -5,
+          -1
+        ],
+        2
+      ],
+      "expected": 9
     }
   ],
   "id": "lc-1005-maximize-sum-of-array-after-k-negations",

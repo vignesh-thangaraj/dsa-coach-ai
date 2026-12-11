@@ -21,10 +21,126 @@
           ]
         ]
       ],
-      "expected": 2,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 2
+    },
+    {
+      "name": "single cell requires zero effort",
+      "args": [
+        [
+          [
+            42
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "flat grid requires zero effort",
+      "args": [
+        [
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "single row path bottleneck",
+      "args": [
+        [
+          [
+            1,
+            10,
+            6,
+            7,
+            9,
+            10,
+            4,
+            9
+          ]
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "name": "winding zero-effort detour avoids cliff",
+      "args": [
+        [
+          [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            2,
+            1
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "upward move reduces effort to zero",
+      "args": [
+        [
+          [
+            1,
+            10,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            10,
+            1,
+            10,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            10,
+            1
+          ]
+        ]
+      ],
+      "expected": 0
     }
   ],
   "id": "lc-1631-path-with-minimum-effort",

@@ -12,10 +12,71 @@
         ],
         2
       ],
-      "expected": 18,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 18
+    },
+    {
+      "name": "single element single split",
+      "args": [
+        [
+          42
+        ],
+        1
+      ],
+      "expected": 42
+    },
+    {
+      "name": "all zeros",
+      "args": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "name": "k equals array length",
+      "args": [
+        [
+          1,
+          4,
+          4
+        ],
+        3
+      ],
+      "expected": 4
+    },
+    {
+      "name": "k equals one sums entire array",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        1
+      ],
+      "expected": 15
+    },
+    {
+      "name": "unbalanced large element dominates",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          100,
+          1,
+          2
+        ],
+        3
+      ],
+      "expected": 100
     }
   ],
   "id": "lc-410-split-array-largest-sum",

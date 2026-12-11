@@ -13,10 +13,72 @@
         5,
         3
       ],
-      "expected": 4,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 4
+    },
+    {
+      "name": "all strings exceed budget",
+      "args": [
+        [
+          "111",
+          "000"
+        ],
+        2,
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "name": "tight unit budget picks two single-char strings",
+      "args": [
+        [
+          "10",
+          "0",
+          "1"
+        ],
+        1,
+        1
+      ],
+      "expected": 2
+    },
+    {
+      "name": "zero ones budget selects only zero strings",
+      "args": [
+        [
+          "0",
+          "00",
+          "1",
+          "01"
+        ],
+        3,
+        0
+      ],
+      "expected": 2
+    },
+    {
+      "name": "single string matches exact limits",
+      "args": [
+        [
+          "00110"
+        ],
+        3,
+        2
+      ],
+      "expected": 1
+    },
+    {
+      "name": "duplicate strings test 0-1 knapsack reuse",
+      "args": [
+        [
+          "01",
+          "01",
+          "01",
+          "000",
+          "111"
+        ],
+        3,
+        3
+      ],
+      "expected": 3
     }
   ],
   "id": "lc-474-ones-and-zeroes",

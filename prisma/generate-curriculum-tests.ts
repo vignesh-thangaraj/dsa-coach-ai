@@ -39,8 +39,14 @@ for (const p of curriculum.problems) {
   manifest.id = p.id;
   manifest.kind = contract.kind;
   manifest.cases = (manifest.cases as Record<string, unknown>[]).map((testCase) => {
-    const oldTags = Array.isArray(testCase.tags) ? testCase.tags.filter((tag) => typeof tag === "string") as string[] : [];
-    return { ...testCase, tags: [...new Set([...oldTags, "vignesh"])] };
+    const oldTags = Array.isArray(testCase.tags)
+      ? (testCase.tags.filter((tag) => typeof tag === "string" && tag !== "vignesh") as string[])
+      : [];
+    if (oldTags.length > 0) {
+      return { ...testCase, tags: [...new Set(oldTags)] };
+    }
+    const { tags: _removed, ...rest } = testCase;
+    return rest;
   });
   manifest.names = names[key] ?? (manifest.names as Record<string, string> | undefined);
   if (contract.kind === "sequence") {

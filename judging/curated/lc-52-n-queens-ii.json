@@ -5,10 +5,42 @@
       "args": [
         4
       ],
-      "expected": 2,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 2
+    },
+    {
+      "name": "one-queen trivial board",
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "name": "two-queens impossible",
+      "args": [
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "name": "three-queens impossible",
+      "args": [
+        3
+      ],
+      "expected": 0
+    },
+    {
+      "name": "five-queens ten arrangements",
+      "args": [
+        5
+      ],
+      "expected": 10
+    },
+    {
+      "name": "eight-queens classic ninety-two",
+      "args": [
+        8
+      ],
+      "expected": 92
     }
   ],
   "id": "lc-52-n-queens-ii",

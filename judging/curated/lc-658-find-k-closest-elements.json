@@ -18,9 +18,96 @@
         2,
         3,
         4
+      ]
+    },
+    {
+      "name": "target smaller than all elements",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        3,
+        -10
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "target larger than all elements",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        2,
+        100
+      ],
+      "expected": [
+        4,
+        5
+      ]
+    },
+    {
+      "name": "single element array",
+      "args": [
+        [
+          7
+        ],
+        1,
+        0
+      ],
+      "expected": [
+        7
+      ]
+    },
+    {
+      "name": "duplicates around target",
+      "args": [
+        [
+          1,
+          2,
+          2,
+          2,
+          3,
+          4
+        ],
+        3,
+        2
+      ],
+      "expected": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "negative values with exact tie",
+      "args": [
+        [
+          -5,
+          -2,
+          0,
+          2,
+          5,
+          8
+        ],
+        3,
+        1
+      ],
+      "expected": [
+        -2,
+        0,
+        2
       ]
     }
   ],

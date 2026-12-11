@@ -12,10 +12,65 @@
           1
         ]
       ],
-      "expected": 1,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 1
+    },
+    {
+      "name": "single stone remains intact",
+      "args": [
+        [
+          9
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "name": "equal partition cancels to zero",
+      "args": [
+        [
+          3,
+          3,
+          6
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "odd count of equal stones leaves one",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "dominant stone exceeds sum of rest",
+      "args": [
+        [
+          100,
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 94
+    },
+    {
+      "name": "larger varied weights minimize remainder",
+      "args": [
+        [
+          31,
+          26,
+          33,
+          21,
+          40
+        ]
+      ],
+      "expected": 5
     }
   ],
   "id": "lc-1049-last-stone-weight-ii",

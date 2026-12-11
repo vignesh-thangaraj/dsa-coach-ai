@@ -8,10 +8,66 @@
         ],
         1
       ],
-      "expected": 3,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 3
+    },
+    {
+      "name": "all ones remain unchanged",
+      "args": [
+        [
+          1,
+          1,
+          1
+        ],
+        5
+      ],
+      "expected": 3
+    },
+    {
+      "name": "repeatedly halve single large pile",
+      "args": [
+        [
+          100
+        ],
+        4
+      ],
+      "expected": 7
+    },
+    {
+      "name": "even and odd piles mixed",
+      "args": [
+        [
+          5,
+          4,
+          9
+        ],
+        2
+      ],
+      "expected": 12
+    },
+    {
+      "name": "many operations exhaust down to ones",
+      "args": [
+        [
+          4,
+          3,
+          6,
+          7
+        ],
+        3
+      ],
+      "expected": 12
+    },
+    {
+      "name": "equal piles with high k",
+      "args": [
+        [
+          8,
+          8,
+          8
+        ],
+        6
+      ],
+      "expected": 6
     }
   ],
   "id": "lc-1962-remove-stones-to-minimize-the-total",

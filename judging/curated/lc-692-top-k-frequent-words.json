@@ -16,9 +16,93 @@
       "expected": [
         "i",
         "love"
+      ]
+    },
+    {
+      "name": "single word array",
+      "args": [
+        [
+          "solo"
+        ],
+        1
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        "solo"
+      ]
+    },
+    {
+      "name": "all unique words sorted alphabetically",
+      "args": [
+        [
+          "zebra",
+          "apple",
+          "mango",
+          "banana"
+        ],
+        3
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ]
+    },
+    {
+      "name": "all identical words",
+      "args": [
+        [
+          "hi",
+          "hi",
+          "hi"
+        ],
+        1
+      ],
+      "expected": [
+        "hi"
+      ]
+    },
+    {
+      "name": "multiple frequency tiers with ties",
+      "args": [
+        [
+          "the",
+          "day",
+          "is",
+          "sunny",
+          "the",
+          "the",
+          "the",
+          "sunny",
+          "is",
+          "is"
+        ],
+        4
+      ],
+      "expected": [
+        "the",
+        "is",
+        "sunny",
+        "day"
+      ]
+    },
+    {
+      "name": "prefix words lexicographic ordering",
+      "args": [
+        [
+          "a",
+          "aa",
+          "aaa",
+          "aa",
+          "a",
+          "b",
+          "b"
+        ],
+        3
+      ],
+      "expected": [
+        "a",
+        "aa",
+        "b"
       ]
     }
   ],

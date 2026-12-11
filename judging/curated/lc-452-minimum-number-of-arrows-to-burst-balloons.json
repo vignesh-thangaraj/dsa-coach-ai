@@ -22,10 +22,107 @@
           ]
         ]
       ],
-      "expected": 2,
-      "tags": [
-        "vignesh"
-      ]
+      "expected": 2
+    },
+    {
+      "name": "single balloon",
+      "args": [
+        [
+          [
+            5,
+            10
+          ]
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "all disjoint balloons",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "nested balloons need one arrow",
+      "args": [
+        [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            7
+          ]
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "extreme 32-bit coordinates",
+      "args": [
+        [
+          [
+            -2147483646,
+            -2147483645
+          ],
+          [
+            2147483646,
+            2147483647
+          ]
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "unsorted overlapping clusters",
+      "args": [
+        [
+          [
+            10,
+            16
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            12
+          ]
+        ]
+      ],
+      "expected": 2
     }
   ],
   "id": "lc-452-minimum-number-of-arrows-to-burst-balloons",

@@ -19,9 +19,109 @@
         -1,
         3,
         -1
+      ]
+    },
+    {
+      "name": "single element",
+      "args": [
+        [
+          5
+        ],
+        [
+          5
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        -1
+      ]
+    },
+    {
+      "name": "strictly decreasing all minus one",
+      "args": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "name": "strictly increasing every non-last has next",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": [
+        2,
+        3,
+        4,
+        -1
+      ]
+    },
+    {
+      "name": "query subset in reverse order",
+      "args": [
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": [
+        -1,
+        3
+      ]
+    },
+    {
+      "name": "negatives and non-monotonic peaks",
+      "args": [
+        [
+          -2,
+          0,
+          5,
+          -5
+        ],
+        [
+          -5,
+          -2,
+          -3,
+          0,
+          -1,
+          5
+        ]
+      ],
+      "expected": [
+        0,
+        5,
+        -1,
+        -2
       ]
     }
   ],

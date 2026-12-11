@@ -28,9 +28,122 @@
         45,
         25,
         25
+      ]
+    },
+    {
+      "name": "single flight multiple bookings",
+      "args": [
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            1,
+            1,
+            7
+          ]
+        ],
+        1
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        12
+      ]
+    },
+    {
+      "name": "unbooked middle flights stay zero",
+      "args": [
+        [
+          [
+            1,
+            1,
+            10
+          ],
+          [
+            4,
+            4,
+            20
+          ]
+        ],
+        4
+      ],
+      "expected": [
+        10,
+        0,
+        0,
+        20
+      ]
+    },
+    {
+      "name": "full range booking",
+      "args": [
+        [
+          [
+            1,
+            3,
+            15
+          ]
+        ],
+        3
+      ],
+      "expected": [
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "name": "two flights touching endpoints",
+      "args": [
+        [
+          [
+            1,
+            2,
+            10
+          ],
+          [
+            2,
+            2,
+            15
+          ]
+        ],
+        2
+      ],
+      "expected": [
+        10,
+        25
+      ]
+    },
+    {
+      "name": "nested ranges across six flights",
+      "args": [
+        [
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            2,
+            5,
+            10
+          ],
+          [
+            3,
+            4,
+            20
+          ]
+        ],
+        6
+      ],
+      "expected": [
+        5,
+        15,
+        35,
+        35,
+        15,
+        5
       ]
     }
   ],

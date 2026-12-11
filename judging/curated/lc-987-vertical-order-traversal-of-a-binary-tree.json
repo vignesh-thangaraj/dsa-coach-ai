@@ -27,9 +27,141 @@
         [
           7
         ]
+      ]
+    },
+    {
+      "name": "single node",
+      "args": [
+        [
+          1
+        ]
       ],
-      "tags": [
-        "vignesh"
+      "expected": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "name": "same row and column sorted by value",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6,
+          5,
+          7
+        ]
+      ],
+      "expected": [
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    {
+      "name": "duplicate values at same position",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          7
+        ]
+      ],
+      "expected": [
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    {
+      "name": "left-skewed tree",
+      "args": [
+        [
+          1,
+          2,
+          null,
+          3,
+          null,
+          4
+        ]
+      ],
+      "expected": [
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "name": "deeper node in same column ordered by row",
+      "args": [
+        [
+          3,
+          1,
+          4,
+          0,
+          2,
+          2
+        ]
+      ],
+      "expected": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4
+        ]
       ]
     }
   ],
