@@ -79,7 +79,7 @@ async function main() {
     }
     const solutionPath = join(AUTHORED, slug, "index.ts");
     if (!existsSync(solutionPath)) continue;
-    const manifestPath = join(ROOT, "judging", "problems", `${slug}.json`);
+    const manifestPath = join(ROOT, "judging", "curated", `${slug}.json`);
     if (!existsSync(manifestPath)) {
       console.warn(`! authored/${slug} has no case file — skipping (judging would be impossible).`);
       continue;
