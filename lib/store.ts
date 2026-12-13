@@ -622,6 +622,14 @@ export async function sendTutor(mode: TutorMode, text?: string) {
       }
     : null;
 
+  const latestJudge =
+    state.lastAction === "runtests"
+      ? state.runTestsResult
+      : state.lastAction === "judge"
+        ? state.judgeResult
+        : (state.runTestsResult ?? state.judgeResult);
+  const latestRun = state.lastAction === "run" ? state.runResult : null;
+
   try {
     const res = await fetch("/api/tutor", {
       method: "POST",
@@ -632,7 +640,8 @@ export async function sendTutor(mode: TutorMode, text?: string) {
         problem,
         language: state.language,
         code: state.code,
-        judgeResult: state.judgeResult,
+        judgeResult: latestJudge,
+        runResult: latestRun,
         conversation: baseChat,
       }),
     });

@@ -1,5 +1,11 @@
 import { prisma } from "@/lib/db";
-import { getTutorModel, buildSystemPrompt, type TutorMode } from "@/lib/llm";
+import {
+  getTutorModel,
+  buildSystemPrompt,
+  buildLatestContextBlock,
+  type TutorMode,
+  type TutorContext,
+} from "@/lib/llm";
 import {
   AIMessage,
   HumanMessage,
@@ -25,12 +31,25 @@ export async function POST(req: Request) {
   const conversation: Turn[] = body.conversation;
   const lastUser = [...conversation].reverse().find((t) => t.role === "user");
 
-  const system = buildSystemPrompt(mode, {
+  const ctx: TutorContext = {
     problem: body.problem ?? null,
     language: body.language,
     code: body.code,
     judge: body.judgeResult ?? null,
-  });
+    runResult: body.runResult ?? null,
+  };
+  const system = buildSystemPrompt(mode, ctx);
+  const latestContext = buildLatestContextBlock(ctx);
+
+  // Find the index of the latest user turn so we attach the fresh editor code
+  // and latest Run/Submit output right where the model reads the current question.
+  let lastUserIdx = -1;
+  for (let i = conversation.length - 1; i >= 0; i--) {
+    if (conversation[i].role === "user") {
+      lastUserIdx = i;
+      break;
+    }
+  }
 
   const encoder = new TextEncoder();
   let full = "";
@@ -41,11 +60,15 @@ export async function POST(req: Request) {
         const model = await getTutorModel();
         const messageStream = await model.stream([
           new SystemMessage(system),
-          ...conversation.map((t) =>
-            t.role === "user"
-              ? new HumanMessage(t.content)
-              : new AIMessage(t.content),
-          ),
+          ...conversation.map((t, i) => {
+            if (t.role !== "user") return new AIMessage(t.content);
+            if (i === lastUserIdx && latestContext) {
+              return new HumanMessage(
+                `${t.content}\n\n---\n[Current workspace snapshot — use this as the latest code]\n${latestContext}`,
+              );
+            }
+            return new HumanMessage(t.content);
+          }),
         ]);
 
         for await (const chunk of messageStream) {

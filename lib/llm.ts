@@ -350,7 +350,22 @@ export type TutorContext = {
     verdict: string;
     passed: number;
     total: number;
+    mode?: "run" | "submit";
     failingTests: string[];
+    tests?: {
+      name: string;
+      status: string;
+      input?: string;
+      expected?: string;
+      got?: unknown;
+      message?: string;
+    }[];
+  } | null;
+  runResult?: {
+    stdout: string;
+    stderr: string;
+    exitCode: number | null;
+    timedOut: boolean;
   } | null;
 };
 
@@ -367,11 +382,66 @@ const MODE_GUIDANCE: Record<TutorMode, string> = {
 
 const DIFF: Record<string, string> = { E: "Easy", M: "Medium", H: "Hard" };
 
+/**
+ * Format the student's latest editor code and latest Run/Submit result so it
+ * can be attached directly to the latest user turn (preventing multi-turn drift
+ * where the LLM keeps referencing outdated code from earlier messages).
+ */
+export function buildLatestContextBlock(ctx: TutorContext): string {
+  const lines: string[] = [];
+
+  if (ctx.code && ctx.code.trim()) {
+    lines.push(
+      `### Latest editor code (${ctx.language ?? "typescript"})`,
+      "```" + (ctx.language ?? "typescript"),
+      ctx.code.slice(0, 8000),
+      "```",
+    );
+  }
+
+  if (ctx.judge) {
+    const label = ctx.judge.mode === "run" ? "Latest Run (sample tests)" : "Latest Submit (full suite)";
+    lines.push(
+      `### ${label}`,
+      `Verdict: ${ctx.judge.verdict} (${ctx.judge.passed}/${ctx.judge.total} passed)`,
+    );
+    const failedDetails = (ctx.judge.tests ?? [])
+      .filter((t) => t.status === "fail" || t.status === "error")
+      .slice(0, 8);
+    if (failedDetails.length > 0) {
+      lines.push("Failing cases:");
+      for (const t of failedDetails) {
+        const parts = [t.name];
+        if (t.input !== undefined) parts.push(`input=${t.input}`);
+        if (t.expected !== undefined) parts.push(`expected=${t.expected}`);
+        if (t.got !== undefined) parts.push(`got=${typeof t.got === "string" ? t.got : JSON.stringify(t.got)}`);
+        if (t.message) parts.push(`msg=${t.message}`);
+        lines.push(`- ${parts.join(" | ")}`);
+      }
+    } else if (ctx.judge.failingTests?.length) {
+      lines.push(
+        "Failing cases:",
+        ...ctx.judge.failingTests.slice(0, 20).map((t) => `- ${t}`),
+      );
+    }
+  } else if (ctx.runResult) {
+    lines.push(
+      `### Latest scratch Run`,
+      `Exit code: ${ctx.runResult.exitCode ?? "null"}${ctx.runResult.timedOut ? " (TIMED OUT)" : ""}`,
+    );
+    if (ctx.runResult.stdout) lines.push(`stdout:\n${ctx.runResult.stdout.slice(0, 1500)}`);
+    if (ctx.runResult.stderr) lines.push(`stderr:\n${ctx.runResult.stderr.slice(0, 1500)}`);
+  }
+
+  return lines.join("\n");
+}
+
 export function buildSystemPrompt(mode: TutorMode, ctx: TutorContext): string {
   const lines: string[] = [
-    "You are an adaptive coding-interview tutor embedded in a NeetCode-150 trainer.",
+    "You are an adaptive coding-interview tutor embedded in a DSA interview trainer.",
     "Be concise and Socratic. Prefer leading the student to insight over dumping answers.",
     "Format code in fenced blocks. Keep responses tight — this is a side panel.",
+    "IMPORTANT: Always base your response on the student's LATEST editor code and latest Run/Submit result attached to their most recent message. If earlier turns discussed older code that has since been edited, treat the latest editor code as the single source of truth.",
     "",
     MODE_GUIDANCE[mode],
   ];
@@ -385,30 +455,6 @@ export function buildSystemPrompt(mode: TutorMode, ctx: TutorContext): string {
       `Pattern: ${ctx.problem.pattern}`,
       `Link: ${ctx.problem.url}`,
     );
-  }
-
-  if (ctx.code && ctx.code.trim()) {
-    lines.push(
-      "",
-      `## Student's current code (${ctx.language ?? "typescript"})`,
-      "```" + (ctx.language ?? "typescript"),
-      ctx.code.slice(0, 8000),
-      "```",
-    );
-  }
-
-  if (ctx.judge) {
-    lines.push(
-      "",
-      "## Latest judge result",
-      `Verdict: ${ctx.judge.verdict} (${ctx.judge.passed}/${ctx.judge.total} passed)`,
-    );
-    if (ctx.judge.failingTests.length) {
-      lines.push(
-        "Failing cases:",
-        ...ctx.judge.failingTests.slice(0, 20).map((t) => `- ${t}`),
-      );
-    }
   }
 
   return lines.join("\n");

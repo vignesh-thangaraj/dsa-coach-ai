@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { useStore, sendTutor, type TutorMode } from "@/lib/store";
+import { useStore, sendTutor, LANGUAGES, type TutorMode } from "@/lib/store";
 
 const MODES: { mode: Exclude<TutorMode, "chat">; icon: string; label: string; needsProblem: boolean }[] = [
   { mode: "hint", icon: "💡", label: "Hint", needsProblem: true },
@@ -46,8 +46,22 @@ export default function TutorPanel() {
   const chat = useStore((s) => s.chat);
   const streaming = useStore((s) => s.tutorStreaming);
   const problem = useStore((s) => s.problem);
+  const code = useStore((s) => s.code);
+  const language = useStore((s) => s.language);
+  const lastAction = useStore((s) => s.lastAction);
+  const runTestsResult = useStore((s) => s.runTestsResult);
+  const judgeResult = useStore((s) => s.judgeResult);
   const [text, setText] = useState("");
   const scrollRef = useRef<HTMLDivElement>(null);
+
+  const langLabel = LANGUAGES.find((l) => l.id === language)?.label ?? language;
+  const lineCount = code ? code.split("\n").length : 0;
+  const latestResult =
+    lastAction === "runtests"
+      ? runTestsResult
+      : lastAction === "judge"
+        ? judgeResult
+        : (runTestsResult ?? judgeResult);
 
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight });
@@ -134,6 +148,18 @@ export default function TutorPanel() {
           })
         )}
       </div>
+
+      {problem && (
+        <div className="tutor-context-bar" title="Your latest editor code and test result are automatically included with every question">
+          <span className="tutor-context-dot" />
+          <span>
+            Live code synced · {langLabel} · {lineCount} {lineCount === 1 ? "line" : "lines"}
+            {latestResult
+              ? ` · ${latestResult.mode === "run" ? "Run" : "Submit"} ${latestResult.passed}/${latestResult.total}`
+              : ""}
+          </span>
+        </div>
+      )}
 
       <div className="tutor-composer">
         <textarea
