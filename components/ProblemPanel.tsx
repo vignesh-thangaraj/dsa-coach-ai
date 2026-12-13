@@ -1,6 +1,7 @@
 "use client";
 
-import { useStore, selectProblem } from "@/lib/store";
+import { useRouter } from "next/navigation";
+import { useStore } from "@/lib/store";
 
 const DIFF_LABEL: Record<string, string> = { E: "Easy", M: "Medium", H: "Hard" };
 
@@ -52,6 +53,7 @@ function StatementView({ text }: { text: string }) {
 }
 
 export default function ProblemPanel() {
+  const router = useRouter();
   const patterns = useStore((s) => s.patterns);
   const problem = useStore((s) => s.problem);
   const problemId = useStore((s) => s.problemId);
@@ -63,7 +65,10 @@ export default function ProblemPanel() {
         <select
           className="problem-select"
           value={problemId ?? ""}
-          onChange={(e) => selectProblem(e.target.value)}
+          onChange={(e) => {
+            const nextId = e.target.value;
+            if (nextId) router.push(`/problems/${encodeURIComponent(nextId)}`);
+          }}
         >
           <option value="" disabled>
             Select a problem…

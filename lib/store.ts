@@ -324,10 +324,11 @@ export async function loadCatalog() {
 }
 
 export async function selectProblem(id: string) {
-  if (id === state.problemId) return;
+  if (id === state.problemId && state.problem) return;
   set({
     loadingProblem: true,
     problemId: id,
+    problem: null,
     runResult: null,
     runTestsResult: null,
     judgeResult: null,
@@ -338,9 +339,14 @@ export async function selectProblem(id: string) {
     chat: [],
   });
   try {
-    const res = await fetch(`/api/problems/${id}`);
+    const res = await fetch(`/api/problems/${encodeURIComponent(id)}`);
+    if (!res.ok) {
+      if (state.problemId === id) set({ problem: null });
+      return;
+    }
     const data = await res.json();
-    const problem: ProblemDetail = data.problem;
+    const problem: ProblemDetail | undefined = data?.problem;
+    if (!problem || state.problemId !== id) return;
     const buffers: Record<Language, string> = {
       typescript: problem.savedBuffers?.typescript ?? problem.starters?.typescript ?? problem.starterCode,
       javascript: problem.savedBuffers?.javascript ?? problem.starters?.javascript ?? SCRATCH_STUB.javascript,
@@ -364,7 +370,9 @@ export async function selectProblem(id: string) {
     void loadChat(id);
     void loadHistory(id);
   } finally {
-    set({ loadingProblem: false });
+    if (state.problemId === id) {
+      set({ loadingProblem: false });
+    }
   }
 }
 

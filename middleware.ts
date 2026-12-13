@@ -26,6 +26,9 @@ export async function middleware(request: NextRequest) {
 
   const login = new URL("/login", request.url);
   if (!configured) login.searchParams.set("setup", "required");
+  if (pathname !== "/") {
+    login.searchParams.set("next", pathname + request.nextUrl.search);
+  }
   return NextResponse.redirect(login);
 }
 

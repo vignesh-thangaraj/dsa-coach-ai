@@ -7,11 +7,12 @@ import {
   type IDockviewPanelHeaderProps,
   type IDockviewPanelProps,
 } from "dockview";
+import Link from "next/link";
 import ProblemPanel from "@/components/ProblemPanel";
 import LogoutButton from "@/components/LogoutButton";
 import EditorPanel from "@/components/EditorPanel";
 import TutorPanel from "@/components/TutorPanel";
-import { useStore, setView, loadProgress, toggleTheme, LANGUAGES, type Language } from "@/lib/store";
+import { useStore, toggleTheme, LANGUAGES, type Language } from "@/lib/store";
 
 const DIFF_LONG: Record<string, string> = { E: "Easy", M: "Medium", H: "Hard" };
 
@@ -68,15 +69,9 @@ export default function Workspace() {
   return (
     <div className="ws-shell">
       <div className="ws-appbar">
-        <button
-          className="pill-btn"
-          onClick={() => {
-            setView("dashboard");
-            void loadProgress();
-          }}
-        >
+        <Link href="/" className="pill-btn">
           ← Dashboard
-        </button>
+        </Link>
         <div className="ws-title-group">
           <span className="ws-title">{problem ? problem.title : "Select a problem"}</span>
           {problem && <span className={`diff-chip ${problem.difficulty}`}>{DIFF_LONG[problem.difficulty]}</span>}

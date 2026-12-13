@@ -23,7 +23,9 @@ export default function LoginPage() {
         return;
       }
       setKey("");
-      window.location.replace("/");
+      const next = new URLSearchParams(window.location.search).get("next");
+      const target = next && next.startsWith("/") && !next.startsWith("//") ? next : "/";
+      window.location.replace(target);
     } catch {
       setError("Unable to reach the app. Try again.");
     } finally {

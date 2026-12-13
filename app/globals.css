@@ -373,6 +373,7 @@ ul.fail-list li {
 .pill-btn {
   padding: 7px 13px;
   border-radius: 999px;
+  text-decoration: none;
 }
 .icon-btn {
   width: 34px;
@@ -494,6 +495,7 @@ ul.fail-list li {
   font-size: 14px;
   cursor: pointer;
   box-shadow: 0 6px 18px var(--accent-soft);
+  text-decoration: none;
 }
 .hero-cta:hover {
   filter: brightness(1.08);
@@ -674,7 +676,12 @@ ul.fail-list li {
   cursor: pointer;
   font-size: 13.5px;
 }
-.problem-row { padding: 12px 18px; font-size: 13px; }
+.problem-row {
+  padding: 12px 18px;
+  font-size: 13px;
+  text-decoration: none;
+  color: inherit;
+}
 .pattern-row:hover,
 .problem-row:hover {
   background: var(--surface-2);

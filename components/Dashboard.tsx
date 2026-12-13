@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import {
-  useStore, loadProgress, loadNext, openProblem, toggleTheme,
+  useStore, loadProgress, loadNext, toggleTheme,
   type ProblemProgress,
 } from "@/lib/store";
 import { computeXp, computeLevel, xpIntoLevel, xpToNextLevel } from "@/lib/gamify";
@@ -50,7 +51,23 @@ export default function Dashboard() {
   useEffect(() => {
     void loadProgress();
     void loadNext();
+    const params = new URLSearchParams(window.location.search);
+    const pat = params.get("pattern");
+    const filt = params.get("filter");
+    const query = params.get("q");
+    if (pat) setPatternFilter(pat);
+    if (filt === "due" || filt === "attempted") setProblemFilter(filt);
+    if (query) setQ(query);
   }, []);
+
+  const updateUrl = (nextPattern: string | null, nextFilter: "all" | "due" | "attempted", nextQ: string) => {
+    const params = new URLSearchParams();
+    if (nextPattern) params.set("pattern", nextPattern);
+    if (nextFilter !== "all") params.set("filter", nextFilter);
+    if (nextQ.trim()) params.set("q", nextQ.trim());
+    const qs = params.toString();
+    window.history.replaceState(null, "", qs ? `/?${qs}` : "/");
+  };
 
   const patternName = useMemo(() => {
     const m = new Map<string, string>();
@@ -129,9 +146,12 @@ export default function Dashboard() {
                   </div>
                   <div className="hero-desc">{rec.reason}</div>
                   <div className="hero-cta-row">
-                    <button className="hero-cta" onClick={() => void openProblem(rec.problemId!)}>
+                    <Link
+                      href={`/problems/${encodeURIComponent(rec.problemId)}`}
+                      className="hero-cta"
+                    >
                       Start solving →
-                    </button>
+                    </Link>
                     {recRow && recRow.attempts > 0 && (
                       <span className="hero-meta">
                         {recRow.attempts} attempt{recRow.attempts === 1 ? "" : "s"}
@@ -211,7 +231,11 @@ export default function Dashboard() {
             <div
               key={p.id}
               className="pattern-row"
-              onClick={() => setPatternFilter(patternFilter === p.id ? null : p.id)}
+              onClick={() => {
+                const next = patternFilter === p.id ? null : p.id;
+                setPatternFilter(next);
+                updateUrl(next, problemFilter, q);
+              }}
               style={patternFilter === p.id ? { background: "var(--surface-2)" } : undefined}
             >
               <div className="name">{p.name} <span className="ratio">{p.accepted}/{p.targetCount}</span></div>
@@ -228,20 +252,55 @@ export default function Dashboard() {
           <span className="section-head-title">Problems</span>
           <div className="search-box">
             <span>⌕</span>
-            <input placeholder="Search problems…" value={q} onChange={(e) => setQ(e.target.value)} />
+            <input
+              placeholder="Search problems…"
+              value={q}
+              onChange={(e) => {
+                setQ(e.target.value);
+                updateUrl(patternFilter, problemFilter, e.target.value);
+              }}
+            />
           </div>
           {patternFilter && (
-            <button className="btn" onClick={() => setPatternFilter(null)}>
+            <button
+              className="btn"
+              onClick={() => {
+                setPatternFilter(null);
+                updateUrl(null, problemFilter, q);
+              }}
+            >
               clear filter: {patternName.get(patternFilter)}
             </button>
           )}
           {loading && <span className="muted">refreshing…</span>}
           <div className="filter-pills">
-            <span className={`filter-pill ${problemFilter === "all" ? "active" : ""}`} onClick={() => setProblemFilter("all")}>All</span>
-            <span className={`filter-pill ${problemFilter === "due" ? "active" : ""}`} onClick={() => setProblemFilter("due")}>
+            <span
+              className={`filter-pill ${problemFilter === "all" ? "active" : ""}`}
+              onClick={() => {
+                setProblemFilter("all");
+                updateUrl(patternFilter, "all", q);
+              }}
+            >
+              All
+            </span>
+            <span
+              className={`filter-pill ${problemFilter === "due" ? "active" : ""}`}
+              onClick={() => {
+                setProblemFilter("due");
+                updateUrl(patternFilter, "due", q);
+              }}
+            >
               Due {h?.reviewBacklog ?? 0}
             </span>
-            <span className={`filter-pill ${problemFilter === "attempted" ? "active" : ""}`} onClick={() => setProblemFilter("attempted")}>Attempted</span>
+            <span
+              className={`filter-pill ${problemFilter === "attempted" ? "active" : ""}`}
+              onClick={() => {
+                setProblemFilter("attempted");
+                updateUrl(patternFilter, "attempted", q);
+              }}
+            >
+              Attempted
+            </span>
           </div>
         </div>
         <div className="card problems-card">
@@ -250,7 +309,11 @@ export default function Dashboard() {
             <span>Last result</span><span style={{ textAlign: "center" }}>AI</span><span>Attempted</span><span>Next</span>
           </div>
           {rows.map((p) => (
-            <div key={p.id} className="problem-row" onClick={() => void openProblem(p.id)}>
+            <Link
+              key={p.id}
+              href={`/problems/${encodeURIComponent(p.id)}`}
+              className="problem-row"
+            >
               <div className="title">{p.title} <span className="pattern-tag">· {patternName.get(p.patternId)}</span></div>
               <div><span className={`diff-chip ${p.difficulty}`}>{DIFF[p.difficulty]}</span></div>
               <div style={{ textAlign: "right", color: "var(--muted)", fontWeight: 600 }}>{p.attempts || ""}</div>
@@ -266,7 +329,7 @@ export default function Dashboard() {
               <div>
                 {p.due ? <span className="next-due due">due</span> : <span className="next-due">{fmtDate(p.nextReviewAt)}</span>}
               </div>
-            </div>
+            </Link>
           ))}
           {rows.length === 0 && (
             <div className="muted" style={{ padding: 18 }}>No problems match.</div>
